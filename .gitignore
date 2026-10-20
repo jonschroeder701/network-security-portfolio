@@ -1,0 +1,27 @@
+# Local and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets, credentials, private evidence, and raw operational data
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.pcap
+*.pcapng
+*.log
+private/
+raw/
+raw-evidence/
+captures/
+
+# Infrastructure state if future lab work is added
+*.tfstate
+*.tfstate.*
+*.tfvars
