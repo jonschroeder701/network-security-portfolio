@@ -1,0 +1,68 @@
+{
+  "activeActive": false,
+  "allowRemoteVnetTraffic": false,
+  "allowVirtualWanTraffic": false,
+  "bgpSettings": {
+    "asn": 65020,
+    "bgpPeeringAddress": "10.70.255.30",
+    "bgpPeeringAddresses": [
+      {
+        "customBgpIpAddresses": [],
+        "defaultBgpIpAddresses": [
+          "10.70.255.30"
+        ],
+        "ipconfigurationId": "/subscriptions/43e73a9d-ff12-4b0e-aaa6-fbed2f0f1e6e/resourceGroups/rg-azlab-vpn/providers/Microsoft.Network/virtualNetworkGateways/vng-right/ipConfigurations/vnetGatewayConfig0",
+        "tunnelIpAddresses": [
+          "20.110.145.110"
+        ]
+      }
+    ],
+    "peerWeight": 0
+  },
+  "disableIPSecReplayProtection": false,
+  "enableBgp": true,
+  "enableBgpRouteTranslationForNat": false,
+  "enableHighBandwidthVpnGateway": false,
+  "enablePrivateIpAddress": false,
+  "etag": "W/\"14d15200-0477-4661-b98f-83bfe19d19f4\"",
+  "gatewayType": "Vpn",
+  "id": "/subscriptions/43e73a9d-ff12-4b0e-aaa6-fbed2f0f1e6e/resourceGroups/rg-azlab-vpn/providers/Microsoft.Network/virtualNetworkGateways/vng-right",
+  "ipConfigurations": [
+    {
+      "etag": "W/\"14d15200-0477-4661-b98f-83bfe19d19f4\"",
+      "id": "/subscriptions/43e73a9d-ff12-4b0e-aaa6-fbed2f0f1e6e/resourceGroups/rg-azlab-vpn/providers/Microsoft.Network/virtualNetworkGateways/vng-right/ipConfigurations/vnetGatewayConfig0",
+      "name": "vnetGatewayConfig0",
+      "privateIPAllocationMethod": "Dynamic",
+      "provisioningState": "Succeeded",
+      "publicIPAddress": {
+        "id": "/subscriptions/43e73a9d-ff12-4b0e-aaa6-fbed2f0f1e6e/resourceGroups/rg-azlab-core/providers/Microsoft.Network/publicIPAddresses/pip-nva",
+        "resourceGroup": "rg-azlab-core"
+      },
+      "resourceGroup": "rg-azlab-vpn",
+      "subnet": {
+        "id": "/subscriptions/43e73a9d-ff12-4b0e-aaa6-fbed2f0f1e6e/resourceGroups/rg-azlab-vpn/providers/Microsoft.Network/virtualNetworks/vnet-right/subnets/GatewaySubnet",
+        "resourceGroup": "rg-azlab-vpn"
+      }
+    }
+  ],
+  "location": "eastus2",
+  "name": "vng-right",
+  "natRules": [],
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-azlab-vpn",
+  "resourceGuid": "48a94c40-314f-493f-ab8e-25eccfc41161",
+  "sku": {
+    "capacity": 2,
+    "name": "VpnGw1AZ",
+    "tier": "VpnGw1AZ"
+  },
+  "type": "Microsoft.Network/virtualNetworkGateways",
+  "virtualNetworkGatewayMigrationStatus": {
+    "errorMessage": "",
+    "phase": "None",
+    "state": "None"
+  },
+  "virtualNetworkGatewayPolicyGroups": [],
+  "vpnGatewayGeneration": "Generation1",
+  "vpnType": "RouteBased"
+}
