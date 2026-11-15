@@ -1,27 +1,24 @@
-# Local and editor files
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
-
-# Secrets, credentials, private evidence, and raw operational data
+# Local environment variables and secrets
 .env
 .env.*
-*.key
-*.pem
-*.p12
-*.pfx
-*.crt
-*.cer
-*.pcap
-*.pcapng
-*.log
-private/
-raw/
-raw-evidence/
-captures/
+!.env.example
 
-# Infrastructure state if future lab work is added
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Terraform state and local files
 *.tfstate
 *.tfstate.*
 *.tfvars
+*.tfvars.json
+.terraform/
+*.tfplan
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
