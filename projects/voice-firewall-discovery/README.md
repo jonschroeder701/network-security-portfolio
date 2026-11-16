@@ -1,5 +1,7 @@
 # Reconstructing voice flows across three properties
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](flow-review.csv) · [Historical validation](validation.md)
+
 Firewall policy · undocumented application paths
 
 Three connected properties needed inter-property voice traffic permitted through their firewalls. I reconstructed the flows from firewall logs, drew the paths, and implemented the required rules. The diagram was an output of the investigation: there was no reliable starting map.

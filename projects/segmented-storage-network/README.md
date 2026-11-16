@@ -1,5 +1,7 @@
 # Separating storage, database and management traffic
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](switch-example.cli.txt) · [Historical validation](validation.md)
+
 Switching and storage integration · five sites
 
 I designed and deployed the network foundation for a storage and database rollout at five sites. The storage team specified the traffic roles. I determined where each role needed a switched path, a routed gateway, or a dedicated host-facing port.

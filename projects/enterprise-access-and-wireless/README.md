@@ -1,5 +1,7 @@
 # Network access across 30 properties, wireless support across six
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](endpoint-review.yaml) · [Historical validation](validation.md)
+
 Aruba ClearPass and wireless operations
 
 I frequently used Aruba ClearPass to authorize device MAC addresses and profile endpoints across 30 properties. Separately, I supported Aruba wireless at six properties, troubleshooting and resolving service issues. These are two different operational responsibilities and two different counts.

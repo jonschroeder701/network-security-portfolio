@@ -1,6 +1,10 @@
 # Teaching technicians to swap network edges in one lab
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](swap-contract.yaml) · [Historical validation](validation.md)
+
 Employer training environment · repeatable handoff
+
+[Configuration example: DHCP on the integrated-wireless edge](edge-dhcp.cli.txt)
 
 I built a training environment where field technicians could practice two edge arrangements against the same application and terminal network. I delivered a roughly 90-minute virtual class to about 15 colleagues. Three swap tests restored the required connectivity in both directions, with about five minutes of interruption including boot time.
 

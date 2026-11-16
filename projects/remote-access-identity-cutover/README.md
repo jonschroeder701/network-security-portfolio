@@ -1,5 +1,7 @@
 # Moving remote-access VPNs between identity tenants
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](profile-bindings.yaml) · [Historical validation](validation.md)
+
 Authentication migration · four VPNs
 
 I moved the firewall-side authentication configuration for four GlobalProtect VPNs to a new Entra tenant. The services supported a population of about 10,000; they were backup or limited-use paths, so that figure describes the covered population, not concurrent sessions. I received no reports of lost user access during the migration.

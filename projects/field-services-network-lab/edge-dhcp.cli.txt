@@ -1,0 +1,18 @@
+# Illustrative FortiOS CLI: LAN DHCP scope for the integrated-wireless variant.
+# All values are invented. The sample assumes a pre-existing lab-inside interface
+# at 192.0.2.1/26. It does not configure network access or the firewall itself.
+config system dhcp server
+    edit 31
+        set interface "lab-inside"
+        set default-gateway 192.0.2.1
+        set netmask 255.255.255.192
+        set dns-service specify
+        set dns-server1 198.51.100.53
+        config ip-range
+            edit 1
+                set start-ip 192.0.2.20
+                set end-ip 192.0.2.45
+            next
+        end
+    next
+end

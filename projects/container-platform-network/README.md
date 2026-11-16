@@ -1,5 +1,7 @@
 # Bringing a container platform online at five sites
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](site-roles.yaml) · [Historical validation](validation.md)
+
 Network architecture · five go-lives
 
 I designed and deployed the network for five successful Tanzu Kubernetes Grid site go-lives. Infrastructure supplied six distinct platform roles. I turned them into VLANs, routed gateways, DHCP relay where needed and firewall policies that allowed each role to reach its dependencies.

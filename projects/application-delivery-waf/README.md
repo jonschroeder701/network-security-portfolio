@@ -1,5 +1,7 @@
 # Bringing a business application through DNS, firewalls and F5
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](virtual-service-intent.yaml) · [Historical validation](validation.md)
+
 Production application delivery · cross-team troubleshooting
 
 I brought a business application's network path online across DNS, routing, firewalls and F5. With the application owners I worked through malformed URLs, acceptable response codes and WAF request-size requirements. This case describes my network and delivery responsibilities; the application team owned its code.

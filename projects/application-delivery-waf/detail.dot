@@ -1,0 +1,6 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#fcfcfa", pad=0.32, nodesep=0.42, ranksep=0.53, labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=17, fontcolor="#173344", label="APPLICATION DELIVERY    /    DESIGN DETAIL 05", color="#a1bdc6", style="rounded", margin=0];
+node [shape=box, style="rounded,filled", color="#608c99", fillcolor="#e9f3f4", fontname="DejaVu Sans", fontcolor="#163d48", fontsize=11, margin="0.18,0.10", penwidth=1.2];
+edge [color="#477282", fontname="DejaVu Sans", fontsize=9, fontcolor="#314f60", arrowsize=0.76,penwidth=1.2];
+client [label="Client request"]; dns [label="DNS answer"]; vs [label="Virtual service\nListener and client-side TLS"]; waf [label="WAF decision"]; deny [label="Rejected before backend\nCorrelate request event",fillcolor="#fff0cc"]; pool [label="Selected pool member"]; app [label="Application response"]; monitor [label="Independent health probe"]; client->dns [label="resolve"]; client->vs [label="connect"]; vs->waf; waf->deny [label="reject"]; waf->pool [label="allow"]; pool->app; monitor->pool [style=dashed,label="health"];
+}

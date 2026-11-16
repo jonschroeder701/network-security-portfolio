@@ -1,0 +1,8 @@
+# Fictional investigation worksheet; not an exported enforcement policy.
+endpoint: test-device-A
+identifying_value: mock-mac-label-only
+admission_fields: [observed_mac, device_profile, authorization_record, intended_access]
+wireless_fields: [association_state, ap_status, channel_observation, coverage_observation]
+comparison_client: known_working_client_same_area
+retest: new_client_session_and_intended_service
+outcome: not_run

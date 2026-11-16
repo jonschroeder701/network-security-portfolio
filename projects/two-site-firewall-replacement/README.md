@@ -1,5 +1,7 @@
 # Replacing two site edges and preserving cloud reachability
 
+**Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](edge-migration.yaml) · [Historical validation](validation.md)
+
 Firewall migration · two sites
 
 I replaced SonicWall edges at two enterprise lab sites with FortiGate firewalls and integrated the on-premises switching and application paths. Both sites passed post-change testing. I observed less than one minute of interruption during routing convergence.

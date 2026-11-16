@@ -1,0 +1,25 @@
+! Illustrative Cisco-style excerpt. Synthetic IDs and interfaces; not executed.
+! Both existing trunks carry the storage VLANs. Preserve their other allowed VLANs.
+vlan 311
+ name STORAGE_MIRROR
+vlan 312
+ name STORAGE_ACCESS
+vlan 313
+ name DATABASE
+vlan 314
+ name SYSTEMS_MGMT
+interface Ethernet1/47
+ switchport trunk allowed vlan add 311,312
+interface Ethernet1/48
+ switchport trunk allowed vlan add 311,312
+interface Ethernet1/1
+ switchport mode access
+ switchport access vlan 313
+interface Ethernet1/2
+ switchport mode access
+ switchport access vlan 314
+interface Vlan313
+ ip address 192.0.2.1/26
+interface Vlan314
+ ip address 192.0.2.65/26
+! No SVI for 311 or 312. Other host interfaces omitted for clarity.
