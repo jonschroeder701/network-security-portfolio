@@ -1,0 +1,24 @@
+digraph AzureLab {
+  graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.5, ranksep=1.0, splines=polyline, fontname="Arial", label="Azure Network Security Lab - Core Topology", labelloc=t, fontsize=20];
+  node [shape=box, style="rounded,filled", fillcolor="#f4f8fc", color="#45719a", fontname="Arial", fontsize=11, margin="0.2,0.16"];
+  edge [color="#4c7485", fontname="Arial", fontsize=9, arrowsize=0.65];
+  subgraph cluster_app {
+    label="App VNet 10.20.0.0/16"; style="rounded"; color="#9dbbd3"; bgcolor="#f7fbff";
+    app [label="vm-app / nic-app\n10.20.1.4\nTCP 8080 client"];
+    pe [label="Private Endpoint\n10.20.2.4\nsnet-pe 10.20.2.0/24", fillcolor="#e0f6ef", color="#338973"];
+  }
+  subgraph cluster_hub {
+    label="Hub VNet 10.10.0.0/16"; style="rounded"; color="#87b9a7"; bgcolor="#f7fdfb";
+    nva [label="vm-nva / nic-nva\n10.10.1.4\nAzure + Linux forwarding", fillcolor="#d8f1e6", color="#338973"];
+  }
+  subgraph cluster_data {
+    label="Data VNet 10.30.0.0/16"; style="rounded"; color="#9dbbd3"; bgcolor="#f7fbff";
+    data [label="vm-data / nic-data\n10.30.1.4\nHTTP 8080"];
+  }
+  storage [label="Blob Storage\nPrivate Link\nContainer: lab", fillcolor="#f1ecfe", color="#8069b7"];
+  app -> nva [label="rt-app: 10.30/16\nVirtualAppliance 10.10.1.4", dir=both];
+  nva -> data [label="rt-data: 10.20/16\nVirtualAppliance 10.10.1.4", dir=both];
+  app -> pe [label="DNS + HTTPS", color="#338973"];
+  pe -> storage [label="Private Link + RBAC", color="#338973"];
+  app -> data [style=dashed, color="#b66161", label="No direct peering", constraint=false, arrowhead=none];
+}
