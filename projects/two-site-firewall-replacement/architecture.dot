@@ -1,0 +1,7 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Firewall migration  |  two sites", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+subgraph cluster_sites {label="On-premises scope"; a [label="Site A\nClients and switching"]; b [label="Site B\nClients and switching"]; fa [label="New FortiGate edge A"]; fb [label="New FortiGate edge B"]; a->fa; b->fb; }
+hub [label="Data-center hub layer\nADVPN and OSPF"]; peer [label="Other site services"]; cloud [label="Cloud-hosted service\nExternal ownership",fillcolor="#d6f2e6"]; fa->hub; fb->hub; hub->peer; hub->cloud [label=" VPN"];
+}

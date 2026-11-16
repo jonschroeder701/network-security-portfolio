@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Firewall policy  |  undocumented application paths", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+p1 [label="Property A"]; p2 [label="Property B"]; p3 [label="Property C"]; logs [label="Firewall traffic evidence"]; map [label="Observed source / destination\nFlow diagram"]; policy [label="Required inter-property rules",fillcolor="#d6f2e6"]; p1->logs; p2->logs; p3->logs; logs->map [label=" correlate"]; map->policy [label=" implement"];
+}

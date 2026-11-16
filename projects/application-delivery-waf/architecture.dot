@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Production application delivery  |  cross-team troubleshooting", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+client [label="Client"]; dns [label="DNS"]; path [label="Routed path and firewall policy"]; waf [label="F5 virtual service\nWAF and load balancing"]; backend [label="Application backend"]; owner [label="Application owners"]; client->dns [label=" name query"]; dns->client [label=" service address"]; client->path [label=" request"]; path->waf->backend; owner->waf [style=dashed,label=" expected behavior"]; owner->backend [style=dashed,label=" request format"];
+}

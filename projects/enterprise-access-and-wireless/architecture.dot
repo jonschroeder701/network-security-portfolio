@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Aruba ClearPass and wireless operations", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+issue [label="Endpoint connectivity symptom"]; access [label="Access / identity track"]; wlan [label="Wireless track"]; prof [label="Device profile and\nMAC authorization"]; radio [label="AP availability and\nchannel conditions"]; heat [label="Coverage observations"]; nac [label="ClearPass scope\n30 properties",fillcolor="#d6f2e6"]; wi [label="Wireless scope\n6 properties",fillcolor="#d6f2e6"]; issue->access; issue->wlan; access->prof->nac; wlan->radio; wlan->heat; radio->wi; heat->wi;
+}

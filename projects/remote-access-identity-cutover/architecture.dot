@@ -1,0 +1,7 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Authentication migration  |  four VPNs", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+subgraph cluster_trust { label="Trust handoff"; infra [label="Identity team\nMetadata and certificates"]; new [label="New firewall profiles\nSAML and certificate trust"]; old [label="Retained profiles\nKnown rollback point",fillcolor="#fff2d9"]; infra -> new; }
+user [label="Remote client"]; gate [label="Portal and gateway\nProfile selection"]; tunnel [label="Established tunnel"]; app [label="Protected service",fillcolor="#d6f2e6"]; user -> gate; new -> gate [label=" selected"]; old -> gate [style=dashed,label=" rollback"]; gate -> tunnel -> app;
+}

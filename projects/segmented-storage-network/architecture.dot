@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Switching and storage integration  |  five sites", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+roles [label="Infrastructure requirements"]; mirror [label="Mirror VLAN"]; storage [label="Storage-access VLAN"]; trunks [label="Trunk extension\nLayer 2 only",fillcolor="#e0e9fa"]; db [label="Database data ports"]; mg [label="Management ports"]; dgw [label="Database SVI"]; mgw [label="Management SVI"]; roles->mirror; roles->storage; roles->db; roles->mg; mirror->trunks; storage->trunks; db->dgw; mg->mgw;
+}
