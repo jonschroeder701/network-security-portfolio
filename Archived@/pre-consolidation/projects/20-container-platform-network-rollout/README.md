@@ -1,0 +1,38 @@
+# P20 — Regional container-platform network rollout
+
+**Status as of October 18, 2026:** Network design delivered; five-region rollout reported.
+
+[All projects](../README.md) · [Architecture](architecture.md) · [Implementation and validation](runbook.md) · [Evidence](evidence.md) · [Detailed notes](technical-notes.md)
+
+## Problem
+
+Provide segmented management, node, service and ingress networking for a new regional application platform alongside legacy services.
+
+## My contribution
+
+Designed VLANs, subnets, routing and firewall requirements for go-live; mapped central/cloud dependencies and coordinated staged application-origin transition.
+
+## Supported outcome
+
+Network design and implementation are supported by active VLAN/SVI snapshots, with a later update reporting five regional environments exclusively on the new platform. Kubernetes/software installation and every individual requirement’s acceptance are not implied.
+
+## Engineering details
+
+- Six roles are preserved: ALB management, management nodes, management services, cluster VIPs, workload nodes and workload services.
+- Three captured sites show six platform SVIs each, all up/up: 18 observations, not 18 unique role types.
+- Twelve DHCP helper statements occur across six node SVIs; these are relay statements, not twelve DHCP servers.
+- Service/data roles are not automatically Kubernetes pod/service CIDRs; CNI and overlay details are not established.
+- Cloudflare steering, public-origin/NAT identity, default routes and application tests were separate cutover gates.
+- Registry, identity, monitoring and partner requirements required functional-owner review; broad platform success does not certify every pending worksheet row.
+
+## Remaining evidence
+
+Need final per-region acceptance, NAT/source identity and selected platform/CNI details only if a reproducible deployment is desired.
+
+## How to read this case
+
+The narrative is based on the supplied reconciled inventory and change ledger. The diagram, runbook and any examples were reconstructed for this portfolio; they are not recovered production configurations or proof of a newly executed lab. Original logs, identities and proprietary network values are excluded. The 8 linked change records are evidence links, not a count of completed implementations.
+
+## Documentation and diagram package
+
+[Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)

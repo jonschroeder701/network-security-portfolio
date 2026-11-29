@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [All project entries](../projects/README.md) · [Security review](SECURITY_REVIEW.md)
 
-This is a **proposed cleanup roadmap**, not a record of files already moved or deleted. It preserves all unique technical work while reducing redundant navigation and conflicting claims.
+This is a working **consolidation and preservation register**. Four overlapping supplemental case folders were moved into `Archived@/pre-consolidation/`, and unique technical decisions were summarized into their canonical numbered projects. Original files are preserved by Git blob SHA; sensitive raw evidence has **not** been moved into this public archive.
 
 ## Current structure
 
@@ -18,14 +18,14 @@ The reviewed `main` tree contains 924 tracked files: 42 numbered professional wo
 | Azure lab narrative | `projects/AZURE_LAB/README.md` and `DOCS/` | Duplicate summaries only after confirming no lost unique steps |
 | Evidence | Per-case concise evidence and accepted validation | Very large raw ledgers/screenshot collections may belong in a separate **private** evidence archive |
 
-## Overlap crosswalk — no deletions approved yet
+## Overlap crosswalk — completed and pending
 
 | Existing pair | Preliminary decision | Reconciliation before move |
 | --- | --- | --- |
-| `18-sonicwall-fortigate-migration/` ↔ `two-site-firewall-replacement/` | Likely combine under P18 | Confirm sites/scope and the additional interruption/ADVPN evidence |
-| `20-container-platform-network-rollout/` ↔ `container-platform-network/` | Likely combine under P20 | Preserve per-origin ingress tests and the CNI ownership boundary |
-| `21-storage-application-network/` ↔ `segmented-storage-network/` | Likely combine under P21 | Preserve Layer 2 vs Layer 3 role mapping and endpoint acceptance |
-| `17-application-training-lab/` ↔ `field-services-network-lab/` | Likely combine under P17 | Preserve swap tests, class delivery details and FortiAP role caveat |
+| `18-sonicwall-fortigate-migration/` ↔ `two-site-firewall-replacement/` | Consolidated into P18; original archived | Confirm sites/scope and the additional interruption/ADVPN evidence |
+| `20-container-platform-network-rollout/` ↔ `container-platform-network/` | Consolidated into P20; original archived | Preserve per-origin ingress tests and the CNI ownership boundary |
+| `21-storage-application-network/` ↔ `segmented-storage-network/` | Consolidated into P21; original archived | Preserve Layer 2 vs Layer 3 role mapping and endpoint acceptance |
+| `17-application-training-lab/` ↔ `field-services-network-lab/` | Consolidated into P17; original archived | Preserve swap tests, class delivery details and FortiAP role caveat |
 | `22-application-api-network/` ↔ `application-delivery-waf/` | Related; keep separate pending confirmation | Verify same application/deployment and which WAF incidents belong to each |
 | `15-vpn-identity-tenant-migration/` ↔ `remote-access-identity-cutover/` | **Do not merge yet** | P15 says target migration deferred; other case reports four services moved and tested. Could be separate phases or projects |
 | `01-firewall-hardware-refresh/` ↔ `palo-alto-datacenter-refresh/` | **Do not merge yet** | P01 identifies PA-3440 replacement targets; older summary says PA-3200 to PA-5400. Dates and zero-downtime claims also differ |
@@ -52,12 +52,12 @@ The reviewed `main` tree contains 924 tracked files: 42 numbered professional wo
 - Rewrite publication instructions that still say the GitHub repository has not yet been created.
 - Do not treat historical professional evidence as permission to disclose private employers, customers, IP addresses, raw logs or source configurations.
 
-## Proposed implementation phases
+## Completed and remaining phases
 
-**Phase 1 — Navigation:** land safe README/index/link updates without moving content.  
+**Phase 1 — Navigation: COMPLETED in the consolidation PR.** The root README, project index, Azure lab links, validation summary and evidence guidance were updated.  
 **Phase 2 — Privacy:** audit screenshots, JSON/CSV, CLI transcriptions, Word/PDF metadata and Git history; rotate any exposed live secrets.  
-**Phase 3 — Deduplication:** reconcile factual conflicts, move *unique* detail to canonical projects, fix internal links and verify documentation tests.  
+**Phase 3 — Deduplication: PARTIAL.** Four strong overlap pairs were moved to the public archive and unique points incorporated. P01/P15/P22/P14 distinctions remain unresolved and were intentionally left untouched.  
 **Phase 4 — Archive:** move non-public raw evidence to a **separate private repository or local archive** rather than a hidden subfolder of this public repository. Remove redundant public copies only after review and proper history remediation.  
 **Phase 5 — Validation:** test links, diagrams, examples and public navigation using a signed-out browser.
 
-No bulk project deletion, history rewrite, or main-branch force-push is part of this documentation proposal.
+This pass does **not** rewrite Git history or move sensitive Azure exports into `Archived@`. Archival inside a public repository **does not** sanitize information; private storage and history remediation require a separate security workflow.

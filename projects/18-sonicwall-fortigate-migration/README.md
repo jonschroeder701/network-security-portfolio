@@ -35,3 +35,9 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 ## Documentation and diagram package
 
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
+
+## Additional edge-to-cloud cutover analysis (consolidated case study)
+
+The supplemental account describes the site's **DHCP/gateway, interface, NAT, ADVPN and OSPF** dependencies and application verification through a data-center hub. This is **on-premises network work**; it does not establish that I provisioned the cloud service behind the hub. The supplemental narrative reports an interruption of **less than one minute** during routing convergence, whereas the earlier P18 evidence lacks independent timing output. Preserve that as a reported observation—not a verified per-site outage metric. Appliance count alone does not establish the final HA design.
+
+The original explanatory [case narrative](../../Archived@/pre-consolidation/projects/two-site-firewall-replacement/README.md), [technical routing decisions](../../Archived@/pre-consolidation/projects/two-site-firewall-replacement/engineering-notes.md), [cutover/rollback worksheet](../../Archived@/pre-consolidation/projects/two-site-firewall-replacement/cutover-review.md), [synthetic YAML intent](../../Archived@/pre-consolidation/projects/two-site-firewall-replacement/edge-migration.yaml), and [validation limitations](../../Archived@/pre-consolidation/projects/two-site-firewall-replacement/validation.md) remain available in `Archived@`.

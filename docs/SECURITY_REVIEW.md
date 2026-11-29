@@ -34,3 +34,7 @@ Azure subscription or tenant identifiers are **not by themselves authentication 
 - Review user/account header data, personal browser tabs, filenames, PDFs, Office metadata, and image embedded text as well as CLI output.
 
 **Not performed by this change:** no source screenshots edited, exports removed, Git history rewritten, accounts changed, tokens rotated or security settings modified.
+
+## Public archive warning
+
+`Archived@/` is **public** because this repository is public. It holds only prior versions of the currently public **documentation and synthetic supplemental case-study assets** changed or removed by the consolidation. No raw Azure screenshots, credential-bearing exports or prior sensitive Git history were intentionally added to the archive. Do **not** move unredacted files there to “hide” them; old commits remain accessible until Git history is separately remediated.

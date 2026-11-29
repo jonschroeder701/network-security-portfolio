@@ -10,7 +10,7 @@
 | Cisco Nexus/Catalyst/ASA | P04, P13, P19, P20, P21, P29, P34 | Architecture, staging, switching/routing and incident analysis |
 | F5 WAF/LTM/F5OS | P03, P07, P12, P22, P35 | App delivery/security troubleshooting, HA/trust and platform recovery |
 | BGP/OSPF/EIGRP/DMVPN | P13, P26, P34 | Route propagation and return-path work; routing-engine conversion is an assessment |
-| Azure/AWS networking | P15, P22, P33, P34 | Connectivity/identity dependencies and collaboration; no blanket cloud-platform ownership |
+| Azure/AWS networking | [Personal Azure lab](../projects/AZURE_LAB/README.md), P15, P22, P33, P34 | Separate hands-on Azure hub/spoke, NSGs, NVA, Private Endpoint, managed identity, VPN/BGP and bounded Bicep practice from enterprise project collaborations; AWS Terraform exercise documented separately if published |
 | DNS/DHCP/IPAM/AAA | P03, P05, P09, P20, P36, P40 | Dependency integration, relay, management updates and lifecycle cleanup |
 | Automation/API/data handling | P08, P14, P28 | API consumption; personal CLI script authorship; collaborative monitoring automation |
 | Logging/monitoring | P24, P28, P35 | Capacity/recovery and transport investigation; connected platform access is not every dashboard's authorship |

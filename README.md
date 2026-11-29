@@ -36,4 +36,4 @@ The structured professional-work snapshot primarily reflects records reconciled 
 
 The repository also includes [synthetic examples](examples/README.md), [validation tools](tools/README.md), and [documentation templates](templates/README.md). These are supporting assets, not substitutes for project-specific engineering evidence.
 
-**Navigation note:** Additional older write-ups are still retained while overlapping scopes and hardware/status conflicts are reconciled. See the [consolidation plan](docs/CONSOLIDATION_PLAN.md) before treating similar folder names as duplicate implementations.
+**Navigation note:** Four overlapping case studies have been integrated into their numbered project narratives; complete original companion files are retained in [Archived@](Archived@/README.md). Remaining scope/hardware/status conflicts are tracked in the [consolidation register](docs/CONSOLIDATION_PLAN.md).

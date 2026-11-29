@@ -36,3 +36,9 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 ## Documentation and diagram package
 
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
+
+## Individual ingress and dependency-path verification (consolidated case study)
+
+The supplemental case explains the distinction between successful DNS/weighted steering and **direct testing of each of four origin IP paths**. It describes implemented VLANs/SVIs, relay on relevant node networks, FQDN-based dependency policy and validation across the four origins. Its eight-slot origin/HA worksheet is intentionally **not** evidence of eight successful executed tests; the supported record is the four-origin check. A successful network handoff does not establish authorship of the Kubernetes/Tanzu application installation.
+
+Preserved sources: [original account](../../Archived@/pre-consolidation/projects/container-platform-network/README.md), [low-level design decisions](../../Archived@/pre-consolidation/projects/container-platform-network/engineering-notes.md), [origin coverage worksheet](../../Archived@/pre-consolidation/projects/container-platform-network/origin-coverage.csv), [synthetic site-role YAML](../../Archived@/pre-consolidation/projects/container-platform-network/site-roles.yaml), and [validation boundary](../../Archived@/pre-consolidation/projects/container-platform-network/validation.md).

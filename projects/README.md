@@ -55,16 +55,16 @@ These **42 catalog identifiers** preserve the work-inventory taxonomy. They incl
 | P41 | [Hosted-firewall physical and cross-Panorama migration](41-hosted-firewall-manager-migration/README.md) | Migration supported; overlapping cleanup work |
 | P42 | [Nexus NX-OS ISSU qualification](42-nexus-issu-program/README.md) | Planning/qualification only; production upgrades unverified |
 
-## Additional engineering narratives
+## Additional and archived engineering narratives
 
-These shorter case studies often describe **overlapping scope** from a different angle, with independent diagrams and example worksheets. They remain available while the underlying evidence and claims are reconciled; do not add their outcomes to related numbered cases as if they were separate implementations.
+Four high-confidence overlapping cases (firewall cutover, container networking, storage and training lab) have been **consolidated into P18/P20/P21/P17**. Their original files and examples are preserved in the publicly viewable `Archived@/pre-consolidation/` folder. Remaining independent cases are still available below. Do not add archived and current outcomes as if they were independent implementations.
 
 | Additional case study | Related numbered case / note |
 |---|---|
-| [Two-site firewall replacement](two-site-firewall-replacement/README.md) | Likely related to P18; preserves cutover/acceptance detail |
-| [Container-platform network](container-platform-network/README.md) | Likely related to P20; preserves individual ingress-test detail |
-| [Segmented storage network](segmented-storage-network/README.md) | Likely related to P21; preserves switching and host-port detail |
-| [Field-services training lab](field-services-network-lab/README.md) | Likely related to P17; preserves practical training/swap tests |
+| [Two-site firewall replacement](../Archived@/pre-consolidation/projects/two-site-firewall-replacement/README.md) | Consolidated into P18; archived cutover/acceptance detail |
+| [Container-platform network](../Archived@/pre-consolidation/projects/container-platform-network/README.md) | Consolidated into P20; archived four-origin test detail |
+| [Segmented storage network](../Archived@/pre-consolidation/projects/segmented-storage-network/README.md) | Consolidated into P21; archived L2/L3 and port detail |
+| [Field-services training lab](../Archived@/pre-consolidation/projects/field-services-network-lab/README.md) | Consolidated into P17; archived training and swap detail |
 | [Application delivery through DNS, firewalls and F5](application-delivery-waf/README.md) | Possibly related to P22; confirm deployment identity before merge |
 | [Remote-access identity cutover](remote-access-identity-cutover/README.md) | Possibly related to P15; **status conflicts** and may be different phases |
 | [Voice firewall discovery](voice-firewall-discovery/README.md) | Distinct case; retain for its firewall-log-based discovery methodology |
@@ -77,6 +77,6 @@ These shorter case studies often describe **overlapping scope** from a different
 
 ## Deeper supporting material
 
-[Selected engineering-case index](engineering-case-studies.md) · [Evidence rules](../docs/EVIDENCE.md) · [Documentation gaps](../docs/DOCUMENTATION_GAPS.md) · [Skills matrix](../docs/SKILLS_INDEX.md)
+[Selected engineering-case index](../Archived@/pre-consolidation/projects/engineering-case-studies.md) · [Evidence rules](../docs/EVIDENCE.md) · [Documentation gaps](../docs/DOCUMENTATION_GAPS.md) · [Skills matrix](../docs/SKILLS_INDEX.md)
 
 **Editorial rule:** For each project, lead with the problem, personal contribution, supported outcome, architecture and validation. Keep detailed runbooks, original sanitized scripts and evidence notes as expandable supporting material rather than repeating the same narrative in every file.
