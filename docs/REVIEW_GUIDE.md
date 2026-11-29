@@ -6,6 +6,7 @@ For a short review, read a project's **Problem**, **My contribution** and **Supp
 
 | Interest | Recommended sequence | What to look for |
 |---|---|---|
+| Hands-on Azure cloud networking | [Azure lab](../projects/AZURE_LAB/README.md) → [architecture](../projects/AZURE_LAB/DOCS/architecture.md) → [validation](../projects/AZURE_LAB/DOCS/validation.md) | Hub/spoke return paths, NSG precedence, Private Endpoint and managed identity; bounded module limits |
 | Network security engineering | P14 → P02 → P05 → P37 | Scope, dependencies, App-ID, rule governance and evidence-aware validation |
 | Data-center networking | P01 → P03 → P04 → P19 | Physical/logical coupling, HA, management dependencies and rollback gates |
 | Application delivery | P22 → P07 → P35 → P12 | Listener/backend separation, WAF visibility, source identity and recovery |
@@ -19,3 +20,7 @@ The project index links every ID. The evidence ledger is supporting detail, not 
 ## Suggested case-study conversation
 
 Explain the original problem and your responsibility. Walk through the diagram, identify the hardest dependency and describe the specific action you took. Show how you checked the result and what remained outside your evidence or ownership. Use exact counts only with their units and source meaning.
+
+## Legacy and overlapping narratives
+
+The [unified project index](../projects/README.md) includes eight additional narratives and two older summaries; see the [crosswalk](CONSOLIDATION_PLAN.md) before combining outcomes or equipment counts.

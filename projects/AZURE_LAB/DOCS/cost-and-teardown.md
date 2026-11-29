@@ -24,7 +24,7 @@ Do not use fictional cost figures. For actual dollars, use Azure Cost Management
 
 ## Guarded teardown strategy
 
-The `scripts/teardown-lab.sh` script **does not execute deletion unless you enter an explicit confirmation phrase and opt in**. Review inventory, locks and subscription before using it. The script intentionally does not delete `NetworkWatcherRG`.
+The `../SCRIPTS/teardown-lab.sh` script **does not execute deletion unless you enter an explicit confirmation phrase and opt in**. Review inventory, locks and subscription before using it. The script intentionally does not delete `NetworkWatcherRG`.
 
 Manual path:
 
