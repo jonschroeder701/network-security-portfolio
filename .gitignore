@@ -22,3 +22,14 @@
 .DS_Store
 Thumbs.db
 
+
+# Python and local build files
+__pycache__/
+*.py[cod]
+# Do not stage raw/private uploads or packet captures
+private-*/
+upload/
+raw-evidence/
+*.pcap
+*.pcapng
+*.zip

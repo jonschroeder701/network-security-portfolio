@@ -32,4 +32,4 @@ Stop on unexpected scope, loss of recovery access or unexplained behavior. Prese
 
 The specific outstanding evidence is: Need final DHCP ownership, remaining wireless checks and class attendance/assessment if those metrics are desired. Referenced unsupplied manuals were not read in this update.
 
-Use the [change template](../../templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../templates/INCIDENT_REVIEW.md) where diagnosis is still open.
+Use the [change template](../../resources/templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../resources/templates/INCIDENT_REVIEW.md) where diagnosis is still open.

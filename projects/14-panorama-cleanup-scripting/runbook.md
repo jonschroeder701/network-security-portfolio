@@ -6,7 +6,7 @@
 
 Personally authored ordered CLI merge scripts for two environments; reviewed and hardened rules, disabled unused rules, standardized profiles/tags and reconciled local/Shared references.
 
-Cleanup completion is confirmed. Approximately **2,000 reviewed rules** (subset of the [approximately 10,000-rule program](../firewall-policy-cleanup/README.md)) were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
+Cleanup completion is confirmed. Approximately **2,000 reviewed rules** (subset of the [approximately 10,000-rule program](../47-firewall-policy-cleanup/README.md)) were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
 
 ## Reconstructed workflow and acceptance checks
 
@@ -32,4 +32,4 @@ Stop on unexpected scope, loss of recovery access or unexplained behavior. Prese
 
 The specific outstanding evidence is: Sanitized original command transcriptions are now included; dated execution/validation output remains useful. No measured labor savings or security-effectiveness percentage is available.
 
-Use the [change template](../../templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../templates/INCIDENT_REVIEW.md) where diagnosis is still open.
+Use the [change template](../../resources/templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../resources/templates/INCIDENT_REVIEW.md) where diagnosis is still open.

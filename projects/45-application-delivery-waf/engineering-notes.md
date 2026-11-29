@@ -6,7 +6,7 @@ I worked with the application owners on URL formatting, response-code expectatio
 
 ![Separating a WAF decision from a backend response — illustrative low-level view](detail.svg)
 
-[Editable diagram](detail.dot) · [virtual-service-intent.yaml](<virtual-service-intent.yaml>)
+[Editable diagram](detail.dot) · [virtual-service-intent.yaml](virtual-service-intent.yaml)
 
 ## How to read the example
 

@@ -12,7 +12,7 @@ from validate_repo import network_findings, text_findings
 
 
 def fixture(path):
-    return json.loads((ROOT / 'examples' / path).read_text())
+    return json.loads((ROOT / 'resources' / 'examples' / path).read_text())
 
 
 class StockTests(unittest.TestCase):

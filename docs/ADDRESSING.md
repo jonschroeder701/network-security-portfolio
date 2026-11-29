@@ -13,7 +13,7 @@ All values below are new portfolio fixtures. They are not original or anonymized
 | Home LAN PAC exception | 192.168.50.0/24 | Explicit local DIRECT exception in the synthetic PAC |
 | Illustrative public egress/VIPs | 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24 | Documentation-only, not Internet-routable endpoints |
 
-The fixture [network register](../examples/network-intent.json) gives exact subnets, VLAN IDs, gateways and host assignments. A missing gateway means none is specified for that role; the tool does not invent a routed storage SVI. Parent reservations and child example networks are not simultaneously configured interfaces.
+The fixture [network register](../resources/examples/network-intent.json) gives exact subnets, VLAN IDs, gateways and host assignments. A missing gateway means none is specified for that role; the tool does not invent a routed storage SVI. Parent reservations and child example networks are not simultaneously configured interfaces.
 
 Names use `example.net` and functional labels such as `dc-a-oobm-fw-01.example.net`, `dc-b-api-gw-01.example.net`, `qa-waf-vip.example.net` and `ops-log-worker-01.example.net`. The examples use subdomains consistently but do not create DNS records.
 

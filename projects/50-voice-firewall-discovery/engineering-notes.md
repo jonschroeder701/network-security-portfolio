@@ -6,7 +6,7 @@ The original work began without a reliable inter-property voice map. I used fire
 
 ![Turning an observed session into a bounded rule — illustrative low-level view](detail.svg)
 
-[Editable diagram](detail.dot) · [flow-review.csv](<flow-review.csv>)
+[Editable diagram](detail.dot) · [flow-review.csv](flow-review.csv)
 
 ## How to read the example
 

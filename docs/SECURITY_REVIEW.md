@@ -1,6 +1,6 @@
 # Azure evidence security review and publication status
 
-[Portfolio](../README.md) · [Azure lab](../projects/AZURE_LAB/README.md) · [Public evidence](../projects/AZURE_LAB/PUBLIC_EVIDENCE/README.md) · [Encrypted backup](../Archived@/azure-originals-encrypted/README.md)
+[Portfolio](../README.md) · [Azure lab](../projects/01-AZURE_LAB/README.md) · [Public evidence](../projects/01-AZURE_LAB/PUBLIC_EVIDENCE/README.md) · [Encrypted backup](../Archived@/azure-originals-encrypted/README.md)
 
 ## Current-tree sanitization — November 29, 2026
 
@@ -18,7 +18,7 @@ The active public evidence folder was reduced from **303 raw evidence screenshot
 ## Verification and next steps
 
 1. Check the [encrypted archive manifest](../Archived@/azure-originals-encrypted/manifest.json), its ciphertext SHA-256 digest and the privately held decryption key.
-2. Review the [four curated screenshots](../projects/AZURE_LAB/PUBLIC_EVIDENCE/README.md) without signing in; verify no account identity, tenant, subscription, access token or billing data is visible.
+2. Review the [four curated screenshots](../projects/01-AZURE_LAB/PUBLIC_EVIDENCE/README.md) without signing in; verify no account identity, tenant, subscription, access token or billing data is visible.
 3. **Completed:** replaced `main` with a new root commit after verifying the encrypted archive. The active branch history no longer reaches the original Azure screenshots.
 4. **Pending GitHub Support:** prior pull-request references and some historical SHA-based URLs are still accessible. Ask GitHub Support whether it can dereference the affected PRs and purge cached objects. See [GitHub support handoff](GITHUB_SUPPORT_PURGE.md).
 5. If any active credential is identified, revoke or rotate it. Rewrite/redaction alone does not invalidate a compromised secret.

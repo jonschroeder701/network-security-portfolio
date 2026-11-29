@@ -17,7 +17,7 @@ I concentrated on a three-VNet hub-and-spoke topology, a Linux forwarding NVA, N
 
 ## My final core architecture
 
-![My core Azure hub-and-spoke architecture](../architecture/hub-spoke.svg)
+![My core Azure hub-and-spoke architecture](ARCHITECTURE/hub-spoke.svg)
 
 | Layer | Resources / configuration | Role in my lab |
 | --- | --- | --- |
@@ -406,7 +406,7 @@ I then stopped one backend's web service and tested new connections after health
 
 I installed Bicep and authored a small, parameterized template for a separate practice network in `rg-azlab-iac`. It created an NSG (`practice-nsg`), a VNet (`practice-vnet`, `10.80.0.0/16`), and subnet `snet-workload`, with a rule named `AllowInternalWeb` allowing TCP 8080 from the practice VNet address range. The subnet CIDR was a parameter, initially `10.80.1.0/24`. I set `defaultOutboundAccess: false` and attached the NSG to the subnet.
 
-The actual Bicep file is maintained separately at [`../iac/network.bicep`](../iac/network.bicep). This example **did not deploy** the three-VM core lab.
+The actual Bicep file is maintained separately at [`EVIDENCE/LAB%2012%20-%20BICEP%20IaC/network.bicep`](EVIDENCE/LAB%2012%20-%20BICEP%20IaC/network.bicep). This example **did not deploy** the three-VM core lab.
 
 ```bash
 az bicep build --file ~/azlab/network.bicep

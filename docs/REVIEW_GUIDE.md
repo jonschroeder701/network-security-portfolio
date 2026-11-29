@@ -6,7 +6,7 @@ For a short review, read a project's **Problem**, **My contribution** and **Supp
 
 | Interest | Recommended sequence | What to look for |
 |---|---|---|
-| Hands-on Azure cloud networking | [Azure lab](../projects/AZURE_LAB/README.md) → [architecture](../projects/AZURE_LAB/DOCS/architecture.md) → [validation](../projects/AZURE_LAB/DOCS/validation.md) | Hub/spoke return paths, NSG precedence, Private Endpoint and managed identity; bounded module limits |
+| Hands-on Azure cloud networking | [Azure lab](../projects/01-AZURE_LAB/README.md) → [architecture](../projects/01-AZURE_LAB/DOCS/architecture.md) → [validation](../projects/01-AZURE_LAB/DOCS/validation.md) | Hub/spoke return paths, NSG precedence, Private Endpoint and managed identity; bounded module limits |
 | Network security engineering | P14 → P02 → P05 → P37 | Scope, dependencies, App-ID, rule governance and evidence-aware validation |
 | Data-center networking | P01 → P03 → P04 → P19 | Physical/logical coupling, HA, management dependencies and rollback gates |
 | Application delivery | P22 → P07 → P35 → P12 | Listener/backend separation, WAF visibility, source identity and recovery |
@@ -27,7 +27,7 @@ The [unified project index](../projects/README.md) includes eight additional nar
 
 ## Engineer-confirmed project distinctions
 
-- [PA-3440 hardware refresh](../projects/01-firewall-hardware-refresh/README.md) and [separate PA-5400-family refresh](../projects/palo-alto-datacenter-refresh/README.md): both zero downtime.
+- [PA-3440 hardware refresh](../projects/03-firewall-hardware-refresh/README.md) and [separate PA-5400-family refresh](../projects/48-palo-alto-datacenter-refresh/README.md): both zero downtime.
 - [Completed multi-phase VPN identity migration](../projects/15-vpn-identity-tenant-migration/README.md): historical rollback is not final status.
-- [Agentic AP and BeOnPay](../projects/application-delivery/README.md): two distinct successful IGT application projects.
-- [2,000-rule scripted subset](../projects/14-panorama-cleanup-scripting/README.md) within [10,000-rule cleanup program](../projects/firewall-policy-cleanup/README.md).
+- [Agentic AP and BeOnPay](../projects/44-application-delivery/README.md): two distinct successful IGT application projects.
+- [2,000-rule scripted subset](../projects/14-panorama-cleanup-scripting/README.md) within [10,000-rule cleanup program](../projects/47-firewall-policy-cleanup/README.md).

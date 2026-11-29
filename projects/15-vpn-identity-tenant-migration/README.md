@@ -14,7 +14,7 @@ Diagnosed client/portal/SAML issues, compared metadata and return endpoints, cor
 
 ## Supported outcome
 
-An interim phase restored three VPN services to their working original-tenant settings while a directory synchronization dependency remained unresolved. **The overall migration was subsequently completed once the infrastructure team enabled IGT Entra ID to synchronize the necessary groups with Everi Active Directory**, as confirmed by the project engineer in November 2026. A related [four-VPN firewall-side cutover case](../remote-access-identity-cutover/README.md) describes the acceptance and fallback method. The three-service rollback and four-VPN cutover refer to phases/scope observations within the same migration; they must not be added together as seven migrations.
+An interim phase restored three VPN services to their working original-tenant settings while a directory synchronization dependency remained unresolved. **The overall migration was subsequently completed once the infrastructure team enabled IGT Entra ID to synchronize the necessary groups with Everi Active Directory**, as confirmed by the project engineer in November 2026. A related [four-VPN firewall-side cutover case](../49-remote-access-identity-cutover/README.md) describes the acceptance and fallback method. The three-service rollback and four-VPN cutover refer to phases/scope observations within the same migration; they must not be added together as seven migrations.
 
 ## Engineering details
 

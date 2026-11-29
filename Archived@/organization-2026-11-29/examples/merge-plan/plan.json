@@ -1,0 +1,237 @@
+{
+  "synthetic": true,
+  "scope": [
+    "Shared",
+    "dc-a-lab",
+    "dc-b-lab"
+  ],
+  "category_order": [
+    "tags",
+    "regions",
+    "addresses",
+    "address-groups",
+    "applications",
+    "application-groups",
+    "application-filters",
+    "services",
+    "service-groups",
+    "profiles",
+    "profile-groups",
+    "log-settings",
+    "pre-rulebase",
+    "post-rulebase"
+  ],
+  "steps": [
+    {
+      "scope": "Shared",
+      "category": "tags",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "tags",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "tags",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "regions",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "regions",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "regions",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "addresses",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "addresses",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "addresses",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "address-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "address-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "address-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "applications",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "applications",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "applications",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "application-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "application-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "application-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "application-filters",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "application-filters",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "application-filters",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "services",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "services",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "services",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "service-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "service-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "service-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "profiles",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "profiles",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "profiles",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "profile-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "profile-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "profile-groups",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "log-settings",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "log-settings",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "log-settings",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "pre-rulebase",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "pre-rulebase",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "pre-rulebase",
+      "operation": "review-only"
+    },
+    {
+      "scope": "Shared",
+      "category": "post-rulebase",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-a-lab",
+      "category": "post-rulebase",
+      "operation": "review-only"
+    },
+    {
+      "scope": "dc-b-lab",
+      "category": "post-rulebase",
+      "operation": "review-only"
+    }
+  ],
+  "note": "42 review-only entries. This is not the original 476-command script and contains no deployable partial-load commands."
+}

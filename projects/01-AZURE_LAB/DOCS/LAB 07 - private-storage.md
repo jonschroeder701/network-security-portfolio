@@ -47,7 +47,7 @@ az storage account show -g "$RG" -n "$ST"   --query '{PublicNetwork:publicNetwor
 az role assignment list --assignee "$APP_PRINCIPAL" --scope "$CONTAINER_SCOPE"   --include-inherited --query '[].{Role:roleDefinitionName,Scope:scope}' -o table
 ```
 
-Use [`scripts/readblob-managed-identity.sh`](../scripts/readblob-managed-identity.sh) *inside the guest*, or send it with Run Command after setting `ST_ACCOUNT`. It requests a token from IMDS without printing it and performs the HTTPS request. The recorded restored read returned **HTTP 200** and `Azure private storage lab succeeded`.
+Use [`scripts/readblob-managed-identity.sh`](../SCRIPTS/readblob-managed-identity.sh) *inside the guest*, or send it with Run Command after setting `ST_ACCOUNT`. It requests a token from IMDS without printing it and performs the HTTPS request. The recorded restored read returned **HTTP 200** and `Azure private storage lab succeeded`.
 
 ## Shell interpreter correction
 

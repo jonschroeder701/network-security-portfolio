@@ -15,7 +15,7 @@ The reviewed `main` tree contains 924 tracked files: 42 numbered professional wo
 | Public landing page | `README.md` | `README_work.md` (merge useful sections, then remove) |
 | Professional case directory | `projects/README.md` | `projects/engineering-case-studies.md` as a competing index; keep detail temporarily |
 | Visitor orientation | The root README + `docs/REVIEW_GUIDE.md` | `START_HERE.md` written for an unuploaded ZIP |
-| Azure lab narrative | `projects/AZURE_LAB/README.md` and `DOCS/` | Duplicate summaries only after confirming no lost unique steps |
+| Azure lab narrative | `projects/01-AZURE_LAB/README.md` and `DOCS/` | Duplicate summaries only after confirming no lost unique steps |
 | Evidence | Per-case concise evidence and accepted validation | Very large raw ledgers/screenshot collections may belong in a separate **private** evidence archive |
 
 ## Overlap crosswalk — completed and pending

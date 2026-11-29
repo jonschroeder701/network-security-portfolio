@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "items": [
+    {
+      "site": "dc-a",
+      "sku": "vendor-a-10g-sr-qualified",
+      "on_hand": 12,
+      "reserved": 2,
+      "incoming": 0,
+      "target": 16
+    },
+    {
+      "site": "dc-b",
+      "sku": "vendor-a-10g-sr-qualified",
+      "on_hand": null,
+      "reserved": 0,
+      "incoming": 0,
+      "target": 16
+    },
+    {
+      "site": "dc-a",
+      "sku": "vendor-b-10g-sr-qualified",
+      "on_hand": 4,
+      "reserved": 0,
+      "incoming": 4,
+      "target": 6
+    },
+    {
+      "site": "dc-a",
+      "sku": "om4-lc-lc-10m",
+      "on_hand": 20,
+      "reserved": 4,
+      "incoming": 0,
+      "target": 24
+    }
+  ]
+}

@@ -18,7 +18,7 @@ Both site cutovers were complete: the secondary-site completion was reported on 
 
 ## Engineering details
 
-- The replacement workbook identifies eight PA-3440 targets: six replace PA-5220 and two replace PA-3250 devices. These hardware details apply **to this PA-3440 project only**. A distinct PA-3200-to-PA-5400-family refresh is documented [separately](../palo-alto-datacenter-refresh/README.md).
+- The replacement workbook identifies eight PA-3440 targets: six replace PA-5220 and two replace PA-3250 devices. These hardware details apply **to this PA-3440 project only**. A distinct PA-3200-to-PA-5400-family refresh is documented [separately](../48-palo-alto-datacenter-refresh/README.md).
 - Four HA pairs span two sites. Sixteen old/new configuration archives are evidence snapshots, not sixteen unique deployed appliances.
 - Local interface/zone ownership initially caused policy-push failures despite successful template pushes. Reconcile the effective configuration before moving cables.
 - Copper/fiber differences affected aggregate members and HA monitoring. Staging link-monitor state must be distinguished from an actual production fault.

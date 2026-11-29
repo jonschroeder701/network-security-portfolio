@@ -104,17 +104,19 @@ def anchors(text):
 
 def validate(root=ROOT):
     errors = []; checked = 0
+    source_catalog = json.loads((root / 'portfolio-manifest.json').read_text())
+    source_project_dirs = {p['path'].split('/')[1] for p in source_catalog['projects']}
     for path in sorted(root.rglob('*')):
         rel = path.relative_to(root)
         if any(x in {'.git', '__pycache__', 'Archived@'} for x in rel.parts): continue
         # The merged Azure lab includes original screenshots/exports and a separate
         # documentation provenance model. Do not misclassify real lab addresses
         # using the synthetic-only register for the professional case fixtures.
-        if len(rel.parts) >= 2 and rel.parts[0] == 'projects' and rel.parts[1] == 'AZURE_LAB':
+        if len(rel.parts) >= 2 and rel.parts[0] == 'projects' and rel.parts[1] == '01-AZURE_LAB':
             continue
         # Auxiliary narrative cases are preserved separately from the P01-P42
         # synthetic fixture registry; the source-aware public audit is distinct.
-        if len(rel.parts) >= 2 and rel.parts[0] == 'projects' and rel.parts[1] not in {'README.md'} and not re.match(r'^\d{2}-', rel.parts[1]):
+        if len(rel.parts) >= 2 and rel.parts[0] == 'projects' and rel.parts[1] not in source_project_dirs:
             continue
         if path.is_symlink(): errors.append(f'{rel}: symlink prohibited'); continue
         if not path.is_file(): continue
@@ -176,7 +178,7 @@ def validate(root=ROOT):
         rendered_ids += re.findall(r'^## (SC\d{4})$', path.read_text(), re.M)
     if collections.Counter(rendered_ids) != collections.Counter(r['record_id'] for r in rows):
         errors.append('monthly ledger omitted or duplicated a record')
-    errors += network_findings(json.loads((root / 'examples/network-intent.json').read_text()))
+    errors += network_findings(json.loads((root / 'resources/examples/network-intent.json').read_text()))
     return checked, errors
 
 

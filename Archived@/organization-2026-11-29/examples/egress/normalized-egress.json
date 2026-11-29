@@ -1,0 +1,171 @@
+{
+  "schema": "portfolio.egress.v1",
+  "data_class": "synthetic normalized fixture; not vendor response schema",
+  "locations": [
+    {
+      "location": "lab-region-01",
+      "active_egress": [
+        "203.0.113.1",
+        "203.0.113.2"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.101",
+        "auth_cache": "198.51.100.101"
+      }
+    },
+    {
+      "location": "lab-region-02",
+      "active_egress": [
+        "203.0.113.3",
+        "203.0.113.4"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.102",
+        "auth_cache": "198.51.100.102"
+      }
+    },
+    {
+      "location": "lab-region-03",
+      "active_egress": [
+        "203.0.113.5",
+        "203.0.113.6"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.103",
+        "auth_cache": "198.51.100.103"
+      }
+    },
+    {
+      "location": "lab-region-04",
+      "active_egress": [
+        "203.0.113.7",
+        "203.0.113.8"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.104",
+        "auth_cache": "198.51.100.104"
+      }
+    },
+    {
+      "location": "lab-region-05",
+      "active_egress": [
+        "203.0.113.9",
+        "203.0.113.10"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.105",
+        "auth_cache": "198.51.100.105"
+      }
+    },
+    {
+      "location": "lab-region-06",
+      "active_egress": [
+        "203.0.113.11",
+        "203.0.113.12"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.106",
+        "auth_cache": "198.51.100.106"
+      }
+    },
+    {
+      "location": "lab-region-07",
+      "active_egress": [
+        "203.0.113.13",
+        "203.0.113.14"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.107",
+        "auth_cache": "198.51.100.107"
+      }
+    },
+    {
+      "location": "lab-region-08",
+      "active_egress": [
+        "203.0.113.15",
+        "203.0.113.16"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.108",
+        "auth_cache": "198.51.100.108"
+      }
+    },
+    {
+      "location": "lab-region-09",
+      "active_egress": [
+        "203.0.113.17",
+        "203.0.113.18"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.109",
+        "auth_cache": "198.51.100.109"
+      }
+    },
+    {
+      "location": "lab-region-10",
+      "active_egress": [
+        "203.0.113.19",
+        "203.0.113.20"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.110",
+        "auth_cache": "198.51.100.110"
+      }
+    },
+    {
+      "location": "lab-region-11",
+      "active_egress": [
+        "203.0.113.21",
+        "203.0.113.22"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.111",
+        "auth_cache": "198.51.100.111"
+      }
+    },
+    {
+      "location": "lab-region-12",
+      "active_egress": [
+        "203.0.113.23",
+        "203.0.113.24"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.112",
+        "auth_cache": "198.51.100.112"
+      }
+    },
+    {
+      "location": "lab-region-13",
+      "active_egress": [
+        "203.0.113.25",
+        "203.0.113.26"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.113",
+        "auth_cache": "198.51.100.113"
+      }
+    },
+    {
+      "location": "lab-region-14",
+      "active_egress": [
+        "203.0.113.27",
+        "203.0.113.28"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.114",
+        "auth_cache": "198.51.100.114"
+      }
+    },
+    {
+      "location": "lab-region-15",
+      "active_egress": [
+        "203.0.113.29",
+        "203.0.113.30"
+      ],
+      "other_addresses": {
+        "load_balancer": "192.0.2.115",
+        "auth_cache": "198.51.100.115"
+      }
+    }
+  ]
+}
