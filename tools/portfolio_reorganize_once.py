@@ -256,7 +256,7 @@ def main():
     # then repair inline project paths used in code fences or source references.
     changed_links=0
     for p in sorted(ROOT.rglob("*")):
-        if not p.is_file() or ".git" in p.parts or "Archived@" in p.parts:
+        if not p.is_file() or ".git" in p.parts or "Archived@" in p.parts or p.relative_to(ROOT).as_posix() in {SCRIPT, WORKFLOW}:
             continue
         if p.suffix.lower() not in STRINGS and p.name not in {".gitignore"}:
             continue
