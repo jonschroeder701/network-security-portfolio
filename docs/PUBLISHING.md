@@ -1,25 +1,28 @@
-# Publishing and maintaining the portfolio
+# Publishing and maintaining this GitHub portfolio
 
-The deliverable is a complete documentation repository folder. No GitHub account, repository URL or remote was supplied, and this build has not published anything.
+[Portfolio](../README.md) · [Consolidation register](CONSOLIDATION_PLAN.md) · [Security review](SECURITY_REVIEW.md) · [Archive](../Archived@/README.md)
 
-## First upload
+This is the **existing public repository** `jonschroeder701/network-security-portfolio`—not an unuploaded starter ZIP. The root `README.md` is the hiring-manager entry point; `projects/README.md` indexes the numbered projects, archived overlap cases and personal Azure lab.
 
-Review START_HERE.md and the featured cases. Choose a repository name and desired visibility. Add your public biography only if desired. Choose a license for material you have authority to license; no license is silently applied here. Keep source inventory/export files outside the public tree.
+## Safe update workflow
 
-From the extracted repository directory, run the offline checks documented in the root README. A local Git sequence, after installing/configuring Git, is:
+1. Work in a **feature branch**, not by force-pushing `main`.
+2. Audit changes for account IDs, credential material, internal hostnames, proprietary infrastructure descriptions, personal information and actual public endpoints.
+3. For files being **changed or removed**, preserve the original under `Archived@/pre-consolidation/<original-relative-path>` **only if it is already safe for public release**. Preserve Git blob bytes when possible. `Archived@` is public; sensitive originals belong in a **separate private backup** instead.
+4. Update links, diagrams and documentation indexes as part of the same change.
+5. Review the diff, link destinations, security alerts and CI before merging.
+6. Use a signed-out browser to verify the intended public-facing documents and navigation.
 
-```bash
-git init
-git add .
-git diff --cached --stat
-git diff --cached
-git commit -m "Add sanitized network engineering portfolio"
-```
+## Scope and provenance
 
-Then connect the repository you create on GitHub using its supplied remote instructions and push the reviewed commit. No placeholder remote or credentials are included. The `.github/workflows/validate.yml` workflow is optional; it validates documentation and offline examples on pushes and pull requests with read-only repository permissions.
+Original work, synthetic examples, and retrospective reconstructed runbooks must stay distinguishable. A planning artifact is not a completed production rollout; successful network connectivity is not full application or identity acceptance. Preserve original caveats and evidence boundaries.
 
-## Ongoing updates
+Do not publish raw employer source configurations, credential-bearing logs, identity claims, billing details, original ticket IDs or a real-to-fictional mapping key. Account and subscription GUIDs are not normally authentication secrets, but have no place in a curated portfolio screenshot unless deliberately cleared for release.
 
-Update a project's current outcome only when new evidence supports the same scope. Keep old failures/checkpoints in its notes. Add original scripts only after removing secrets and private identifiers, documenting authorship and testing against a synthetic fixture. Keep proposed, executed and accepted stages separate.
+## Git history and sensitive data
 
-If a case becomes large enough to stand alone, move it into a dedicated repository with its own overview, dependency/version notes, examples, tests and license choice. Keep this portfolio as the central index. A single well-explained repository is sufficient to begin.
+Replacing or deleting a file does **not** remove its older commits, forks or external clones. If a genuinely active credential is found, **revoke or rotate it immediately**. Make the repository private during work if practical, but remember previous copies may already exist. If necessary, plan a reviewed `git-filter-repo` history rewrite, verify all branches/tags and follow GitHub's sensitive-data removal guidance. Never store unredacted originals in a public `Archived@` folder.
+
+## Maintenance
+
+When two portfolios describe the same project, transfer distinctive design decisions, diagrams, tests and acceptance limitations into the canonical numbered project before archiving the supplemental case. Leave unresolved factual conflicts separate and documented rather than silently reconciling them. Professional case studies and personal labs must remain clearly labeled.

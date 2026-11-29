@@ -1,10 +1,16 @@
-# Project index
+# Project and case-study index
 
-[Portfolio overview](../README.md) · [Recommended reading](../docs/REVIEW_GUIDE.md) · [Remaining evidence](../docs/DOCUMENTATION_GAPS.md)
+[Portfolio home](../README.md) · [Reading guide](../docs/REVIEW_GUIDE.md) · [Consolidation crosswalk](../docs/CONSOLIDATION_PLAN.md)
 
-The 41 IDs preserve the inventory taxonomy. P33–P41 include recurring workstreams, and several projects overlap; this is not a claim of 41 unrelated completed implementations.
+## Personal hands-on lab
 
-| ID | Project / workstream | Latest supported status |
+**[Azure Network Security & Hybrid Networking Lab](AZURE_LAB/README.md)** — A 14-day personal lab with verified core transit, segmentation, private storage/managed identity and fault recovery, plus bounded optional modules and design-only hybrid topics.
+
+## Numbered professional projects and workstreams
+
+These **42 catalog identifiers** preserve the work-inventory taxonomy. They include completed efforts, partially completed changes, investigations, plans, and overlapping operational workstreams. They are **not** a claim of 42 independent successful deployments. Most status statements refer to the October 2026 source snapshot; read each case's limitations before quoting the outcome.
+
+| ID | Project / workstream | Latest supported status in source |
 |---|---|---|
 | P01 | [Two-data-center Internet and VPN firewall refresh](01-firewall-hardware-refresh/README.md) | Completed; follow-up failover confirmed |
 | P02 | [Local configuration reconciliation into Panorama](02-panorama-configuration-reconciliation/README.md) | Completed; zero downtime reported |
@@ -47,10 +53,30 @@ The 41 IDs preserve the inventory taxonomy. P33–P41 include recurring workstre
 | P39 | [Network software and content lifecycle](39-network-software-lifecycle/README.md) | Recurring maintenance; record-specific completion |
 | P40 | [Dependency-aware decommissioning and restoration](40-decommissioning-restoration/README.md) | Recurring operations; reversals preserved |
 | P41 | [Hosted-firewall physical and cross-Panorama migration](41-hosted-firewall-manager-migration/README.md) | Migration supported; overlapping cleanup work |
+| P42 | [Nexus NX-OS ISSU qualification](42-nexus-issu-program/README.md) | Planning/qualification only; production upgrades unverified |
 
-## October 21 documentation expansion
+## Additional and archived engineering narratives
 
-- [Ownership clarification](../docs/OWNERSHIP.md) applies to supplied work and source artifacts.
-- [Diagram atlas](../docs/DIAGRAM_ATLAS.md) includes a rendered SVG and editable source for every project.
-- [Documentation coverage](../docs/DOCUMENTATION_COVERAGE.md) maps every project to its documents and diagrams.
-- [Nexus ISSU program](../projects/42-nexus-issu-program/README.md) is newly included as a planning project.
+Four high-confidence overlapping cases (firewall cutover, container networking, storage and training lab) have been **consolidated into P18/P20/P21/P17**. Their original files and examples are preserved in the publicly viewable `Archived@/pre-consolidation/` folder. Remaining independent cases are still available below. Do not add archived and current outcomes as if they were independent implementations.
+
+| Additional case study | Related numbered case / note |
+|---|---|
+| [Two-site firewall replacement](../Archived@/pre-consolidation/projects/two-site-firewall-replacement/README.md) | Consolidated into P18; archived cutover/acceptance detail |
+| [Container-platform network](../Archived@/pre-consolidation/projects/container-platform-network/README.md) | Consolidated into P20; archived four-origin test detail |
+| [Segmented storage network](../Archived@/pre-consolidation/projects/segmented-storage-network/README.md) | Consolidated into P21; archived L2/L3 and port detail |
+| [Field-services training lab](../Archived@/pre-consolidation/projects/field-services-network-lab/README.md) | Consolidated into P17; archived training and swap detail |
+| [Application delivery through DNS, firewalls and F5](application-delivery-waf/README.md) | Possibly related to P22; confirm deployment identity before merge |
+| [Remote-access identity cutover](remote-access-identity-cutover/README.md) | Possibly related to P15; **status conflicts** and may be different phases |
+| [Voice firewall discovery](voice-firewall-discovery/README.md) | Distinct case; retain for its firewall-log-based discovery methodology |
+| [Enterprise access and wireless](enterprise-access-and-wireless/README.md) | Distinct operational scope; retain separate ClearPass and wireless counts |
+
+## Legacy summaries needing reconciliation
+
+- [Palo Alto data-center refresh](palo-alto-datacenter-refresh/README.md): hardware-family and timing/outcome claims conflict with the updated P01 source summary. Do not merge or feature it as identical to P01 until reconciled.
+- [Firewall policy cleanup](firewall-policy-cleanup/README.md): approximately 10,000 rules refers to a broader review scope, whereas P14 describes approximately 2,000 rules in a documented scripted cleanup. Avoid adding or conflating these counts.
+
+## Deeper supporting material
+
+[Selected engineering-case index](../Archived@/pre-consolidation/projects/engineering-case-studies.md) · [Evidence rules](../docs/EVIDENCE.md) · [Documentation gaps](../docs/DOCUMENTATION_GAPS.md) · [Skills matrix](../docs/SKILLS_INDEX.md)
+
+**Editorial rule:** For each project, lead with the problem, personal contribution, supported outcome, architecture and validation. Keep detailed runbooks, original sanitized scripts and evidence notes as expandable supporting material rather than repeating the same narrative in every file.

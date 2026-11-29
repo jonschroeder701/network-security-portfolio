@@ -37,3 +37,9 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
 
 [Additional engineering view](lab-service-roles.md)
+
+## Additional swap-method validation (consolidated case study)
+
+An accompanying project account records a roughly 90-minute virtual class for approximately 15 colleagues and **three reversible firewall-swap tests**. The observed interruption was reported at about five minutes including boot time; this is not a platform-availability SLA or a measured fleet-wide outcome. The two configurations were alternatives, **not an HA pair**. The FortiWiFi variant supplied DHCP, while the ASA variant used separate wireless; management, application, WAN, and external-integration roles had to be preserved at each switch.
+
+The detailed cable-role reasoning, original-report validation notes, and an explicitly synthetic DHCP configuration excerpt are preserved in the [archived companion narrative](../../Archived@/pre-consolidation/projects/field-services-network-lab/README.md), [engineering notes](../../Archived@/pre-consolidation/projects/field-services-network-lab/engineering-notes.md), and [CLI demonstration](../../Archived@/pre-consolidation/projects/field-services-network-lab/edge-dhcp.cli.txt). The FortiAP installation remains separately attributed without inventing its wiring in this topology.

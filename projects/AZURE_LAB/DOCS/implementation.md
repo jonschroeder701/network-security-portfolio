@@ -15,7 +15,7 @@ export LOC=eastus2
 az vm list -g "$RG" -d --query '[].{Name:name,State:powerState}' -o table
 ```
 
-**Account safety:** Set the subscription explicitly using your own private configuration; do not publish a hard-coded subscription GUID in the repo. [`scripts/`](../scripts/README.md) contains safer scripts that check context.
+**Account safety:** Set the subscription explicitly using your own private configuration; do not publish a hard-coded subscription GUID in the repo. [`scripts/`](../SCRIPTS/README.md) contains safer scripts that check context.
 
 ## Core resource inventory
 

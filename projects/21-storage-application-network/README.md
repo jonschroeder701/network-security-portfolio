@@ -35,3 +35,9 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 ## Documentation and diagram package
 
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
+
+## Role-based switching and site handoff (consolidated case study)
+
+The supplemental narrative reports a **five-site** storage/database network rollout. Mirror and storage-access roles were implemented as **Layer 2** VLAN paths without invented routing interfaces, while database and management used separate **Layer 3 SVIs**. Its captured example of four database hosts, eight data ports, four management ports and two extended existing trunks describes **one site**, not aggregate fleet totals. Port configuration and host attachment are separate checks; working storage replication, host bonding mode and failover were not established by the network evidence.
+
+The more detailed [source narrative](../../Archived@/pre-consolidation/projects/segmented-storage-network/README.md), [L2/L3 engineering decisions](../../Archived@/pre-consolidation/projects/segmented-storage-network/engineering-notes.md), [synthetic switch example](../../Archived@/pre-consolidation/projects/segmented-storage-network/switch-example.cli.txt), and [recorded validation](../../Archived@/pre-consolidation/projects/segmented-storage-network/validation.md) are retained under `Archived@`.
