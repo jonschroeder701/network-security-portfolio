@@ -23,3 +23,6 @@ A request that fails at the WAF presents differently from one that reaches the a
 **Agree on expected behavior.** I reconciled approved response codes and request-size requirements with the owners. The sources support delivery of the network path, without a claim that every later change request was closed.
 
 [Validation notes and limits](validation.md) · [Editable diagram source](architecture.dot)
+
+## Project identification and limits
+The engineer confirmed that IGT's Agentic AP application delivery and BeOnPay validation were **separate and both successful**. This cross-platform troubleshooting narrative demonstrates the DNS/firewall/F5 diagnostic method but should **not** by itself be taken as a definitive mapping of each historical WAF incident to either named application. See the [two-project overview](../application-delivery/README.md) and the broader [P22 evidence workstream](../22-application-api-network/README.md).

@@ -1,6 +1,6 @@
-# P15 — VPN identity-tenant migration and fallback
+# P15 — Multi-phase GlobalProtect identity tenant migration and fallback
 
-**Status as of October 18, 2026:** Specific fixes completed; target migration deferred.
+**Status:** Completed (author-confirmed November 2026). The October 18 source snapshot documented a temporary rollback and deferred target phase; those historical checkpoints are preserved below.
 
 [All projects](../README.md) · [Architecture](architecture.md) · [Implementation and validation](runbook.md) · [Evidence](evidence.md) · [Detailed notes](technical-notes.md)
 
@@ -14,19 +14,19 @@ Diagnosed client/portal/SAML issues, compared metadata and return endpoints, cor
 
 ## Supported outcome
 
-Encountered issues were fixed and three VPN services reverted to a working original-tenant configuration. Final migration to the target tenant remained deferred for Entra synchronization.
+An interim phase restored three VPN services to their working original-tenant settings while a directory synchronization dependency remained unresolved. **The overall migration was subsequently completed once the infrastructure team enabled IGT Entra ID to synchronize the necessary groups with Everi Active Directory**, as confirmed by the project engineer in November 2026. A related [four-VPN firewall-side cutover case](../remote-access-identity-cutover/README.md) describes the acceptance and fallback method. The three-service rollback and four-VPN cutover refer to phases/scope observations within the same migration; they must not be added together as seven migrations.
 
 ## Engineering details
 
 - Client pre-login WinHTTP 12030 failures occurred before a demonstrated SAML assertion rejection; trust checks and transport failures must remain distinct.
 - Three overlapping firewall screenshots are not three independent end-to-end tests. Portal authentication does not establish gateway, tunnel or application success.
 - A later encrypted packet capture demonstrated TCP/TLS exchange but did not reveal earlier encrypted application failures.
-- Legacy authentication objects were later removed after reference checks. That cleanup does not prove the deferred target migration completed.
+- Legacy authentication objects were later removed after reference checks. That historical cleanup alone did not prove the migration complete; final completion was separately confirmed by the engineer after IGT Entra/Everi Active Directory group synchronization was established.
 - A historical certificate-validation setting change is recorded as a recovery action, not recommended as a secure default.
 
 ## Remaining evidence
 
-Need target-tenant synchronization completion, exact final approved trust settings and portal-to-business-operation acceptance. User migration totals and outage duration remain unknown.
+Target-tenant group synchronization and eventual overall completion are now engineer-confirmed. The original detailed authentication/certificate configuration, exact migration completion date, per-VPN final acceptance artifacts, user migration totals, and outage measurements remain unpublished or unverified. Do not infer a full user census or measured outage time from the portfolio.
 
 ## How to read this case
 

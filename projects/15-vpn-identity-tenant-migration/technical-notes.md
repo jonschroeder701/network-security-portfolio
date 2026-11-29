@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Evidence](evidence.md)
 
-**Current status:** Specific fixes completed; target migration deferred. Encountered issues were fixed and three VPN services reverted to a working original-tenant configuration. Final migration to the target tenant remained deferred for Entra synchronization.
+**Current status (engineer-confirmed November 2026):** The multi-phase GlobalProtect tenant migration was **completed** after the infrastructure team synchronized IGT Entra ID groups with Everi Active Directory. The earlier three-service rollback to the original tenant was a **temporary contingency**, not the final outcome. The four-VPN cutover report is another phase of the same effort; do not combine the counts.
 
 These selected passages retain technical detail and historical checkpoints from the supplied summaries. “The user” means the portfolio author. References to recordings/configuration exports describe the inventory’s earlier review; those underlying artifacts were not newly supplied or re-inspected for this build. Earlier checkpoints do not override the current conclusion above. New examples mentioned in source material are not historical implementation evidence.
 
@@ -30,7 +30,7 @@ These selected passages retain technical detail and historical checkpoints from 
 
 Three VPN authentication services were reverted to the original Azure tenant and confirmed working. Migration to the target tenant remained deferred for an Entra synchronization dependency owned by infrastructure/cloud teams. An affected VPN had pre-existing allowed-group and SAML certificate-validation issues; allowed groups were configured and the IdP certificate-validation setting was changed to restore access in that environment.
 
-These are historical remediation actions, not a universal recommendation to disable certificate validation. Completed fixes and controlled rollback do not establish final target-tenant migration. Configuration standardization remained planned at the recorded checkpoint.
+These are historical remediation actions, not a universal recommendation to disable certificate validation. At the original dated checkpoint, completed fixes and controlled rollback did **not yet** establish final target-tenant migration. Subsequent engineer confirmation establishes completion after identity-group synchronization; historic failure and fallback records remain valid. Configuration standardization remained planned at the recorded checkpoint.
 
 ## October 21 hardware, software and date additions
 

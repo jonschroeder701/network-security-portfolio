@@ -4,7 +4,7 @@
 
 ## Current project-level conclusion
 
-Both site cutovers were later reported complete. The secondary-site completion was reported on August 25, 2026, and primary-site completion on October 6. Static-ARP and physical/HA follow-up were addressed; subsequent VPN failover testing succeeded.
+Both PA-3440 site cutovers completed with **zero downtime (engineer-confirmed November 2026)**. The secondary-site completion was reported on August 25, 2026, and primary-site completion on October 6. Static-ARP and physical/HA follow-up were addressed; subsequent VPN failover testing succeeded. The other PA-5400-family refresh was a separate project.
 
 ## Source basis
 
@@ -26,7 +26,7 @@ Project-level confirmation can establish an outcome beyond the last notification
 
 ## What would improve this case
 
-No measured all-site outage duration, complete final cable map, or independently captured acceptance bundle is attached. One site reported no outages; do not generalize that to an issue-free program.
+No independent per-cutover stopwatch evidence, full cable map or complete captured acceptance bundle is attached. The engineer confirmed zero downtime; post-cutover HA/ARP follow-up remains part of the history and is not proof of an outage.
 
 ## Attribution boundary
 

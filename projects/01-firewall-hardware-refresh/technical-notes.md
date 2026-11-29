@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Evidence](evidence.md)
 
-**Current status:** Completed; follow-up failover confirmed. Both site cutovers were later reported complete. The secondary-site completion was reported on August 25, 2026, and primary-site completion on October 6. Static-ARP and physical/HA follow-up were addressed; subsequent VPN failover testing succeeded.
+**Current status (November engineer confirmation):** This eight-PA-3440 project completed with zero downtime, with later VPN failover confirmed. The secondary-site completion was reported on August 25, 2026, and primary-site completion on October 6. Static ARP and physical/HA follow-up were addressed. A separate PA-3200-to-PA-5400-family refresh also completed with zero downtime; these are not alternative model descriptions of one project.
 
 These selected passages retain technical detail and historical checkpoints from the supplied summaries. “The user” means the portfolio author. References to recordings/configuration exports describe the inventory’s earlier review; those underlying artifacts were not newly supplied or re-inspected for this build. Earlier checkpoints do not override the current conclusion above. New examples mentioned in source material are not historical implementation evidence.
 

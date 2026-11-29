@@ -38,3 +38,8 @@ Azure subscription or tenant identifiers are **not by themselves authentication 
 ## Public archive warning
 
 `Archived@/` is **public** because this repository is public. It holds only prior versions of the currently public **documentation and synthetic supplemental case-study assets** changed or removed by the consolidation. No raw Azure screenshots, credential-bearing exports or prior sensitive Git history were intentionally added to the archive. Do **not** move unredacted files there to “hide” them; old commits remain accessible until Git history is separately remediated.
+
+## Approved preservation model
+The owner has approved **a curated, sanitized public Azure evidence set**, with the complete unredacted collection preserved separately and privately. The owner also prefers to move the `Archived@` backup into a separate **private** backup location. **A directory inside a public GitHub repository is public:** do not transfer the current archive or sensitive originals into new public Git paths while working toward the private backup.
+
+The connected GitHub integration currently exposes only the existing public portfolio repository and does not provide an action to create a new private repository. No private archive has been created, no full raw-evidence backup is verified, and the public `Archived@` remains public. Use the [private-backup handoff](PRIVATE_ARCHIVE_HANDOFF.md) and verify a complete backup before deleting/redacting existing raw evidence or rewriting history.

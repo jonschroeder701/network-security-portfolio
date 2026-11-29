@@ -16,5 +16,5 @@ edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize
 "P" -> "G" [label="",style=solid,color="#47749a"];
 "G" -> "T" [label="",style=solid,color="#47749a"];
 "T" -> "APP" [label="",style=solid,color="#47749a"];
-"ID" -> "NEW" [label="Deferred target\nsynchronization",style=dashed,color="#a66b16"];
+"ID" -> "NEW" [label="Required group\nsync completed",style=dashed,color="#a66b16"];
 }

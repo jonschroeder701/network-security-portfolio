@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"C" [label="VPN client"];
+"TLS" [label="HTTPS and pre-login"];
+"P" [label="Portal authentication"];
+"ID" [label="Approved identity tenant"];
+"G" [label="Gateway authentication"];
+"T" [label="Tunnel and routes"];
+"APP" [label="Authorized application"];
+"NEW" [label="Target tenant"];
+"C" -> "TLS" [label="",style=solid,color="#47749a"];
+"TLS" -> "P" [label="",style=solid,color="#47749a"];
+"P" -> "ID" [label="",style=solid,color="#47749a",dir=both];
+"P" -> "G" [label="",style=solid,color="#47749a"];
+"G" -> "T" [label="",style=solid,color="#47749a"];
+"T" -> "APP" [label="",style=solid,color="#47749a"];
+"ID" -> "NEW" [label="Deferred target\nsynchronization",style=dashed,color="#a66b16"];
+}

@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Evidence](evidence.md)
 
-**Current status:** Go-live and environment testing confirmed; later additions open. The October update confirms go-live and testing of all three environments. Of six subsequent inbound changes, four tested successfully and two remained under investigation. Later URI-routing/webhook work is incremental scope.
+**Status boundary:** The October workstream confirms QA/UAT/production go-live and testing; of six *subsequent* inbound changes, four were successfully tested and two remained under investigation at the October checkpoint. The engineer separately confirmed in November 2026 that **Agentic AP** and **BeOnPay validation** were **two distinct successful IGT projects**. This case's historical workstream records are not automatically attributed to either project; incremental open tickets do not undo their successful foundational outcomes.
 
 These selected passages retain technical detail and historical checkpoints from the supplied summaries. “The user” means the portfolio author. References to recordings/configuration exports describe the inventory’s earlier review; those underlying artifacts were not newly supplied or re-inspected for this build. Earlier checkpoints do not override the current conclusion above. New examples mentioned in source material are not historical implementation evidence.
 
@@ -102,3 +102,7 @@ On September 8, 2026, the user recorded adding port 8443 and the required destin
 Webhook requests describe HTTPS ingress from Azure DevOps service-source ranges to IIS for JSON POST delivery, with DNS/public-service presentation and lower-environment validation dependencies. One request lists six service-source CIDRs; the original public ranges are not reproduced. The application behavior—creating corresponding work items between SaaS systems—is business context. It does not prove the user wrote that automation. Two QA ingress changes carry October 19, 2026 title dates and remain future as of this review.
 
 **Outcome:** use the earlier direct user confirmation of complete production/QA/UAT network delivery and testing for the overall project. Preserve later open inbound/URI-routing questions and newly assigned requests as incremental work; the overall go-live does not automatically close every subsequent request.
+
+## Relationship to the named application projects
+
+[Agentic AP and BeOnPay case-study overview](../application-delivery/README.md) documents two successful, separate initiatives. **Agentic AP** included DNS, Palo Alto policies, routing, F5 Advanced WAF/LTM and two-data-center redundancy; **BeOnPay** was a separate successful validation engagement. Preserve the original P22 test and WAF observations as workstream evidence until each record is positively attributed; do not duplicate test counts between the applications or claim that all later integration requests were closed.

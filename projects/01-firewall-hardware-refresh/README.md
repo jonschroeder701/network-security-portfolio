@@ -1,6 +1,6 @@
 # P01 — Two-data-center Internet and VPN firewall refresh
 
-**Status as of October 18, 2026:** Completed; follow-up failover confirmed.
+**Status:** Completed across both data centers; all refresh cutovers had zero downtime (author-confirmed November 2026). Follow-up HA/VPN failover was verified.
 
 [All projects](../README.md) · [Architecture](architecture.md) · [Implementation and validation](runbook.md) · [Evidence](evidence.md) · [Detailed notes](technical-notes.md)
 
@@ -14,11 +14,11 @@ Prepared replacement configuration and device inventories, reconciled local vers
 
 ## Supported outcome
 
-Both site cutovers were later reported complete. The secondary-site completion was reported on August 25, 2026, and primary-site completion on October 6. Static-ARP and physical/HA follow-up were addressed; subsequent VPN failover testing succeeded.
+Both site cutovers were complete: the secondary-site completion was reported on August 25, 2026, and the primary-site completion on October 6. The engineer subsequently confirmed zero downtime across these refreshes. Static-ARP and physical/HA follow-up were addressed; subsequent VPN failover testing succeeded. This project is **separate** from the PA-3200-to-PA-5400-family refresh documented in the other portfolio case study.
 
 ## Engineering details
 
-- The latest replacement workbook identifies eight PA-3440 targets: six replace PA-5220 and two replace PA-3250 devices. This supersedes the earlier broad PA-5400-series description.
+- The replacement workbook identifies eight PA-3440 targets: six replace PA-5220 and two replace PA-3250 devices. These hardware details apply **to this PA-3440 project only**. A distinct PA-3200-to-PA-5400-family refresh is documented [separately](../palo-alto-datacenter-refresh/README.md).
 - Four HA pairs span two sites. Sixteen old/new configuration archives are evidence snapshots, not sixteen unique deployed appliances.
 - Local interface/zone ownership initially caused policy-push failures despite successful template pushes. Reconcile the effective configuration before moving cables.
 - Copper/fiber differences affected aggregate members and HA monitoring. Staging link-monitor state must be distinguished from an actual production fault.
@@ -26,7 +26,7 @@ Both site cutovers were later reported complete. The secondary-site completion w
 
 ## Remaining evidence
 
-No measured all-site outage duration, complete final cable map, or independently captured acceptance bundle is attached. One site reported no outages; do not generalize that to an issue-free program.
+Zero downtime is directly confirmed by the engineer, but an independently captured, per-site outage-timing report, full final cable map and complete test bundle are not attached. Follow-up tasks and the zero-downtime outcome are both preserved; zero downtime does not mean the refresh required no post-cutover work.
 
 ## How to read this case
 

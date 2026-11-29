@@ -12,7 +12,7 @@ These **42 catalog identifiers** preserve the work-inventory taxonomy. They incl
 
 | ID | Project / workstream | Latest supported status in source |
 |---|---|---|
-| P01 | [Two-data-center Internet and VPN firewall refresh](01-firewall-hardware-refresh/README.md) | Completed; follow-up failover confirmed |
+| P01 | [Two-data-center PA-3440 Internet/VPN firewall refresh](01-firewall-hardware-refresh/README.md) | Completed with zero downtime; separate from PA-3200/PA-5400 refresh |
 | P02 | [Local configuration reconciliation into Panorama](02-panorama-configuration-reconciliation/README.md) | Completed; zero downtime reported |
 | P03 | [Management readdressing and F5 HA recovery](03-management-plane-migration/README.md) | Completed phase; manager re-IP remains separate |
 | P04 | [Two-site out-of-band management redesign](04-oobm-network-redesign/README.md) | Design / procurement; not deployed |
@@ -26,7 +26,7 @@ These **42 catalog identifiers** preserve the work-inventory taxonomy. They incl
 | P12 | [F5OS upgrade, authentication and optic recovery](12-f5os-upgrade-recovery/README.md) | Rollback, retry and link recovery completed |
 | P13 | [Temporary intercompany VPN and route propagation](13-intercompany-vpn-integration/README.md) | Connectivity delivered; later phases bounded |
 | P14 | [Panorama cleanup and ordered Expedition merge scripting](14-panorama-cleanup-scripting/README.md) | Completed cleanup; recurring governance continues |
-| P15 | [VPN identity-tenant migration and fallback](15-vpn-identity-tenant-migration/README.md) | Specific fixes completed; target migration deferred |
+| P15 | [Multi-phase GlobalProtect / Entra tenant migration](15-vpn-identity-tenant-migration/README.md) | Completed after IGT Entra/Everi AD group synchronization; earlier rollback documented |
 | P16 | [Regional Barracuda-to-FortiGate migration](16-barracuda-fortigate-migration/README.md) | Performed migration and hardening; acceptance limits |
 | P17 | [Application networking lab and field-service training](17-application-training-lab/README.md) | Lab built; training delivered |
 | P18 | [Two-site SonicWall-to-FortiGate migration](18-sonicwall-fortigate-migration/README.md) | Completed personal migration |
@@ -65,15 +65,15 @@ Four high-confidence overlapping cases (firewall cutover, container networking, 
 | [Container-platform network](../Archived@/pre-consolidation/projects/container-platform-network/README.md) | Consolidated into P20; archived four-origin test detail |
 | [Segmented storage network](../Archived@/pre-consolidation/projects/segmented-storage-network/README.md) | Consolidated into P21; archived L2/L3 and port detail |
 | [Field-services training lab](../Archived@/pre-consolidation/projects/field-services-network-lab/README.md) | Consolidated into P17; archived training and swap detail |
-| [Application delivery through DNS, firewalls and F5](application-delivery-waf/README.md) | Possibly related to P22; confirm deployment identity before merge |
-| [Remote-access identity cutover](remote-access-identity-cutover/README.md) | Possibly related to P15; **status conflicts** and may be different phases |
+| [Application delivery through DNS, firewalls and F5](application-delivery-waf/README.md) | Related technical troubleshooting; do not conflate Agentic AP and BeOnPay validation |
+| [Remote-access identity cutover](remote-access-identity-cutover/README.md) | A cutover phase of completed P15 multi-phase migration, not another independent project |
 | [Voice firewall discovery](voice-firewall-discovery/README.md) | Distinct case; retain for its firewall-log-based discovery methodology |
 | [Enterprise access and wireless](enterprise-access-and-wireless/README.md) | Distinct operational scope; retain separate ClearPass and wireless counts |
 
 ## Legacy summaries needing reconciliation
 
-- [Palo Alto data-center refresh](palo-alto-datacenter-refresh/README.md): hardware-family and timing/outcome claims conflict with the updated P01 source summary. Do not merge or feature it as identical to P01 until reconciled.
-- [Firewall policy cleanup](firewall-policy-cleanup/README.md): approximately 10,000 rules refers to a broader review scope, whereas P14 describes approximately 2,000 rules in a documented scripted cleanup. Avoid adding or conflating these counts.
+- [Palo Alto data-center PA-3200-to-PA-5400 refresh](palo-alto-datacenter-refresh/README.md): **separate, successfully completed zero-downtime project**. P01 documents the distinct PA-3440 replacement program.
+- [Firewall policy cleanup](firewall-policy-cleanup/README.md): the 2,000-rule scripted P14 effort was **within** the approximately 10,000-rule review program. Never add the counts.
 
 ## Deeper supporting material
 

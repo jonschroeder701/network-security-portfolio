@@ -1,6 +1,6 @@
 # P01 — Documentation map and provenance
 
-**Project:** Two-data-center Internet and VPN firewall refresh. **Current supported status:** Completed; follow-up failover confirmed.
+**Project:** Two-data-center Internet and VPN firewall refresh. **Current supported status:** Completed with zero downtime, engineer-confirmed November 2026; distinct from PA-5400-family refresh.
 
 ## Ownership clarification — October 21, 2026
 
