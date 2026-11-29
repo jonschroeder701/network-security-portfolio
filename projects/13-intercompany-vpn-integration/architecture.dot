@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"REMOTE" [label="Partner routing domain"];
+"VPN" [label="Temporary IPsec peers"];
+"CORE" [label="Local core / DCI"];
+"RED" [label="Scoped redistribution"];
+"BR" [label="Branch paths"];
+"NEW" [label="Direct hosted-workload\ninterconnect"];
+"REMOTE" -> "VPN" [label="",style=solid,color="#47749a"];
+"VPN" -> "CORE" [label="",style=solid,color="#47749a"];
+"CORE" -> "RED" [label="",style=solid,color="#47749a"];
+"RED" -> "BR" [label="",style=solid,color="#47749a"];
+"CORE" -> "NEW" [label="Later phase",style=dashed,color="#a66b16"];
+}

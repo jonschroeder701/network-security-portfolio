@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"V" [label="Provider proposal"];
+"REVIEW" [label="Impact and dependency review"];
+"BASE" [label="Pre-change access baseline"];
+"CHANGE" [label="Provider transition"];
+"CHECK" [label="Application and network checks"];
+"R" [label="Rollback coordination"];
+"V" -> "REVIEW" [label="",style=solid,color="#47749a"];
+"REVIEW" -> "BASE" [label="",style=solid,color="#47749a"];
+"BASE" -> "CHANGE" [label="",style=solid,color="#47749a"];
+"CHANGE" -> "CHECK" [label="",style=solid,color="#47749a"];
+"CHECK" -> "R" [label="Regression",style=dashed,color="#a66b16"];
+}

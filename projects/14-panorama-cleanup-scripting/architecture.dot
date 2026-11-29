@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"LOCAL" [label="Effective configuration"];
+"EXP" [label="Expedition reconciliation"];
+"DEF" [label="Definitions and groups"];
+"RULE" [label="Profiles and rulebases"];
+"SCOPE" [label="Shared and all device groups"];
+"VALID" [label="Preview / commit / push"];
+"REVIEW" [label="Traffic-guided rule review"];
+"LOCAL" -> "EXP" [label="",style=solid,color="#47749a"];
+"EXP" -> "DEF" [label="",style=solid,color="#47749a"];
+"DEF" -> "RULE" [label="",style=solid,color="#47749a"];
+"RULE" -> "SCOPE" [label="",style=solid,color="#47749a"];
+"SCOPE" -> "VALID" [label="",style=solid,color="#47749a"];
+"VALID" -> "REVIEW" [label="",style=solid,color="#47749a"];
+"REVIEW" -> "EXP" [label="Recurring governance",style=dashed,color="#a66b16"];
+}

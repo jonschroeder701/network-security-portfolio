@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="597pt" height="485pt"
+ viewBox="0.00 0.00 597.00 485.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 464.64)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-464.64 577.31,-464.64 577.31,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>U</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M166.96,-444.48C166.96,-444.48 12,-444.48 12,-444.48 6,-444.48 0,-438.48 0,-432.48 0,-432.48 0,-418.8 0,-418.8 0,-412.8 6,-406.8 12,-406.8 12,-406.8 166.96,-406.8 166.96,-406.8 172.96,-406.8 178.96,-412.8 178.96,-418.8 178.96,-418.8 178.96,-432.48 178.96,-432.48 178.96,-438.48 172.96,-444.48 166.96,-444.48"/>
+<text xml:space="preserve" text-anchor="middle" x="89.48" y="-420.54" font-family="Arial" font-size="17.00" fill="#18344b">Off&#45;network browser</text>
+</g>
+
+<g id="node2" class="node">
+<title>PAC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M274.15,-352.4C274.15,-352.4 90.81,-352.4 90.81,-352.4 84.81,-352.4 78.81,-346.4 78.81,-340.4 78.81,-340.4 78.81,-326.72 78.81,-326.72 78.81,-320.72 84.81,-314.72 90.81,-314.72 90.81,-314.72 274.15,-314.72 274.15,-314.72 280.15,-314.72 286.15,-320.72 286.15,-326.72 286.15,-326.72 286.15,-340.4 286.15,-340.4 286.15,-346.4 280.15,-352.4 274.15,-352.4"/>
+<text xml:space="preserve" text-anchor="middle" x="182.48" y="-328.46" font-family="Arial" font-size="17.00" fill="#18344b">PAC and browser policy</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>U&#45;&gt;PAC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M108.3,-406.41C122.29,-392.86 141.54,-374.21 156.93,-359.31"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="158.71,-361.23 162.28,-354.13 155.06,-357.46 158.71,-361.23"/>
+</g>
+
+<g id="node3" class="node">
+<title>EP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M234.45,-273.72C234.45,-273.72 130.51,-273.72 130.51,-273.72 124.51,-273.72 118.51,-267.72 118.51,-261.72 118.51,-261.72 118.51,-248.04 118.51,-248.04 118.51,-242.04 124.51,-236.04 130.51,-236.04 130.51,-236.04 234.45,-236.04 234.45,-236.04 240.45,-236.04 246.45,-242.04 246.45,-248.04 246.45,-248.04 246.45,-261.72 246.45,-261.72 246.45,-267.72 240.45,-273.72 234.45,-273.72"/>
+<text xml:space="preserve" text-anchor="middle" x="182.48" y="-249.78" font-family="Arial" font-size="17.00" fill="#18344b">Explicit Proxy</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>PAC&#45;&gt;EP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M182.48,-314.39C182.48,-305.19 182.48,-293.83 182.48,-283.58"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="185.11,-283.65 182.48,-276.15 179.86,-283.66 185.11,-283.65"/>
+</g>
+
+<g id="node4" class="node">
+<title>DNS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M257.15,-195.04C257.15,-195.04 73.81,-195.04 73.81,-195.04 67.81,-195.04 61.81,-189.04 61.81,-183.04 61.81,-183.04 61.81,-169.36 61.81,-169.36 61.81,-163.36 67.81,-157.36 73.81,-157.36 73.81,-157.36 257.15,-157.36 257.15,-157.36 263.15,-157.36 269.15,-163.36 269.15,-169.36 269.15,-169.36 269.15,-183.04 269.15,-183.04 269.15,-189.04 263.15,-195.04 257.15,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="165.48" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Internal DNS forwarding</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>EP&#45;&gt;DNS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M178.45,-235.71C176.39,-226.42 173.84,-214.92 171.55,-204.58"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="174.15,-204.18 169.97,-197.43 169.03,-205.32 174.15,-204.18"/>
+</g>
+
+<g id="node5" class="node">
+<title>SC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M545.15,-195.04C545.15,-195.04 309.81,-195.04 309.81,-195.04 303.81,-195.04 297.81,-189.04 297.81,-183.04 297.81,-183.04 297.81,-169.36 297.81,-169.36 297.81,-163.36 303.81,-157.36 309.81,-157.36 309.81,-157.36 545.15,-157.36 545.15,-157.36 551.15,-157.36 557.15,-163.36 557.15,-169.36 557.15,-169.36 557.15,-183.04 557.15,-183.04 557.15,-189.04 551.15,-195.04 545.15,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="427.48" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Service connection and routing</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>EP&#45;&gt;SC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M241.48,-235.42C277.13,-224.26 322.71,-209.99 359.82,-198.38"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="360.32,-200.97 366.7,-196.22 358.75,-195.96 360.32,-200.97"/>
+</g>
+
+<g id="node6" class="node">
+<title>FW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M531.89,-116.36C531.89,-116.36 323.07,-116.36 323.07,-116.36 317.07,-116.36 311.07,-110.36 311.07,-104.36 311.07,-104.36 311.07,-90.68 311.07,-90.68 311.07,-84.68 317.07,-78.68 323.07,-78.68 323.07,-78.68 531.89,-78.68 531.89,-78.68 537.89,-78.68 543.89,-84.68 543.89,-90.68 543.89,-90.68 543.89,-104.36 543.89,-104.36 543.89,-110.36 537.89,-116.36 531.89,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="427.48" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Downstream security policy</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>SC&#45;&gt;FW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M427.48,-157.03C427.48,-147.83 427.48,-136.47 427.48,-126.22"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="430.11,-126.29 427.48,-118.79 424.86,-126.3 430.11,-126.29"/>
+</g>
+
+<g id="node7" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M499.79,-37.68C499.79,-37.68 355.17,-37.68 355.17,-37.68 349.17,-37.68 343.17,-31.68 343.17,-25.68 343.17,-25.68 343.17,-12 343.17,-12 343.17,-6 349.17,0 355.17,0 355.17,0 499.79,0 499.79,0 505.79,0 511.79,-6 511.79,-12 511.79,-12 511.79,-25.68 511.79,-25.68 511.79,-31.68 505.79,-37.68 499.79,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="427.48" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Internal application</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>FW&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M427.48,-78.35C427.48,-69.15 427.48,-57.79 427.48,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="430.11,-47.61 427.48,-40.11 424.86,-47.62 430.11,-47.61"/>
+</g>
+
+<g id="node8" class="node">
+<title>ID</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M333.2,-444.48C333.2,-444.48 219.76,-444.48 219.76,-444.48 213.76,-444.48 207.76,-438.48 207.76,-432.48 207.76,-432.48 207.76,-418.8 207.76,-418.8 207.76,-412.8 213.76,-406.8 219.76,-406.8 219.76,-406.8 333.2,-406.8 333.2,-406.8 339.2,-406.8 345.2,-412.8 345.2,-418.8 345.2,-418.8 345.2,-432.48 345.2,-432.48 345.2,-438.48 339.2,-444.48 333.2,-444.48"/>
+<text xml:space="preserve" text-anchor="middle" x="276.48" y="-420.54" font-family="Arial" font-size="17.00" fill="#18344b">Identity groups</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>ID&#45;&gt;PAC</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M257.46,-406.41C243.19,-392.74 223.51,-373.88 207.89,-358.91"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="210.13,-357.42 202.9,-354.12 206.49,-361.21 210.13,-357.42"/>
+<text xml:space="preserve" text-anchor="middle" x="268.12" y="-376" font-family="Arial" font-size="12.00" fill="#35566f">Entitlements</text>
+</g>
+</g>
+</svg>

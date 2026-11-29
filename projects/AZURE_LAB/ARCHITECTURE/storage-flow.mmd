@@ -1,0 +1,13 @@
+sequenceDiagram
+  participant VM as vm-app 10.20.1.4
+  participant DNS as Azure-provided DNS / Private DNS
+  participant IMDS as IMDS 169.254.169.254
+  participant PE as Private Endpoint 10.20.2.4
+  participant Blob as Azure Blob Storage
+  VM->>DNS: Query <storage-account>.blob.core.windows.net
+  DNS-->>VM: Resolves to 10.20.2.4
+  VM->>IMDS: Request token, Metadata: true
+  IMDS-->>VM: Short-lived token (never log it)
+  VM->>PE: HTTPS GET /lab/hello.txt with token
+  PE->>Blob: Private Link
+  Blob-->>VM: HTTP 200 after data RBAC authorizes

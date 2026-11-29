@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="497pt" height="420pt"
+ viewBox="0.00 0.00 497.00 420.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 399.36)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-399.36 477.29,-399.36 477.29,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>S</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M206.29,-379.2C206.29,-379.2 32.37,-379.2 32.37,-379.2 26.37,-379.2 20.37,-373.2 20.37,-367.2 20.37,-367.2 20.37,-353.52 20.37,-353.52 20.37,-347.52 26.37,-341.52 32.37,-341.52 32.37,-341.52 206.29,-341.52 206.29,-341.52 212.29,-341.52 218.29,-347.52 218.29,-353.52 218.29,-353.52 218.29,-367.2 218.29,-367.2 218.29,-373.2 212.29,-379.2 206.29,-379.2"/>
+<text xml:space="preserve" text-anchor="middle" x="119.33" y="-355.26" font-family="Arial" font-size="17.00" fill="#18344b">Strata Logging Service</text>
+</g>
+
+<g id="node2" class="node">
+<title>P</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M306.3,-300.52C306.3,-300.52 150.36,-300.52 150.36,-300.52 144.36,-300.52 138.36,-294.52 138.36,-288.52 138.36,-288.52 138.36,-274.84 138.36,-274.84 138.36,-268.84 144.36,-262.84 150.36,-262.84 150.36,-262.84 306.3,-262.84 306.3,-262.84 312.3,-262.84 318.3,-268.84 318.3,-274.84 318.3,-274.84 318.3,-288.52 318.3,-288.52 318.3,-294.52 312.3,-300.52 306.3,-300.52"/>
+<text xml:space="preserve" text-anchor="middle" x="228.33" y="-276.58" font-family="Arial" font-size="17.00" fill="#18344b">Panorama collection</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>S&#45;&gt;P</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M145.44,-340.99C160.16,-330.64 178.72,-317.58 194.54,-306.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="195.82,-308.76 200.45,-302.29 192.8,-304.46 195.82,-308.76"/>
+</g>
+
+<g id="node4" class="node">
+<title>F</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M293.53,-208.44C293.53,-208.44 163.13,-208.44 163.13,-208.44 157.13,-208.44 151.13,-202.44 151.13,-196.44 151.13,-196.44 151.13,-182.76 151.13,-182.76 151.13,-176.76 157.13,-170.76 163.13,-170.76 163.13,-170.76 293.53,-170.76 293.53,-170.76 299.53,-170.76 305.53,-176.76 305.53,-182.76 305.53,-182.76 305.53,-196.44 305.53,-196.44 305.53,-202.44 299.53,-208.44 293.53,-208.44"/>
+<text xml:space="preserve" text-anchor="middle" x="228.33" y="-184.5" font-family="Arial" font-size="17.00" fill="#18344b">F5 virtual service</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>P&#45;&gt;F</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M228.33,-262.45C228.33,-249.75 228.33,-232.58 228.33,-218.21"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="230.95,-218.27 228.33,-210.77 225.7,-218.27 230.95,-218.27"/>
+<text xml:space="preserve" text-anchor="middle" x="255.34" y="-232.04" font-family="Arial" font-size="12.00" fill="#35566f">TCP 5014</text>
+</g>
+
+<g id="node3" class="node">
+<title>D</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M415.76,-379.2C415.76,-379.2 258.9,-379.2 258.9,-379.2 252.9,-379.2 246.9,-373.2 246.9,-367.2 246.9,-367.2 246.9,-353.52 246.9,-353.52 246.9,-347.52 252.9,-341.52 258.9,-341.52 258.9,-341.52 415.76,-341.52 415.76,-341.52 421.76,-341.52 427.76,-347.52 427.76,-353.52 427.76,-353.52 427.76,-367.2 427.76,-367.2 427.76,-373.2 421.76,-379.2 415.76,-379.2"/>
+<text xml:space="preserve" text-anchor="middle" x="337.33" y="-355.26" font-family="Arial" font-size="17.00" fill="#18344b">Data&#45;center firewalls</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>D&#45;&gt;P</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M311.22,-340.99C296.5,-330.64 277.94,-317.58 262.12,-306.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="263.86,-304.46 256.21,-302.29 260.84,-308.76 263.86,-304.46"/>
+</g>
+
+<g id="node5" class="node">
+<title>W1</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M120.66,-116.36C120.66,-116.36 12,-116.36 12,-116.36 6,-116.36 0,-110.36 0,-104.36 0,-104.36 0,-90.68 0,-90.68 0,-84.68 6,-78.68 12,-78.68 12,-78.68 120.66,-78.68 120.66,-78.68 126.66,-78.68 132.66,-84.68 132.66,-90.68 132.66,-90.68 132.66,-104.36 132.66,-104.36 132.66,-110.36 126.66,-116.36 120.66,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="66.33" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Cribl worker A</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>F&#45;&gt;W1</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M195.16,-170.15C169.82,-156.07 134.76,-136.57 107.61,-121.47"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="109.01,-119.25 101.18,-117.9 106.46,-123.84 109.01,-119.25"/>
+</g>
+
+<g id="node6" class="node">
+<title>W2</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M282.66,-116.36C282.66,-116.36 174,-116.36 174,-116.36 168,-116.36 162,-110.36 162,-104.36 162,-104.36 162,-90.68 162,-90.68 162,-84.68 168,-78.68 174,-78.68 174,-78.68 282.66,-78.68 282.66,-78.68 288.66,-78.68 294.66,-84.68 294.66,-90.68 294.66,-90.68 294.66,-104.36 294.66,-104.36 294.66,-110.36 288.66,-116.36 282.66,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="228.33" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Cribl worker B</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>F&#45;&gt;W2</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M228.33,-170.37C228.33,-157.67 228.33,-140.5 228.33,-126.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="230.95,-126.19 228.33,-118.69 225.7,-126.19 230.95,-126.19"/>
+</g>
+
+<g id="node7" class="node">
+<title>W3</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M445.13,-116.36C445.13,-116.36 335.53,-116.36 335.53,-116.36 329.53,-116.36 323.53,-110.36 323.53,-104.36 323.53,-104.36 323.53,-90.68 323.53,-90.68 323.53,-84.68 329.53,-78.68 335.53,-78.68 335.53,-78.68 445.13,-78.68 445.13,-78.68 451.13,-78.68 457.13,-84.68 457.13,-90.68 457.13,-90.68 457.13,-104.36 457.13,-104.36 457.13,-110.36 451.13,-116.36 445.13,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="390.33" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Cribl worker C</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>F&#45;&gt;W3</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M261.5,-170.15C286.84,-156.07 321.9,-136.57 349.05,-121.47"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="350.2,-123.84 355.48,-117.9 347.65,-119.25 350.2,-123.84"/>
+<text xml:space="preserve" text-anchor="middle" x="376.38" y="-139.96" font-family="Arial" font-size="12.00" fill="#35566f">Healthy third member</text>
+</g>
+
+<g id="node8" class="node">
+<title>L</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M255.28,-37.68C255.28,-37.68 201.38,-37.68 201.38,-37.68 195.38,-37.68 189.38,-31.68 189.38,-25.68 189.38,-25.68 189.38,-12 189.38,-12 189.38,-6 195.38,0 201.38,0 201.38,0 255.28,0 255.28,0 261.28,0 267.28,-6 267.28,-12 267.28,-12 267.28,-25.68 267.28,-25.68 267.28,-31.68 261.28,-37.68 255.28,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="228.33" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Splunk</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>W1&#45;&gt;L</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M105.13,-78.15C127.91,-67.37 156.86,-53.67 180.97,-42.26"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="181.85,-44.75 187.5,-39.16 179.6,-40 181.85,-44.75"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>W2&#45;&gt;L</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M228.33,-78.35C228.33,-69.15 228.33,-57.79 228.33,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="230.95,-47.61 228.33,-40.11 225.7,-47.62 230.95,-47.61"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>W3&#45;&gt;L</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M351.53,-78.15C328.75,-67.37 299.8,-53.67 275.69,-42.26"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="277.06,-40 269.16,-39.16 274.81,-44.75 277.06,-40"/>
+</g>
+</g>
+</svg>

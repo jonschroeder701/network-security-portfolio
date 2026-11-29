@@ -1,0 +1,10 @@
+# Network intent for a fictional site. Not FortiOS CLI or an executed policy.
+site: spoke-alpha
+lan: 192.0.2.0/26
+gateway: 192.0.2.1
+cloud_test_prefix: 198.51.100.0/26
+services_to_preserve: [dhcp_options, local_gateway, dns, management, application]
+forward_path: [site_edge, overlay_hub, cloud_vpn, application]
+return_requirement: remote_side_has_path_to_site_source
+policy_review: [ingress_role, egress_role, source_after_translation, required_service]
+cutover_acceptance: [client_lease, dns_answer, ha_test, application_reply]

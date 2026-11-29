@@ -1,0 +1,6 @@
+flowchart TD
+B["Reusable policy block"] --> C["Package compatibility check"]
+N["Central NAT setting"] --> C
+C --> PRE["Install preview and reference review"]
+PRE --> PKG["Target package"]
+PKG --> FG["FortiGate traffic validation"]

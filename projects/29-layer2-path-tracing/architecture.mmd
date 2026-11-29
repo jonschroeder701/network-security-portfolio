@@ -1,0 +1,7 @@
+flowchart TD
+IP["Endpoint IP-to-MAC correlation"] --> CORE["Core forwarding entry"]
+CORE --> AGG["Aggregation uplink"]
+AGG --> TOR["Top-of-rack host bundle"]
+TOR --> HOST["ESXi uplink / VM"]
+VLAN["VLAN and effective trunk membership"] -. "Cross-check each hop" .-> AGG
+VLAN -. "Cross-check host attachment" .-> TOR

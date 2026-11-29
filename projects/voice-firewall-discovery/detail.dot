@@ -1,0 +1,8 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#fcfcfa", pad=0.32, nodesep=0.42, ranksep=0.53, labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=17, fontcolor="#173344", label="INTER-PROPERTY VOICE    /    DESIGN DETAIL 08", color="#a1bdc6", style="rounded", margin=0];
+node [shape=box, style="rounded,filled", color="#608c99", fillcolor="#e9f3f4", fontname="DejaVu Sans", fontcolor="#163d48", fontsize=11, margin="0.18,0.10", penwidth=1.2];
+edge [color="#477282", fontname="DejaVu Sans", fontsize=9, fontcolor="#314f60", arrowsize=0.76,penwidth=1.2];
+subgraph cluster_ev {label="01   OBSERVATION"; src [label="Source role / ingress zone"]; dst [label="Destination role / egress zone"]; obs [label="One logged conversation\nDirection, service, action"]; src->obs; dst->obs;}
+subgraph cluster_review {label="02   RULE REVIEW"; map [label="Map to voice dependency"]; ok [label="Required flow"]; hold [label="Unknown dependency\nLeave unresolved",fillcolor="#fff0cc"]; map->ok; map->hold;}
+rule [label="Scoped policy candidate"]; fresh [label="Fresh traffic and user test"]; obs->map; ok->rule->fresh;
+}

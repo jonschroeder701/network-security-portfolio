@@ -1,0 +1,82 @@
+# Project and case-study index
+
+[Portfolio home](../README.md) · [Reading guide](../docs/REVIEW_GUIDE.md) · [Consolidation crosswalk](../docs/CONSOLIDATION_PLAN.md)
+
+## Personal hands-on lab
+
+**[Azure Network Security & Hybrid Networking Lab](AZURE_LAB/README.md)** — A 14-day personal lab with verified core transit, segmentation, private storage/managed identity and fault recovery, plus bounded optional modules and design-only hybrid topics.
+
+## Numbered professional projects and workstreams
+
+These **42 catalog identifiers** preserve the work-inventory taxonomy. They include completed efforts, partially completed changes, investigations, plans, and overlapping operational workstreams. They are **not** a claim of 42 independent successful deployments. Most status statements refer to the October 2026 source snapshot; read each case's limitations before quoting the outcome.
+
+| ID | Project / workstream | Latest supported status in source |
+|---|---|---|
+| P01 | [Two-data-center Internet and VPN firewall refresh](01-firewall-hardware-refresh/README.md) | Completed; follow-up failover confirmed |
+| P02 | [Local configuration reconciliation into Panorama](02-panorama-configuration-reconciliation/README.md) | Completed; zero downtime reported |
+| P03 | [Management readdressing and F5 HA recovery](03-management-plane-migration/README.md) | Completed phase; manager re-IP remains separate |
+| P04 | [Two-site out-of-band management redesign](04-oobm-network-redesign/README.md) | Design / procurement; not deployed |
+| P05 | [Prisma Browser and Explicit Proxy delivery](05-prisma-browser-explicit-proxy/README.md) | Core delivery completed; hardening follow-up |
+| P06 | [Browser-mediated contractor RDP](06-browser-rdp-access/README.md) | Implemented and tested |
+| P07 | [F5 WAF request rejection and logging](07-f5-waf-http-diagnostics/README.md) | Resolved application-format incident |
+| P08 | [Prisma Explicit Proxy egress discovery](08-prisma-egress-api/README.md) | API execution and sample verification completed |
+| P09 | [Administrative RADIUS transition and fallback](09-radius-authentication-transition/README.md) | Configured and tested |
+| P10 | [Reusable FortiManager policy and Central NAT compatibility](10-fortimanager-policy-governance/README.md) | Compatibility issue resolved |
+| P11 | [Prisma GENEVE change assessment and transition](11-prisma-geneve-transition/README.md) | Transition later reported completed |
+| P12 | [F5OS upgrade, authentication and optic recovery](12-f5os-upgrade-recovery/README.md) | Rollback, retry and link recovery completed |
+| P13 | [Temporary intercompany VPN and route propagation](13-intercompany-vpn-integration/README.md) | Connectivity delivered; later phases bounded |
+| P14 | [Panorama cleanup and ordered Expedition merge scripting](14-panorama-cleanup-scripting/README.md) | Completed cleanup; recurring governance continues |
+| P15 | [VPN identity-tenant migration and fallback](15-vpn-identity-tenant-migration/README.md) | Specific fixes completed; target migration deferred |
+| P16 | [Regional Barracuda-to-FortiGate migration](16-barracuda-fortigate-migration/README.md) | Performed migration and hardening; acceptance limits |
+| P17 | [Application networking lab and field-service training](17-application-training-lab/README.md) | Lab built; training delivered |
+| P18 | [Two-site SonicWall-to-FortiGate migration](18-sonicwall-fortigate-migration/README.md) | Completed personal migration |
+| P19 | [Six-site network hardware refresh delivery](19-six-site-hardware-refresh/README.md) | Personal delivery confirmed across six sites |
+| P20 | [Regional container-platform network rollout](20-container-platform-network-rollout/README.md) | Network design delivered; five-region rollout reported |
+| P21 | [Storage, database and management network segmentation](21-storage-application-network/README.md) | Architecture and network deployment confirmed |
+| P22 | [Application and API networking across QA, UAT and production](22-application-api-network/README.md) | Go-live and environment testing confirmed; later additions open |
+| P23 | [FortiGate-managed FortiSwitch lab builds](23-fortiswitch-lab-builds/README.md) | Two lab contexts completed |
+| P24 | [Panorama capacity, cloud-log recovery and forwarding diagnostics](24-panorama-logging-recovery/README.md) | Expansion/recovery completed; TCP loss investigation open |
+| P25 | [Prisma DLP/CASB and access-agent onboarding](25-dlp-casb-onboarding/README.md) | Participation / pilot planning; rollout unverified |
+| P26 | [Advanced Routing Engine migration assessment](26-advanced-routing-engine-assessment/README.md) | Assessment / plan; no production conversion proven |
+| P27 | [Palo Alto rule-creation curriculum and training](27-network-policy-training/README.md) | Personally developed and delivered |
+| P28 | [Panorama log-rate measurement and automation](28-log-rate-measurement/README.md) | Author-confirmed measurement work; final collector artifact missing |
+| P29 | [Nexus-to-ESXi ARP/MAC path investigation](29-layer2-path-tracing/README.md) | Investigation documented; closure missing |
+| P30 | [Remote-access architecture with constrained addressing](30-remote-access-architecture/README.md) | Requirements / investigation; acceptance missing |
+| P31 | [Five-site emergency FortiOS maintenance](31-emergency-fortios-maintenance/README.md) | Completion reported; final version evidence incomplete |
+| P32 | [Two-site strategic spare inventory and order planning](32-strategic-spares/README.md) | Data-center inventories complete; separate order open |
+| P33 | [Hybrid-cloud and application-network integrations](33-hybrid-cloud-integrations/README.md) | Recurring workstream; record-specific outcomes |
+| P34 | [Cross-platform connectivity troubleshooting](34-connectivity-troubleshooting/README.md) | Mixed resolved, partial and open cases |
+| P35 | [Monitoring and log-transport network integration](35-monitoring-log-transport/README.md) | Mixed implementation and requested work |
+| P36 | [Identity, certificate and administrative-access dependencies](36-identity-certificates-dns/README.md) | Recurring workstream; scoped outcomes |
+| P37 | [Security-control and authorized assessment enablement](37-security-control-integration/README.md) | Mixed implemented controls and request scope |
+| P38 | [Five-site FortiManager migration plan](38-fortimanager-migration-plan/README.md) | Created and personally assigned; completion unverified |
+| P39 | [Network software and content lifecycle](39-network-software-lifecycle/README.md) | Recurring maintenance; record-specific completion |
+| P40 | [Dependency-aware decommissioning and restoration](40-decommissioning-restoration/README.md) | Recurring operations; reversals preserved |
+| P41 | [Hosted-firewall physical and cross-Panorama migration](41-hosted-firewall-manager-migration/README.md) | Migration supported; overlapping cleanup work |
+| P42 | [Nexus NX-OS ISSU qualification](42-nexus-issu-program/README.md) | Planning/qualification only; production upgrades unverified |
+
+## Additional engineering narratives
+
+These shorter case studies often describe **overlapping scope** from a different angle, with independent diagrams and example worksheets. They remain available while the underlying evidence and claims are reconciled; do not add their outcomes to related numbered cases as if they were separate implementations.
+
+| Additional case study | Related numbered case / note |
+|---|---|
+| [Two-site firewall replacement](two-site-firewall-replacement/README.md) | Likely related to P18; preserves cutover/acceptance detail |
+| [Container-platform network](container-platform-network/README.md) | Likely related to P20; preserves individual ingress-test detail |
+| [Segmented storage network](segmented-storage-network/README.md) | Likely related to P21; preserves switching and host-port detail |
+| [Field-services training lab](field-services-network-lab/README.md) | Likely related to P17; preserves practical training/swap tests |
+| [Application delivery through DNS, firewalls and F5](application-delivery-waf/README.md) | Possibly related to P22; confirm deployment identity before merge |
+| [Remote-access identity cutover](remote-access-identity-cutover/README.md) | Possibly related to P15; **status conflicts** and may be different phases |
+| [Voice firewall discovery](voice-firewall-discovery/README.md) | Distinct case; retain for its firewall-log-based discovery methodology |
+| [Enterprise access and wireless](enterprise-access-and-wireless/README.md) | Distinct operational scope; retain separate ClearPass and wireless counts |
+
+## Legacy summaries needing reconciliation
+
+- [Palo Alto data-center refresh](palo-alto-datacenter-refresh/README.md): hardware-family and timing/outcome claims conflict with the updated P01 source summary. Do not merge or feature it as identical to P01 until reconciled.
+- [Firewall policy cleanup](firewall-policy-cleanup/README.md): approximately 10,000 rules refers to a broader review scope, whereas P14 describes approximately 2,000 rules in a documented scripted cleanup. Avoid adding or conflating these counts.
+
+## Deeper supporting material
+
+[Selected engineering-case index](engineering-case-studies.md) · [Evidence rules](../docs/EVIDENCE.md) · [Documentation gaps](../docs/DOCUMENTATION_GAPS.md) · [Skills matrix](../docs/SKILLS_INDEX.md)
+
+**Editorial rule:** For each project, lead with the problem, personal contribution, supported outcome, architecture and validation. Keep detailed runbooks, original sanitized scripts and evidence notes as expandable supporting material rather than repeating the same narrative in every file.

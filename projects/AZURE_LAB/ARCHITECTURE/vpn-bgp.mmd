@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph L["VNet left 10.60.0.0/16"]
+     VL["vm-left 10.60.1.4"]
+     GL["vng-left | BGP ASN 65010"]
+  end
+  subgraph R["VNet right 10.70.0.0/16"]
+     GR["vng-right | BGP enabled"]
+     XX["No vm-right: quota-constrained"]
+  end
+  VL --> GL
+  GL <-->|"VNet-to-VNet IPsec + BGP"| GR
+  GR -.-> XX
+  VL -.->|"10.70.1.4/32 -> None test"| XX

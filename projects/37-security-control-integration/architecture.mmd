@@ -1,0 +1,6 @@
+flowchart TD
+SCOPE["Approved control / assessment scope"] --> RULE["Scoped network policy"]
+RULE --> TOOL["Security tool dependency"]
+END["Endpoint readiness"] --> TEST["Positive / negative acceptance"]
+TOOL --> TEST
+TEST --> OWNER["Security-owner result"]

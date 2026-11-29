@@ -1,0 +1,6 @@
+flowchart TD
+OLD["Old FortiManager"] --> BACK["Backup and ownership inventory"]
+BACK --> REMOVE["Controlled old-manager removal"]
+REMOVE --> NEW["New-manager registration"]
+NEW --> MAP["Policy / template mapping"]
+MAP --> CHECK["Install preview and per-site checks"]

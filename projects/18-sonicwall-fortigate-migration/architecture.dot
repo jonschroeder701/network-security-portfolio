@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"S1" [label="Legacy site A"];
+"MAP" [label="Zone / NAT / VPN\nreconciliation"];
+"S2" [label="Legacy site B"];
+"F1" [label="Replacement site A"];
+"F2" [label="Replacement site B"];
+"TEST" [label="Per-site acceptance"];
+"S1" -> "MAP" [label="",style=solid,color="#47749a"];
+"S2" -> "MAP" [label="",style=solid,color="#47749a"];
+"MAP" -> "F1" [label="",style=solid,color="#47749a"];
+"MAP" -> "F2" [label="",style=solid,color="#47749a"];
+"F1" -> "TEST" [label="",style=solid,color="#47749a"];
+"F2" -> "TEST" [label="",style=solid,color="#47749a"];
+}

@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"REQ" [label="Application owner requirements"];
+"FLOW" [label="Source / destination / service\nintent"];
+"ON" [label="On-premises enforcement"];
+"CLOUD" [label="Cloud / SaaS dependencies"];
+"NET" [label="Network validation"];
+"APP" [label="Application-owner acceptance"];
+"REQ" -> "FLOW" [label="",style=solid,color="#47749a"];
+"FLOW" -> "ON" [label="",style=solid,color="#47749a"];
+"FLOW" -> "CLOUD" [label="",style=solid,color="#47749a"];
+"ON" -> "NET" [label="",style=solid,color="#47749a"];
+"CLOUD" -> "NET" [label="",style=solid,color="#47749a"];
+"NET" -> "APP" [label="",style=solid,color="#47749a"];
+}

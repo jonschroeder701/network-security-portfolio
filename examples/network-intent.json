@@ -1,0 +1,149 @@
+{
+  "synthetic": true,
+  "purpose": "Role and subnet relationships only; not executable vendor configuration.",
+  "networks": [
+    {
+      "id": "alb-management",
+      "project": "P20",
+      "prefix": "10.80.10.0/24",
+      "vlan": 1210,
+      "gateway": "10.80.10.1"
+    },
+    {
+      "id": "platform-management-nodes",
+      "project": "P20",
+      "prefix": "10.80.11.0/24",
+      "vlan": 1211,
+      "gateway": "10.80.11.1"
+    },
+    {
+      "id": "platform-management-services",
+      "project": "P20",
+      "prefix": "10.80.12.0/24",
+      "vlan": 1212,
+      "gateway": "10.80.12.1"
+    },
+    {
+      "id": "cluster-vips",
+      "project": "P20",
+      "prefix": "10.80.13.0/24",
+      "vlan": 1213,
+      "gateway": "10.80.13.1"
+    },
+    {
+      "id": "workload-nodes",
+      "project": "P20",
+      "prefix": "10.80.14.0/24",
+      "vlan": 1214,
+      "gateway": "10.80.14.1"
+    },
+    {
+      "id": "workload-services",
+      "project": "P20",
+      "prefix": "10.80.15.0/24",
+      "vlan": 1215,
+      "gateway": "10.80.15.1"
+    },
+    {
+      "id": "storage-mirror",
+      "project": "P21",
+      "prefix": "10.81.10.0/24",
+      "vlan": 1310,
+      "gateway": null
+    },
+    {
+      "id": "storage-access",
+      "project": "P21",
+      "prefix": "10.81.11.0/24",
+      "vlan": 1311,
+      "gateway": null
+    },
+    {
+      "id": "database",
+      "project": "P21",
+      "prefix": "10.81.12.0/24",
+      "vlan": 1312,
+      "gateway": "10.81.12.1"
+    },
+    {
+      "id": "host-management",
+      "project": "P21",
+      "prefix": "10.81.13.0/24",
+      "vlan": 1313,
+      "gateway": "10.81.13.1"
+    },
+    {
+      "id": "application-qa",
+      "project": "P22",
+      "prefix": "10.82.10.0/24",
+      "vlan": 1410,
+      "gateway": "10.82.10.1"
+    },
+    {
+      "id": "application-uat",
+      "project": "P22",
+      "prefix": "10.82.20.0/24",
+      "vlan": 1420,
+      "gateway": "10.82.20.1"
+    },
+    {
+      "id": "application-production",
+      "project": "P22",
+      "prefix": "10.82.30.0/24",
+      "vlan": 1430,
+      "gateway": "10.82.30.1"
+    }
+  ],
+  "hosts": [
+    {
+      "name": "qa-api-gw-01.example.net",
+      "network": "application-qa",
+      "address": "10.82.10.20"
+    },
+    {
+      "name": "qa-business-api-01.example.net",
+      "network": "application-qa",
+      "address": "10.82.10.30"
+    },
+    {
+      "name": "uat-api-gw-01.example.net",
+      "network": "application-uat",
+      "address": "10.82.20.20"
+    },
+    {
+      "name": "uat-business-api-01.example.net",
+      "network": "application-uat",
+      "address": "10.82.20.30"
+    },
+    {
+      "name": "production-api-gw-01.example.net",
+      "network": "application-production",
+      "address": "10.82.30.20"
+    },
+    {
+      "name": "production-business-api-01.example.net",
+      "network": "application-production",
+      "address": "10.82.30.30"
+    },
+    {
+      "name": "lab-db-node-01.example.net",
+      "network": "database",
+      "address": "10.81.12.21"
+    },
+    {
+      "name": "lab-db-node-02.example.net",
+      "network": "database",
+      "address": "10.81.12.22"
+    },
+    {
+      "name": "lab-db-node-03.example.net",
+      "network": "database",
+      "address": "10.81.12.23"
+    },
+    {
+      "name": "lab-db-node-04.example.net",
+      "network": "database",
+      "address": "10.81.12.24"
+    }
+  ]
+}

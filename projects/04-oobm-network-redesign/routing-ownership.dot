@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"GW" [label="Existing management gateways"];
+"FG" [label="FortiGate HA: new gateway\nowner"];
+"L2" [label="Nexus OOBM vPC pair: Layer 2\ntransit"];
+"D1" [label="DCI peer A: transit SVI"];
+"D2" [label="DCI peer B: transit SVI"];
+"NET" [label="Corporate routing domain"];
+"FILTER" [label="Reviewed prefix export and\nactive routes"];
+"GW" -> "FG" [label="",style=solid,color="#47749a"];
+"FG" -> "L2" [label="Dedicated transit VLAN",style=solid,color="#47749a"];
+"L2" -> "D1" [label="",style=solid,color="#47749a"];
+"L2" -> "D2" [label="",style=solid,color="#47749a"];
+"D1" -> "NET" [label="",style=solid,color="#47749a"];
+"D2" -> "NET" [label="",style=solid,color="#47749a"];
+"FILTER" -> "FG" [label="Controls advertisement",style=dashed,color="#a66b16"];
+}

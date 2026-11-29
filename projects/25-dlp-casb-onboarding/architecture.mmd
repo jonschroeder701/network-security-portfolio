@@ -1,0 +1,8 @@
+flowchart TD
+PLAN["Approved pilot scope"] --> NET["Network: access integration"]
+PLAN --> END["Endpoint: client deployment"]
+PLAN --> SEC["Security: DLP / CASB policy"]
+NET --> TEST["Joint pilot acceptance"]
+END --> TEST
+SEC --> TEST
+TEST --> GATE["Rollout decision"]

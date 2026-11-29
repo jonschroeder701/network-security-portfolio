@@ -1,0 +1,10 @@
+flowchart TD
+S["Strata Logging Service"] --> P["Panorama collection"]
+D["Data-center firewalls"] --> P
+P -->|"TCP 5014"| F["F5 virtual service"]
+F --> W1["Cribl worker A"]
+F --> W2["Cribl worker B"]
+F -. "Healthy third member" .-> W3["Cribl worker C"]
+W1 --> L["Splunk"]
+W2 --> L
+W3 --> L

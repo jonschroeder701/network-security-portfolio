@@ -1,0 +1,6 @@
+flowchart TD
+APP["Approved urgent maintenance"] --> BASE["Site baseline and backup"]
+BASE --> UP["Controlled device sequence"]
+UP --> HA["Version / HA / route checks"]
+HA --> TEST["Application and monitoring checks"]
+TEST --> NEXT["Next site and final register"]

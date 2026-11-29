@@ -1,0 +1,7 @@
+flowchart TD
+USER["Approved remote user"] --> PORTAL["Access portal"]
+PORTAL --> CTRL["Gatekeeper / control path"]
+CTRL --> TARGET["Application target"]
+CTRL --> MGMT["Infrastructure recovery target"]
+APPROVAL["Site approval and kill switch"] -. "Controls access" .-> CTRL
+CORE["Core SVI / ACL and access attachment"] --> TARGET

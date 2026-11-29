@@ -1,0 +1,10 @@
+# Fictional service contract; not an F5 configuration export. Values are illustrative.
+name: demo-api
+client_name: api.example.invalid
+virtual_address: 192.0.2.10
+listener: {transport: tcp, port: 443}
+example_backend: 198.51.100.12
+monitor: {path: /health, expected_code: 200}
+owner_inputs: [allowed_response_codes, valid_request_format, request_size_requirement]
+verification: [fresh_normal_request, inspected_waf_event, backend_receipt, expected_application_response]
+change_scope: affected_service_only

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="613pt" height="348pt"
+ viewBox="0.00 0.00 613.00 348.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 327.68)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-327.68 592.64,-327.68 592.64,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>USER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M182.12,-307.52C182.12,-307.52 12,-307.52 12,-307.52 6,-307.52 0,-301.52 0,-295.52 0,-295.52 0,-281.84 0,-281.84 0,-275.84 6,-269.84 12,-269.84 12,-269.84 182.12,-269.84 182.12,-269.84 188.12,-269.84 194.12,-275.84 194.12,-281.84 194.12,-281.84 194.12,-295.52 194.12,-295.52 194.12,-301.52 188.12,-307.52 182.12,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="97.06" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">Approved remote user</text>
+</g>
+
+<g id="node2" class="node">
+<title>PORTAL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M149.04,-228.84C149.04,-228.84 45.08,-228.84 45.08,-228.84 39.08,-228.84 33.08,-222.84 33.08,-216.84 33.08,-216.84 33.08,-203.16 33.08,-203.16 33.08,-197.16 39.08,-191.16 45.08,-191.16 45.08,-191.16 149.04,-191.16 149.04,-191.16 155.04,-191.16 161.04,-197.16 161.04,-203.16 161.04,-203.16 161.04,-216.84 161.04,-216.84 161.04,-222.84 155.04,-228.84 149.04,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="97.06" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Access portal</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>USER&#45;&gt;PORTAL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M97.06,-269.51C97.06,-260.31 97.06,-248.95 97.06,-238.7"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="99.68,-238.77 97.06,-231.27 94.43,-238.78 99.68,-238.77"/>
+</g>
+
+<g id="node3" class="node">
+<title>CTRL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M298.94,-126.56C298.94,-126.56 105.18,-126.56 105.18,-126.56 99.18,-126.56 93.18,-120.56 93.18,-114.56 93.18,-114.56 93.18,-100.88 93.18,-100.88 93.18,-94.88 99.18,-88.88 105.18,-88.88 105.18,-88.88 298.94,-88.88 298.94,-88.88 304.94,-88.88 310.94,-94.88 310.94,-100.88 310.94,-100.88 310.94,-114.56 310.94,-114.56 310.94,-120.56 304.94,-126.56 298.94,-126.56"/>
+<text xml:space="preserve" text-anchor="middle" x="202.06" y="-102.62" font-family="Arial" font-size="17.00" fill="#18344b">Gatekeeper / control path</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>PORTAL&#45;&gt;CTRL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M116.32,-190.61C133.19,-174.49 157.85,-150.95 176.39,-133.23"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="177.89,-135.43 181.5,-128.36 174.26,-131.64 177.89,-135.43"/>
+</g>
+
+<g id="node4" class="node">
+<title>TARGET</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M510.7,-37.68C510.7,-37.68 377.42,-37.68 377.42,-37.68 371.42,-37.68 365.42,-31.68 365.42,-25.68 365.42,-25.68 365.42,-12 365.42,-12 365.42,-6 371.42,0 377.42,0 377.42,0 510.7,0 510.7,0 516.7,0 522.7,-6 522.7,-12 522.7,-12 522.7,-25.68 522.7,-25.68 522.7,-31.68 516.7,-37.68 510.7,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="444.06" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Application target</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>CTRL&#45;&gt;TARGET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M253.38,-88.29C291.56,-74.59 343.78,-55.84 383.92,-41.43"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="384.79,-43.91 390.96,-38.9 383.01,-38.97 384.79,-43.91"/>
+</g>
+
+<g id="node5" class="node">
+<title>MGMT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M312.15,-37.68C312.15,-37.68 91.97,-37.68 91.97,-37.68 85.97,-37.68 79.97,-31.68 79.97,-25.68 79.97,-25.68 79.97,-12 79.97,-12 79.97,-6 85.97,0 91.97,0 91.97,0 312.15,0 312.15,0 318.15,0 324.15,-6 324.15,-12 324.15,-12 324.15,-25.68 324.15,-25.68 324.15,-31.68 318.15,-37.68 312.15,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="202.06" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Infrastructure recovery target</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>CTRL&#45;&gt;MGMT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M202.06,-88.29C202.06,-76.43 202.06,-60.79 202.06,-47.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="204.68,-47.71 202.06,-40.21 199.43,-47.71 204.68,-47.71"/>
+</g>
+
+<g id="node6" class="node">
+<title>APPROVAL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M412.43,-228.84C412.43,-228.84 201.69,-228.84 201.69,-228.84 195.69,-228.84 189.69,-222.84 189.69,-216.84 189.69,-216.84 189.69,-203.16 189.69,-203.16 189.69,-197.16 195.69,-191.16 201.69,-191.16 201.69,-191.16 412.43,-191.16 412.43,-191.16 418.43,-191.16 424.43,-197.16 424.43,-203.16 424.43,-203.16 424.43,-216.84 424.43,-216.84 424.43,-222.84 418.43,-228.84 412.43,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="307.06" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Site approval and kill switch</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>APPROVAL&#45;&gt;CTRL</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M287.8,-190.61C270.93,-174.49 246.27,-150.95 227.73,-133.23"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="229.86,-131.64 222.62,-128.36 226.23,-135.43 229.86,-131.64"/>
+<text xml:space="preserve" text-anchor="middle" x="309.73" y="-160.36" font-family="Arial" font-size="12.00" fill="#35566f">Controls access</text>
+</g>
+
+<g id="node7" class="node">
+<title>CORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M560.48,-136.76C560.48,-136.76 351.63,-136.76 351.63,-136.76 345.63,-136.76 339.63,-130.76 339.63,-124.76 339.63,-124.76 339.63,-90.68 339.63,-90.68 339.63,-84.68 345.63,-78.68 351.63,-78.68 351.63,-78.68 560.48,-78.68 560.48,-78.68 566.48,-78.68 572.48,-84.68 572.48,-90.68 572.48,-90.68 572.48,-124.76 572.48,-124.76 572.48,-130.76 566.48,-136.76 560.48,-136.76"/>
+<text xml:space="preserve" text-anchor="middle" x="456.06" y="-112.82" font-family="Arial" font-size="17.00" fill="#18344b">Core SVI / ACL and access</text>
+<text xml:space="preserve" text-anchor="middle" x="456.06" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">attachment</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>CORE&#45;&gt;TARGET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M452.13,-78.27C450.77,-68.4 449.24,-57.35 447.88,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="450.49,-47.25 446.87,-40.18 445.29,-47.97 450.49,-47.25"/>
+</g>
+</g>
+</svg>

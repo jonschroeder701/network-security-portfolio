@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"HOST" [label="Four database / application\nhosts"];
+"DATA" [label="Database VLAN and SVI"];
+"ISCSI" [label="Storage access VLAN - L2"];
+"MIRROR" [label="Storage mirror VLAN - L2"];
+"ILO" [label="Host management ports"];
+"MGMT" [label="Management VLAN and SVI"];
+"CORE" [label="Existing switch stack /\nuplinks"];
+"HOST" -> "DATA" [label="",style=solid,color="#47749a"];
+"HOST" -> "ISCSI" [label="",style=solid,color="#47749a"];
+"HOST" -> "MIRROR" [label="",style=solid,color="#47749a"];
+"ILO" -> "MGMT" [label="",style=solid,color="#47749a"];
+"DATA" -> "CORE" [label="",style=solid,color="#47749a"];
+"MGMT" -> "CORE" [label="",style=solid,color="#47749a"];
+}

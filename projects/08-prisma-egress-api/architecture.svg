@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="519pt" height="409pt"
+ viewBox="0.00 0.00 519.00 409.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 388.96)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-388.96 499.19,-388.96 499.19,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>Q</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M211.44,-368.8C211.44,-368.8 12,-368.8 12,-368.8 6,-368.8 0,-362.8 0,-356.8 0,-356.8 0,-343.12 0,-343.12 0,-337.12 6,-331.12 12,-331.12 12,-331.12 211.44,-331.12 211.44,-331.12 217.44,-331.12 223.44,-337.12 223.44,-343.12 223.44,-343.12 223.44,-356.8 223.44,-356.8 223.44,-362.8 217.44,-368.8 211.44,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="111.72" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Authenticated API request</text>
+</g>
+
+<g id="node2" class="node">
+<title>J</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M201.48,-291.12C201.48,-291.12 21.95,-291.12 21.95,-291.12 15.95,-291.12 9.95,-285.12 9.95,-279.12 9.95,-279.12 9.95,-265.44 9.95,-265.44 9.95,-259.44 15.95,-253.44 21.95,-253.44 21.95,-253.44 201.48,-253.44 201.48,-253.44 207.48,-253.44 213.48,-259.44 213.48,-265.44 213.48,-265.44 213.48,-279.12 213.48,-279.12 213.48,-285.12 207.48,-291.12 201.48,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="111.72" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">Service&#45;category JSON</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>Q&#45;&gt;J</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M111.72,-330.64C111.72,-321.78 111.72,-310.96 111.72,-301.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="114.34,-301.16 111.72,-293.66 109.09,-301.16 114.34,-301.16"/>
+</g>
+
+<g id="node3" class="node">
+<title>SEL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M338.24,-213.44C338.24,-213.44 133.19,-213.44 133.19,-213.44 127.19,-213.44 121.19,-207.44 121.19,-201.44 121.19,-201.44 121.19,-167.36 121.19,-167.36 121.19,-161.36 127.19,-155.36 133.19,-155.36 133.19,-155.36 338.24,-155.36 338.24,-155.36 344.24,-155.36 350.24,-161.36 350.24,-167.36 350.24,-167.36 350.24,-201.44 350.24,-201.44 350.24,-207.44 344.24,-213.44 338.24,-213.44"/>
+<text xml:space="preserve" text-anchor="middle" x="235.72" y="-189.5" font-family="Arial" font-size="17.00" fill="#18344b">Select active Explicit Proxy</text>
+<text xml:space="preserve" text-anchor="middle" x="235.72" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">egress</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>J&#45;&gt;SEL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M138.32,-252.86C152.51,-243.03 170.43,-230.62 187.01,-219.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="188.23,-221.48 192.9,-215.05 185.24,-217.17 188.23,-221.48"/>
+</g>
+
+<g id="node4" class="node">
+<title>A</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M346.29,-115.36C346.29,-115.36 125.15,-115.36 125.15,-115.36 119.15,-115.36 113.15,-109.36 113.15,-103.36 113.15,-103.36 113.15,-89.68 113.15,-89.68 113.15,-83.68 119.15,-77.68 125.15,-77.68 125.15,-77.68 346.29,-77.68 346.29,-77.68 352.29,-77.68 358.29,-83.68 358.29,-89.68 358.29,-89.68 358.29,-103.36 358.29,-103.36 358.29,-109.36 352.29,-115.36 346.29,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="235.72" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Destination allowlist proposal</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>SEL&#45;&gt;A</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M235.72,-154.8C235.72,-145.24 235.72,-134.61 235.72,-125.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="238.34,-125.22 235.72,-117.72 233.09,-125.22 238.34,-125.22"/>
+</g>
+
+<g id="node6" class="node">
+<title>T</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M321.25,-37.68C321.25,-37.68 150.19,-37.68 150.19,-37.68 144.19,-37.68 138.19,-31.68 138.19,-25.68 138.19,-25.68 138.19,-12 138.19,-12 138.19,-6 144.19,0 150.19,0 150.19,0 321.25,0 321.25,0 327.25,0 333.25,-6 333.25,-12 333.25,-12 333.25,-25.68 333.25,-25.68 333.25,-31.68 327.25,-37.68 321.25,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="235.72" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Destination&#45;side retest</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>A&#45;&gt;T</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M235.72,-77.2C235.72,-68.34 235.72,-57.52 235.72,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="238.34,-47.72 235.72,-40.22 233.09,-47.72 238.34,-47.72"/>
+</g>
+
+<g id="node5" class="node">
+<title>B</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M467.03,-291.12C467.03,-291.12 254.41,-291.12 254.41,-291.12 248.41,-291.12 242.41,-285.12 242.41,-279.12 242.41,-279.12 242.41,-265.44 242.41,-265.44 242.41,-259.44 248.41,-253.44 254.41,-253.44 254.41,-253.44 467.03,-253.44 467.03,-253.44 473.03,-253.44 479.03,-259.44 479.03,-265.44 479.03,-265.44 479.03,-279.12 479.03,-279.12 479.03,-285.12 473.03,-291.12 467.03,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="360.72" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">Browser source observation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>B&#45;&gt;SEL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M333.9,-252.86C319.59,-243.03 301.53,-230.62 284.82,-219.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="286.54,-217.13 278.87,-215.05 283.57,-221.46 286.54,-217.13"/>
+</g>
+</g>
+</svg>

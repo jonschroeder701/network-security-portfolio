@@ -1,0 +1,14 @@
+# Reconstruction for one fictional service; repeat review per service. Not vendor import syntax.
+service: vpn-alpha
+identity_handoff:
+  metadata_ref: candidate-idp-metadata
+  assertion_signer_ref: candidate-saml-signing-trust
+candidate:
+  authentication_profile: auth-candidate
+  identity_provider: candidate-idp-metadata
+  transport_profile: tls-candidate
+previous:
+  authentication_profile: auth-prior
+  transport_profile: tls-prior
+acceptance_order: [fresh_login, tunnel_established, protected_resource]
+rollback_selection: previous

@@ -1,0 +1,15 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"OLD" [label="Legacy Internet / VPN pairs"];
+"NEW" [label="Replacement HA pairs"];
+"SW" [label="Upstream routers and switches"];
+"APP" [label="Internal services and VPN\nusers"];
+"M" [label="Panorama"];
+"OLD" -> "NEW" [label="Staged configuration and port\nmapping",style=solid,color="#47749a"];
+"SW" -> "NEW" [label="",style=solid,color="#47749a"];
+"NEW" -> "APP" [label="",style=solid,color="#47749a"];
+"M" -> "NEW" [label="Policy / templates",style=dashed,color="#a66b16"];
+"OLD" -> "SW" [label="Rollback path",style=dashed,color="#a66b16"];
+}

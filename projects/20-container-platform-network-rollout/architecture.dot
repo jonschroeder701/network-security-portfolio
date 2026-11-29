@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"CLIENT" [label="Application clients"];
+"EDGE" [label="Approved origin steering"];
+"FW" [label="Regional firewall"];
+"VIP" [label="Cluster / application VIP role"];
+"WORK" [label="Workload nodes and services"];
+"MGMT" [label="ALB and management roles"];
+"DEP" [label="Registries / identity /\nlogging"];
+"CLIENT" -> "EDGE" [label="",style=solid,color="#47749a"];
+"EDGE" -> "FW" [label="",style=solid,color="#47749a"];
+"FW" -> "VIP" [label="",style=solid,color="#47749a"];
+"VIP" -> "WORK" [label="",style=solid,color="#47749a"];
+"MGMT" -> "WORK" [label="",style=solid,color="#47749a"];
+"WORK" -> "DEP" [label="",style=solid,color="#47749a"];
+}

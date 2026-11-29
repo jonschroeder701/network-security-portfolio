@@ -1,0 +1,7 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#fcfcfa", pad=0.32, nodesep=0.42, ranksep=0.53, labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=17, fontcolor="#173344", label="EDGE MIGRATION    /    DESIGN DETAIL 03", color="#a1bdc6", style="rounded", margin=0];
+node [shape=box, style="rounded,filled", color="#608c99", fillcolor="#e9f3f4", fontname="DejaVu Sans", fontcolor="#163d48", fontsize=11, margin="0.18,0.10", penwidth=1.2];
+edge [color="#477282", fontname="DejaVu Sans", fontsize=9, fontcolor="#314f60", arrowsize=0.76,penwidth=1.2];
+subgraph cluster_site {label="01   ONE REPRESENTATIVE SITE"; c [label="Client\nLearns gateway and resolver"]; sw [label="Access VLAN\nSwitch port role"]; site_edge [label="FortiGate\nGateway / DHCP / policy"]; c->sw->site_edge;}
+hub [label="Hub\nADVPN + OSPF"]; svc [label="Cloud service\nRemote owner"]; peer [label="Other spoke services"]; site_edge->hub [label="selected forward route"]; hub->svc [label="cloud VPN"]; hub->peer; svc->site_edge [style=dashed,label="verify return via hub",constraint=false];
+}

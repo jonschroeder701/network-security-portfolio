@@ -1,0 +1,6 @@
+flowchart TD
+SEND["Telemetry sender"] --> POLICY["Source-to-VIP policy"]
+POLICY --> VIP["F5 virtual service"]
+VIP --> POOL["Worker pool"]
+POOL --> STORE["Logging / monitoring destination"]
+ID["Source identity / SNAT / transport"] -. "Validate both sides" .-> VIP

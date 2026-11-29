@@ -1,0 +1,6 @@
+flowchart TD
+DRIVER["Vulnerability / reliability / compatibility"] --> PLAN["Version and dependency review"]
+PLAN --> SEQ["HA / inactive-site sequence"]
+SEQ --> CHANGE["Approved maintenance"]
+CHANGE --> VERIFY["Runtime / content / traffic checks"]
+VERIFY --> REG["Final device register"]

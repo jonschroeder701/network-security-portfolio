@@ -1,0 +1,7 @@
+flowchart TD
+LOGIN["Administrative login"] --> SEQ["Authentication sequence"]
+SEQ --> NEW["New RADIUS profile"]
+NEW --> OK["Authorized role"]
+SEQ -. "Configured continuation conditions" .-> OLD["Prior RADIUS profile"]
+OLD --> OK
+LOCAL["Local recovery access"] -. "Independent verification" .-> OK

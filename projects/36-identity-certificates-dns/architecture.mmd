@@ -1,0 +1,7 @@
+flowchart TD
+ACCESS["Administrative or VPN access"] --> TRUST["Certificate / SAML trust"]
+ACCESS --> AAA["AAA and permitted role"]
+TRUST --> DNS["DNS / directory dependencies"]
+AAA --> DNS
+DNS --> TEST["Path and privilege acceptance"]
+REF["Object reference review"] --> TRUST

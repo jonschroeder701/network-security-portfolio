@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"REQ" [label="Traffic requirement"];
+"FLOW" [label="Path and device-group\nselection"];
+"POLICY" [label="Objects / App-ID / profiles"];
+"REVIEW" [label="Peer review and preview"];
+"PUSH" [label="Scoped commit / push"];
+"TEST" [label="Session / log / application\nchecks"];
+"LEARN" [label="Knowledge transfer"];
+"REQ" -> "FLOW" [label="",style=solid,color="#47749a"];
+"FLOW" -> "POLICY" [label="",style=solid,color="#47749a"];
+"POLICY" -> "REVIEW" [label="",style=solid,color="#47749a"];
+"REVIEW" -> "PUSH" [label="",style=solid,color="#47749a"];
+"PUSH" -> "TEST" [label="",style=solid,color="#47749a"];
+"TEST" -> "LEARN" [label="Explain findings",style=dashed,color="#a66b16"];
+}

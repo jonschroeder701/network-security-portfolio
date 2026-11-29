@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="464pt" height="505pt"
+ viewBox="0.00 0.00 464.00 505.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 485.04)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-485.04 443.63,-485.04 443.63,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>SRC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M356.78,-464.88C356.78,-464.88 164.95,-464.88 164.95,-464.88 158.95,-464.88 152.95,-458.88 152.95,-452.88 152.95,-452.88 152.95,-418.8 152.95,-418.8 152.95,-412.8 158.95,-406.8 164.95,-406.8 164.95,-406.8 356.78,-406.8 356.78,-406.8 362.78,-406.8 368.78,-412.8 368.78,-418.8 368.78,-418.8 368.78,-452.88 368.78,-452.88 368.78,-458.88 362.78,-464.88 356.78,-464.88"/>
+<text xml:space="preserve" text-anchor="middle" x="260.86" y="-440.94" font-family="Arial" font-size="17.00" fill="#18344b">Approved metric source &#45;</text>
+<text xml:space="preserve" text-anchor="middle" x="260.86" y="-420.54" font-family="Arial" font-size="17.00" fill="#18344b">verify</text>
+</g>
+
+<g id="node2" class="node">
+<title>COL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M344.02,-365.8C344.02,-365.8 177.7,-365.8 177.7,-365.8 171.7,-365.8 165.7,-359.8 165.7,-353.8 165.7,-353.8 165.7,-340.12 165.7,-340.12 165.7,-334.12 171.7,-328.12 177.7,-328.12 177.7,-328.12 344.02,-328.12 344.02,-328.12 350.02,-328.12 356.02,-334.12 356.02,-340.12 356.02,-340.12 356.02,-353.8 356.02,-353.8 356.02,-359.8 350.02,-365.8 344.02,-365.8"/>
+<text xml:space="preserve" text-anchor="middle" x="260.86" y="-341.86" font-family="Arial" font-size="17.00" fill="#18344b">Five&#45;minute collection</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>SRC&#45;&gt;COL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M260.86,-406.39C260.86,-396.52 260.86,-385.47 260.86,-375.66"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="263.49,-375.82 260.86,-368.32 258.24,-375.82 263.49,-375.82"/>
+</g>
+
+<g id="node3" class="node">
+<title>DATA</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M195.33,-273.72C195.33,-273.72 22.4,-273.72 22.4,-273.72 16.4,-273.72 10.4,-267.72 10.4,-261.72 10.4,-261.72 10.4,-248.04 10.4,-248.04 10.4,-242.04 16.4,-236.04 22.4,-236.04 22.4,-236.04 195.33,-236.04 195.33,-236.04 201.33,-236.04 207.33,-242.04 207.33,-248.04 207.33,-248.04 207.33,-261.72 207.33,-261.72 207.33,-267.72 201.33,-273.72 195.33,-273.72"/>
+<text xml:space="preserve" text-anchor="middle" x="108.86" y="-249.78" font-family="Arial" font-size="17.00" fill="#18344b">Timestamped samples</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>COL&#45;&gt;DATA</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M229.74,-327.51C206.07,-313.49 173.35,-294.1 147.93,-279.03"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="149.43,-276.87 141.64,-275.3 146.75,-281.39 149.43,-276.87"/>
+</g>
+
+<g id="node7" class="node">
+<title>ERR</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M375.67,-273.72C375.67,-273.72 248.06,-273.72 248.06,-273.72 242.06,-273.72 236.06,-267.72 236.06,-261.72 236.06,-261.72 236.06,-248.04 236.06,-248.04 236.06,-242.04 242.06,-236.04 248.06,-236.04 248.06,-236.04 375.67,-236.04 375.67,-236.04 381.67,-236.04 387.67,-242.04 387.67,-248.04 387.67,-248.04 387.67,-261.72 387.67,-261.72 387.67,-267.72 381.67,-273.72 375.67,-273.72"/>
+<text xml:space="preserve" text-anchor="middle" x="311.86" y="-249.78" font-family="Arial" font-size="17.00" fill="#18344b">Collection health</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>COL&#45;&gt;ERR</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M271.18,-327.73C278.58,-314.67 288.66,-296.87 296.93,-282.26"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="299.18,-283.61 300.59,-275.79 294.61,-281.03 299.18,-283.61"/>
+<text xml:space="preserve" text-anchor="middle" x="356.44" y="-297.32" font-family="Arial" font-size="12.00" fill="#35566f">Errors tracked separately</text>
+</g>
+
+<g id="node4" class="node">
+<title>QA</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M205.73,-195.04C205.73,-195.04 12,-195.04 12,-195.04 6,-195.04 0,-189.04 0,-183.04 0,-183.04 0,-169.36 0,-169.36 0,-163.36 6,-157.36 12,-157.36 12,-157.36 205.73,-157.36 205.73,-157.36 211.73,-157.36 217.73,-163.36 217.73,-169.36 217.73,-169.36 217.73,-183.04 217.73,-183.04 217.73,-189.04 211.73,-195.04 205.73,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="108.86" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Gap / units / reset checks</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>DATA&#45;&gt;QA</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M108.86,-235.71C108.86,-226.51 108.86,-215.15 108.86,-204.9"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="111.49,-204.97 108.86,-197.47 106.24,-204.98 111.49,-204.97"/>
+</g>
+
+<g id="node5" class="node">
+<title>GRAPH</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M173.58,-116.36C173.58,-116.36 44.14,-116.36 44.14,-116.36 38.14,-116.36 32.14,-110.36 32.14,-104.36 32.14,-104.36 32.14,-90.68 32.14,-90.68 32.14,-84.68 38.14,-78.68 44.14,-78.68 44.14,-78.68 173.58,-78.68 173.58,-78.68 179.58,-78.68 185.58,-84.68 185.58,-90.68 185.58,-90.68 185.58,-104.36 185.58,-104.36 185.58,-110.36 179.58,-116.36 173.58,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="108.86" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Time&#45;series view</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>QA&#45;&gt;GRAPH</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M108.86,-157.03C108.86,-147.83 108.86,-136.47 108.86,-126.22"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="111.49,-126.29 108.86,-118.79 106.24,-126.3 111.49,-126.29"/>
+</g>
+
+<g id="node6" class="node">
+<title>SIZE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M180.69,-37.68C180.69,-37.68 37.04,-37.68 37.04,-37.68 31.04,-37.68 25.04,-31.68 25.04,-25.68 25.04,-25.68 25.04,-12 25.04,-12 25.04,-6 31.04,0 37.04,0 37.04,0 180.69,0 180.69,0 186.69,0 192.69,-6 192.69,-12 192.69,-12 192.69,-25.68 192.69,-25.68 192.69,-31.68 186.69,-37.68 180.69,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="108.86" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Capacity decisions</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>GRAPH&#45;&gt;SIZE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M108.86,-78.35C108.86,-69.15 108.86,-57.79 108.86,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="111.49,-47.61 108.86,-40.11 106.24,-47.62 111.49,-47.61"/>
+</g>
+</g>
+</svg>

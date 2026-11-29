@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"USER" [label="Approved remote user"];
+"PORTAL" [label="Access portal"];
+"CTRL" [label="Gatekeeper / control path"];
+"TARGET" [label="Application target"];
+"MGMT" [label="Infrastructure recovery target"];
+"APPROVAL" [label="Site approval and kill switch"];
+"CORE" [label="Core SVI / ACL and access\nattachment"];
+"USER" -> "PORTAL" [label="",style=solid,color="#47749a"];
+"PORTAL" -> "CTRL" [label="",style=solid,color="#47749a"];
+"CTRL" -> "TARGET" [label="",style=solid,color="#47749a"];
+"CTRL" -> "MGMT" [label="",style=solid,color="#47749a"];
+"APPROVAL" -> "CTRL" [label="Controls access",style=dashed,color="#a66b16"];
+"CORE" -> "TARGET" [label="",style=solid,color="#47749a"];
+}

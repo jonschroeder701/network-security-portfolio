@@ -1,0 +1,10 @@
+# Single training rig. Role names, not actual interfaces or policy values.
+variants: [external_ap_edge, integrated_wireless_edge]
+active_variants_at_once: 1
+preserve_cable_roles: [wan, integration, inside_application, management]
+inside_devices: {servers: 1, terminals: 2}
+integrated_variant:
+  dhcp_owner: edge
+  management_dependencies: [upstream_allow, local_management_permission]
+acceptance: [lease_and_resolver, application_to_terminal, integration_path, management_access]
+failed_swap: restore_previous_edge_and_its_cable_roles

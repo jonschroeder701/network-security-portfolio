@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="504pt" height="406pt"
+ viewBox="0.00 0.00 504.00 406.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 385.96)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-385.96 483.67,-385.96 483.67,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>REQ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M449.92,-365.8C449.92,-365.8 343.11,-365.8 343.11,-365.8 337.11,-365.8 331.11,-359.8 331.11,-353.8 331.11,-353.8 331.11,-340.12 331.11,-340.12 331.11,-334.12 337.11,-328.12 343.11,-328.12 343.11,-328.12 449.92,-328.12 449.92,-328.12 455.92,-328.12 461.92,-334.12 461.92,-340.12 461.92,-340.12 461.92,-353.8 461.92,-353.8 461.92,-359.8 455.92,-365.8 449.92,-365.8"/>
+<text xml:space="preserve" text-anchor="middle" x="396.51" y="-341.86" font-family="Arial" font-size="17.00" fill="#18344b">Client request</text>
+</g>
+
+<g id="node2" class="node">
+<title>WAF</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M400.91,-287.12C400.91,-287.12 260.11,-287.12 260.11,-287.12 254.11,-287.12 248.11,-281.12 248.11,-275.12 248.11,-275.12 248.11,-261.44 248.11,-261.44 248.11,-255.44 254.11,-249.44 260.11,-249.44 260.11,-249.44 400.91,-249.44 400.91,-249.44 406.91,-249.44 412.91,-255.44 412.91,-261.44 412.91,-261.44 412.91,-275.12 412.91,-275.12 412.91,-281.12 406.91,-287.12 400.91,-287.12"/>
+<text xml:space="preserve" text-anchor="middle" x="330.51" y="-263.18" font-family="Arial" font-size="17.00" fill="#18344b">F5 WAF validation</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>REQ&#45;&gt;WAF</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M380.87,-327.79C372.3,-317.83 361.55,-305.34 352.19,-294.46"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="354.44,-293.05 347.56,-289.08 350.46,-296.48 354.44,-293.05"/>
+</g>
+
+<g id="node3" class="node">
+<title>BLOCK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M201.03,-195.04C201.03,-195.04 12,-195.04 12,-195.04 6,-195.04 0,-189.04 0,-183.04 0,-183.04 0,-169.36 0,-169.36 0,-163.36 6,-157.36 12,-157.36 12,-157.36 201.03,-157.36 201.03,-157.36 207.03,-157.36 213.03,-163.36 213.03,-169.36 213.03,-169.36 213.03,-183.04 213.03,-183.04 213.03,-189.04 207.03,-195.04 201.03,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="106.51" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Rejection and support ID</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>WAF&#45;&gt;BLOCK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M283.13,-248.8C258.5,-239.2 233.48,-229.44 233.48,-229.44 233.48,-229.44 194.68,-213.48 159.98,-199.2"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="161.03,-196.79 153.1,-196.37 159.03,-201.65 161.03,-196.79"/>
+<text xml:space="preserve" text-anchor="middle" x="278.5" y="-218.64" font-family="Arial" font-size="12.00" fill="#35566f">Malformed query</text>
+</g>
+
+<g id="node4" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M407.08,-195.04C407.08,-195.04 253.95,-195.04 253.95,-195.04 247.95,-195.04 241.95,-189.04 241.95,-183.04 241.95,-183.04 241.95,-169.36 241.95,-169.36 241.95,-163.36 247.95,-157.36 253.95,-157.36 253.95,-157.36 407.08,-157.36 407.08,-157.36 413.08,-157.36 419.08,-163.36 419.08,-169.36 419.08,-169.36 419.08,-183.04 419.08,-183.04 419.08,-189.04 413.08,-195.04 407.08,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="330.51" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Application gateway</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>WAF&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M330.51,-249.05C330.51,-236.35 330.51,-219.18 330.51,-204.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="333.14,-204.87 330.51,-197.37 327.89,-204.87 333.14,-204.87"/>
+<text xml:space="preserve" text-anchor="middle" x="382.88" y="-218.64" font-family="Arial" font-size="12.00" fill="#35566f">Corrected encoding</text>
+</g>
+
+<g id="node5" class="node">
+<title>LOG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M354.89,-116.36C354.89,-116.36 178.14,-116.36 178.14,-116.36 172.14,-116.36 166.14,-110.36 166.14,-104.36 166.14,-104.36 166.14,-90.68 166.14,-90.68 166.14,-84.68 172.14,-78.68 178.14,-78.68 178.14,-78.68 354.89,-78.68 354.89,-78.68 360.89,-78.68 366.89,-84.68 366.89,-90.68 366.89,-90.68 366.89,-104.36 366.89,-104.36 366.89,-110.36 360.89,-116.36 354.89,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="266.51" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Request log correlation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>BLOCK&#45;&gt;LOG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M144.84,-156.83C167.23,-146.1 195.68,-132.47 219.43,-121.09"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="220.54,-123.46 226.17,-117.85 218.28,-118.73 220.54,-123.46"/>
+</g>
+
+<g id="node6" class="node">
+<title>OWNER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M446.74,-37.68C446.74,-37.68 282.29,-37.68 282.29,-37.68 276.29,-37.68 270.29,-31.68 270.29,-25.68 270.29,-25.68 270.29,-12 270.29,-12 270.29,-6 276.29,0 282.29,0 282.29,0 446.74,0 446.74,0 452.74,0 458.74,-6 458.74,-12 458.74,-12 458.74,-25.68 458.74,-25.68 458.74,-31.68 452.74,-37.68 446.74,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="364.51" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Application correction</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>LOG&#45;&gt;OWNER</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M289.74,-78.35C302.95,-68.01 319.64,-54.95 333.91,-43.79"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="335.28,-46.05 339.57,-39.36 332.04,-41.91 335.28,-46.05"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>OWNER&#45;&gt;REQ</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M388.23,-38.21C417.52,-60.89 463.51,-96.52 463.51,-96.52 463.51,-269.28 463.51,-269.28 463.51,-269.28 463.51,-269.28 438.02,-298.46 418.49,-320.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="416.64,-318.93 413.69,-326.31 420.6,-322.39 416.64,-318.93"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"CLIENT" [label="Approved webhook or API client"];
+"DNS" [label="Public service name"];
+"VIP" [label="F5 client-facing HTTPS\nlistener"];
+"WAF" [label="Request and URI evaluation"];
+"KONG" [label="Kong backend listener"];
+"BC" [label="Business-system API"];
+"CLOUD" [label="SaaS workflow endpoint"];
+"REQ" [label="Application URI-match\nrequirement"];
+"CLIENT" -> "DNS" [label="",style=solid,color="#47749a"];
+"DNS" -> "VIP" [label="",style=solid,color="#47749a"];
+"VIP" -> "WAF" [label="",style=solid,color="#47749a"];
+"WAF" -> "KONG" [label="",style=solid,color="#47749a"];
+"KONG" -> "BC" [label="",style=solid,color="#47749a"];
+"KONG" -> "CLOUD" [label="",style=solid,color="#47749a"];
+"REQ" -> "WAF" [label="Required before routing change",style=dashed,color="#a66b16"];
+}

@@ -1,0 +1,6 @@
+flowchart TD
+V["Provider proposal"] --> REVIEW["Impact and dependency review"]
+REVIEW --> BASE["Pre-change access baseline"]
+BASE --> CHANGE["Provider transition"]
+CHANGE --> CHECK["Application and network checks"]
+CHECK -. "Regression" .-> R["Rollback coordination"]

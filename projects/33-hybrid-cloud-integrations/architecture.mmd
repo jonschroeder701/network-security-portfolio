@@ -1,0 +1,7 @@
+flowchart TD
+REQ["Application owner requirements"] --> FLOW["Source / destination / service intent"]
+FLOW --> ON["On-premises enforcement"]
+FLOW --> CLOUD["Cloud / SaaS dependencies"]
+ON --> NET["Network validation"]
+CLOUD --> NET
+NET --> APP["Application-owner acceptance"]

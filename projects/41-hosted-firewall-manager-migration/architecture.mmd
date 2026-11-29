@@ -1,0 +1,7 @@
+flowchart TD
+OLD["Old Panorama and effective firewall state"] --> LOCAL["Preserved local configuration"]
+LOCAL --> TARGET["Target Panorama import"]
+TARGET --> MERGE["Scope / template / object reconciliation"]
+MERGE --> PUSH["Validated managed configuration"]
+PHY["Physical port and TAP migration"] --> CHECK["Service-path acceptance"]
+PUSH --> CHECK

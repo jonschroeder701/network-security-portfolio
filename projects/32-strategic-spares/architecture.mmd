@@ -1,0 +1,7 @@
+flowchart TD
+COUNT["Physical count by site"] --> ID["Part / vendor / revision verification"]
+ID --> QTY["On-hand / reserved / incoming"]
+TARGET["Approved target by SKU or family"] --> GAP["Conditional deficit calculation"]
+QTY --> GAP
+GAP --> ORDER["Separate order approval"]
+ORDER --> REC["Receipt and reconciliation"]

@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"LOGIN" [label="Administrative login"];
+"SEQ" [label="Authentication sequence"];
+"NEW" [label="New RADIUS profile"];
+"OK" [label="Authorized role"];
+"OLD" [label="Prior RADIUS profile"];
+"LOCAL" [label="Local recovery access"];
+"LOGIN" -> "SEQ" [label="",style=solid,color="#47749a"];
+"SEQ" -> "NEW" [label="",style=solid,color="#47749a"];
+"NEW" -> "OK" [label="",style=solid,color="#47749a"];
+"SEQ" -> "OLD" [label="Configured continuation\nconditions",style=dashed,color="#a66b16"];
+"OLD" -> "OK" [label="",style=solid,color="#47749a"];
+"LOCAL" -> "OK" [label="Independent verification",style=dashed,color="#a66b16"];
+}

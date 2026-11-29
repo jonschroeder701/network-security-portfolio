@@ -1,0 +1,7 @@
+flowchart TD
+A["ASA with external AP"] -. "Alternative arrangement" .-> SW["Application access switch"]
+F["FortiWiFi with integrated wireless"] -. "Alternative arrangement" .-> SW
+SW --> S["Application server"]
+SW --> T["Two training terminals"]
+EXT["External integration simulator"] --> A
+EXT --> F

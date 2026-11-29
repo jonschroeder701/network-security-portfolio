@@ -1,0 +1,7 @@
+flowchart TD
+REQ["Client request"] --> WAF["F5 WAF validation"]
+WAF -->|"Malformed query"| BLOCK["Rejection and support ID"]
+WAF -->|"Corrected encoding"| APP["Application gateway"]
+BLOCK --> LOG["Request log correlation"]
+LOG --> OWNER["Application correction"]
+OWNER --> REQ

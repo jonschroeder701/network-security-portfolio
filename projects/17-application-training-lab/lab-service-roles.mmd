@@ -1,0 +1,8 @@
+flowchart TD
+SERVER["Application server: client services"] -->|"Application and multicast roles"| SW["Lab access switching"]
+SW --> TERM["Training terminals"]
+SW --> KIOSK["Test kiosk roles"]
+SW --> FW["Selected firewall arrangement"]
+FW --> EXT["External integration simulator"]
+FW --> ADMIN["Approved administration"]
+DHCP["DHCP source must be selected"] -. "Confirm active owner per arrangement" .-> SW

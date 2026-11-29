@@ -1,0 +1,11 @@
+# Synthetic design inventory. VLAN numbers illustrate roles, not historical assignments.
+roles:
+  alb_management: {vlan: 411}
+  management_nodes: {vlan: 412, relay: true}
+  management_services: {vlan: 413}
+  cluster_vips: {vlan: 414}
+  workload_nodes: {vlan: 415, relay: true}
+  workload_services: {vlan: 416}
+ingress_tests: [origin_alpha, origin_bravo, origin_charlie, origin_delta]
+node_dependency_example: registry.example.invalid
+acceptance: distinguish_origin_test_from_ha_state_coverage

@@ -1,0 +1,16 @@
+flowchart LR
+  subgraph APP["App VNet 10.20.0.0/16"]
+    A["vm-app | 10.20.1.4"]
+    P["Private Endpoint | 10.20.2.4"]
+  end
+  subgraph HUB["Hub VNet 10.10.0.0/16"]
+    N["Linux NVA | 10.10.1.4"]
+  end
+  subgraph DATA["Data VNet 10.30.0.0/16"]
+    D["vm-data | 10.30.1.4:8080"]
+  end
+  S["Azure Blob Storage"]
+  A <-->|"rt-app 10.30.0.0/16 via NVA"| N
+  N <-->|"rt-data 10.20.0.0/16 via NVA"| D
+  A -->|"HTTPS/private DNS"| P
+  P -->|"Private Link + RBAC"| S

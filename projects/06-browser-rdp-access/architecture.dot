@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"G" [label="Contractor group"];
+"E" [label="SCM remote-connection\nentitlement"];
+"P" [label="Proxy / Mobile User policy"];
+"R" [label="Service connection and return\nroute"];
+"F" [label="On-premises policy"];
+"H" [label="Approved RDP target"];
+"X" [label="Negative access test"];
+"G" -> "E" [label="",style=solid,color="#47749a"];
+"E" -> "P" [label="",style=solid,color="#47749a"];
+"P" -> "R" [label="",style=solid,color="#47749a"];
+"R" -> "F" [label="",style=solid,color="#47749a"];
+"F" -> "H" [label="",style=solid,color="#47749a"];
+"G" -> "X" [label="Denied other targets",style=dashed,color="#a66b16"];
+}

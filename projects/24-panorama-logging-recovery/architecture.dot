@@ -1,0 +1,22 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"S" [label="Strata Logging Service"];
+"P" [label="Panorama collection"];
+"D" [label="Data-center firewalls"];
+"F" [label="F5 virtual service"];
+"W1" [label="Cribl worker A"];
+"W2" [label="Cribl worker B"];
+"W3" [label="Cribl worker C"];
+"L" [label="Splunk"];
+"S" -> "P" [label="",style=solid,color="#47749a"];
+"D" -> "P" [label="",style=solid,color="#47749a"];
+"P" -> "F" [label="TCP 5014",style=solid,color="#47749a"];
+"F" -> "W1" [label="",style=solid,color="#47749a"];
+"F" -> "W2" [label="",style=solid,color="#47749a"];
+"F" -> "W3" [label="Healthy third member",style=dashed,color="#a66b16"];
+"W1" -> "L" [label="",style=solid,color="#47749a"];
+"W2" -> "L" [label="",style=solid,color="#47749a"];
+"W3" -> "L" [label="",style=solid,color="#47749a"];
+}

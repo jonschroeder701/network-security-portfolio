@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="547pt" height="487pt"
+ viewBox="0.00 0.00 547.00 487.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 466.64)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-466.64 526.7,-466.64 526.7,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>CLIENT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M189.2,-446.48C189.2,-446.48 51.21,-446.48 51.21,-446.48 45.21,-446.48 39.21,-440.48 39.21,-434.48 39.21,-434.48 39.21,-420.8 39.21,-420.8 39.21,-414.8 45.21,-408.8 51.21,-408.8 51.21,-408.8 189.2,-408.8 189.2,-408.8 195.2,-408.8 201.2,-414.8 201.2,-420.8 201.2,-420.8 201.2,-434.48 201.2,-434.48 201.2,-440.48 195.2,-446.48 189.2,-446.48"/>
+<text xml:space="preserve" text-anchor="middle" x="120.21" y="-422.54" font-family="Arial" font-size="17.00" fill="#18344b">Application clients</text>
+</g>
+
+<g id="node2" class="node">
+<title>EDGE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M213.3,-368.8C213.3,-368.8 27.11,-368.8 27.11,-368.8 21.11,-368.8 15.11,-362.8 15.11,-356.8 15.11,-356.8 15.11,-343.12 15.11,-343.12 15.11,-337.12 21.11,-331.12 27.11,-331.12 27.11,-331.12 213.3,-331.12 213.3,-331.12 219.3,-331.12 225.3,-337.12 225.3,-343.12 225.3,-343.12 225.3,-356.8 225.3,-356.8 225.3,-362.8 219.3,-368.8 213.3,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="120.21" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Approved origin steering</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>CLIENT&#45;&gt;EDGE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M120.21,-408.32C120.21,-399.46 120.21,-388.64 120.21,-378.79"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="122.83,-378.84 120.21,-371.34 117.58,-378.84 122.83,-378.84"/>
+</g>
+
+<g id="node3" class="node">
+<title>FW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M183.53,-291.12C183.53,-291.12 56.88,-291.12 56.88,-291.12 50.88,-291.12 44.88,-285.12 44.88,-279.12 44.88,-279.12 44.88,-265.44 44.88,-265.44 44.88,-259.44 50.88,-253.44 56.88,-253.44 56.88,-253.44 183.53,-253.44 183.53,-253.44 189.53,-253.44 195.53,-259.44 195.53,-265.44 195.53,-265.44 195.53,-279.12 195.53,-279.12 195.53,-285.12 189.53,-291.12 183.53,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="120.21" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">Regional firewall</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>EDGE&#45;&gt;FW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M120.21,-330.64C120.21,-321.78 120.21,-310.96 120.21,-301.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="122.83,-301.16 120.21,-293.66 117.58,-301.16 122.83,-301.16"/>
+</g>
+
+<g id="node4" class="node">
+<title>VIP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M228.41,-213.44C228.41,-213.44 12,-213.44 12,-213.44 6,-213.44 0,-207.44 0,-201.44 0,-201.44 0,-187.76 0,-187.76 0,-181.76 6,-175.76 12,-175.76 12,-175.76 228.41,-175.76 228.41,-175.76 234.41,-175.76 240.41,-181.76 240.41,-187.76 240.41,-187.76 240.41,-201.44 240.41,-201.44 240.41,-207.44 234.41,-213.44 228.41,-213.44"/>
+<text xml:space="preserve" text-anchor="middle" x="120.21" y="-189.5" font-family="Arial" font-size="17.00" fill="#18344b">Cluster / application VIP role</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>FW&#45;&gt;VIP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M120.21,-252.96C120.21,-244.1 120.21,-233.28 120.21,-223.43"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="122.83,-223.48 120.21,-215.98 117.58,-223.48 122.83,-223.48"/>
+</g>
+
+<g id="node5" class="node">
+<title>WORK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M366.67,-135.76C366.67,-135.76 141.75,-135.76 141.75,-135.76 135.75,-135.76 129.75,-129.76 129.75,-123.76 129.75,-123.76 129.75,-110.08 129.75,-110.08 129.75,-104.08 135.75,-98.08 141.75,-98.08 141.75,-98.08 366.67,-98.08 366.67,-98.08 372.67,-98.08 378.67,-104.08 378.67,-110.08 378.67,-110.08 378.67,-123.76 378.67,-123.76 378.67,-129.76 372.67,-135.76 366.67,-135.76"/>
+<text xml:space="preserve" text-anchor="middle" x="254.21" y="-111.82" font-family="Arial" font-size="17.00" fill="#18344b">Workload nodes and services</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>VIP&#45;&gt;WORK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M152.64,-175.28C170.94,-164.95 193.98,-151.94 213.48,-140.92"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="214.65,-143.28 219.89,-137.3 212.07,-138.7 214.65,-143.28"/>
+</g>
+
+<g id="node7" class="node">
+<title>DEP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M331.7,-58.08C331.7,-58.08 176.72,-58.08 176.72,-58.08 170.72,-58.08 164.72,-52.08 164.72,-46.08 164.72,-46.08 164.72,-12 164.72,-12 164.72,-6 170.72,0 176.72,0 176.72,0 331.7,0 331.7,0 337.7,0 343.7,-6 343.7,-12 343.7,-12 343.7,-46.08 343.7,-46.08 343.7,-52.08 337.7,-58.08 331.7,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="254.21" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Registries / identity /</text>
+<text xml:space="preserve" text-anchor="middle" x="254.21" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">logging</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>WORK&#45;&gt;DEP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M254.21,-97.71C254.21,-89.04 254.21,-78.33 254.21,-68"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="256.83,-68.17 254.21,-60.67 251.58,-68.17 256.83,-68.17"/>
+</g>
+
+<g id="node6" class="node">
+<title>MGMT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M494.54,-213.44C494.54,-213.44 281.88,-213.44 281.88,-213.44 275.88,-213.44 269.88,-207.44 269.88,-201.44 269.88,-201.44 269.88,-187.76 269.88,-187.76 269.88,-181.76 275.88,-175.76 281.88,-175.76 281.88,-175.76 494.54,-175.76 494.54,-175.76 500.54,-175.76 506.54,-181.76 506.54,-187.76 506.54,-187.76 506.54,-201.44 506.54,-201.44 506.54,-207.44 500.54,-213.44 494.54,-213.44"/>
+<text xml:space="preserve" text-anchor="middle" x="388.21" y="-189.5" font-family="Arial" font-size="17.00" fill="#18344b">ALB and management roles</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>MGMT&#45;&gt;WORK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M355.77,-175.28C337.47,-164.95 314.43,-151.94 294.93,-140.92"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="296.34,-138.7 288.52,-137.3 293.76,-143.28 296.34,-138.7"/>
+</g>
+</g>
+</svg>

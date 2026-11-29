@@ -1,0 +1,6 @@
+flowchart TB
+  SCOPE["Two-data-center scope"] --> PAIRS["4 HA pairs / 8 appliances total"]
+  PAIRS --> FAM["PA-3200 to PA-5400 families"]
+  FAM --> READY["Configured and synchronized with Panorama; HA readiness confirmed"]
+  READY --> DONE["Completed September 2026"]
+  DONE --> RESULT["Zero downtime and no issues reported"]

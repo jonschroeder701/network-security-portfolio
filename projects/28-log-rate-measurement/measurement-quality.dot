@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"SOURCE" [label="Verified incoming-log metric"];
+"SAMPLE" [label="Timestamped five-minute sample"];
+"UNITS" [label="Gauge or counter and units"];
+"RESET" [label="Gap, duplicate and reset\nhandling"];
+"SERIES" [label="Qualified observation window"];
+"DASH" [label="Grafana time series"];
+"SIZE" [label="Retention and capacity\nassessment"];
+"ERROR" [label="Collector failure record"];
+"SOURCE" -> "SAMPLE" [label="",style=solid,color="#47749a"];
+"SAMPLE" -> "UNITS" [label="",style=solid,color="#47749a"];
+"UNITS" -> "RESET" [label="",style=solid,color="#47749a"];
+"RESET" -> "SERIES" [label="",style=solid,color="#47749a"];
+"SERIES" -> "DASH" [label="",style=solid,color="#47749a"];
+"SERIES" -> "SIZE" [label="",style=solid,color="#47749a"];
+"ERROR" -> "RESET" [label="Do not substitute zero traffic",style=dashed,color="#a66b16"];
+}

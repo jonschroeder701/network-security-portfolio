@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="767pt" height="487pt"
+ viewBox="0.00 0.00 767.00 487.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 466.64)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-466.64 746.54,-466.64 746.54,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>CLIENT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M447.44,-446.48C447.44,-446.48 237.62,-446.48 237.62,-446.48 231.62,-446.48 225.62,-440.48 225.62,-434.48 225.62,-434.48 225.62,-400.4 225.62,-400.4 225.62,-394.4 231.62,-388.4 237.62,-388.4 237.62,-388.4 447.44,-388.4 447.44,-388.4 453.44,-388.4 459.44,-394.4 459.44,-400.4 459.44,-400.4 459.44,-434.48 459.44,-434.48 459.44,-440.48 453.44,-446.48 447.44,-446.48"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-422.54" font-family="Arial" font-size="17.00" fill="#18344b">Approved clients / webhook</text>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-402.14" font-family="Arial" font-size="17.00" fill="#18344b">sources</text>
+</g>
+
+<g id="node2" class="node">
+<title>EDGE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M392.16,-348.4C392.16,-348.4 292.91,-348.4 292.91,-348.4 286.91,-348.4 280.91,-342.4 280.91,-336.4 280.91,-336.4 280.91,-322.72 280.91,-322.72 280.91,-316.72 286.91,-310.72 292.91,-310.72 292.91,-310.72 392.16,-310.72 392.16,-310.72 398.16,-310.72 404.16,-316.72 404.16,-322.72 404.16,-322.72 404.16,-336.4 404.16,-336.4 404.16,-342.4 398.16,-348.4 392.16,-348.4"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-324.46" font-family="Arial" font-size="17.00" fill="#18344b">Edge firewall</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>CLIENT&#45;&gt;EDGE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M342.53,-387.84C342.53,-378.28 342.53,-367.65 342.53,-358.17"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.16,-358.26 342.53,-350.76 339.91,-358.26 345.16,-358.26"/>
+</g>
+
+<g id="node3" class="node">
+<title>WAF</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M443.17,-270.72C443.17,-270.72 241.9,-270.72 241.9,-270.72 235.9,-270.72 229.9,-264.72 229.9,-258.72 229.9,-258.72 229.9,-245.04 229.9,-245.04 229.9,-239.04 235.9,-233.04 241.9,-233.04 241.9,-233.04 443.17,-233.04 443.17,-233.04 449.17,-233.04 455.17,-239.04 455.17,-245.04 455.17,-245.04 455.17,-258.72 455.17,-258.72 455.17,-264.72 449.17,-270.72 443.17,-270.72"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-246.78" font-family="Arial" font-size="17.00" fill="#18344b">F5 WAF and client listener</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>EDGE&#45;&gt;WAF</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M342.53,-310.24C342.53,-301.38 342.53,-290.56 342.53,-280.71"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.16,-280.76 342.53,-273.26 339.91,-280.76 345.16,-280.76"/>
+</g>
+
+<g id="node4" class="node">
+<title>LTM</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M428.07,-193.04C428.07,-193.04 257,-193.04 257,-193.04 251,-193.04 245,-187.04 245,-181.04 245,-181.04 245,-167.36 245,-167.36 245,-161.36 251,-155.36 257,-155.36 257,-155.36 428.07,-155.36 428.07,-155.36 434.07,-155.36 440.07,-161.36 440.07,-167.36 440.07,-167.36 440.07,-181.04 440.07,-181.04 440.07,-187.04 434.07,-193.04 428.07,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">LTM / backend routing</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>WAF&#45;&gt;LTM</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M342.53,-232.56C342.53,-223.7 342.53,-212.88 342.53,-203.03"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.16,-203.08 342.53,-195.58 339.91,-203.08 345.16,-203.08"/>
+</g>
+
+<g id="node5" class="node">
+<title>KONG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M422.89,-115.36C422.89,-115.36 262.18,-115.36 262.18,-115.36 256.18,-115.36 250.18,-109.36 250.18,-103.36 250.18,-103.36 250.18,-89.68 250.18,-89.68 250.18,-83.68 256.18,-77.68 262.18,-77.68 262.18,-77.68 422.89,-77.68 422.89,-77.68 428.89,-77.68 434.89,-83.68 434.89,-89.68 434.89,-89.68 434.89,-103.36 434.89,-103.36 434.89,-109.36 428.89,-115.36 422.89,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Kong gateway nodes</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>LTM&#45;&gt;KONG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M342.53,-154.88C342.53,-146.02 342.53,-135.2 342.53,-125.35"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.16,-125.4 342.53,-117.9 339.91,-125.4 345.16,-125.4"/>
+</g>
+
+<g id="node6" class="node">
+<title>API</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M183.07,-37.68C183.07,-37.68 12,-37.68 12,-37.68 6,-37.68 0,-31.68 0,-25.68 0,-25.68 0,-12 0,-12 0,-6 6,0 12,0 12,0 183.07,0 183.07,0 189.07,0 195.07,-6 195.07,-12 195.07,-12 195.07,-25.68 195.07,-25.68 195.07,-31.68 189.07,-37.68 183.07,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="97.53" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Internal business APIs</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>KONG&#45;&gt;API</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M282.91,-77.1C247.51,-66.17 202.49,-52.26 165.68,-40.89"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="166.82,-38.49 158.88,-38.79 165.27,-43.51 166.82,-38.49"/>
+</g>
+
+<g id="node7" class="node">
+<title>SAAS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M449.35,-37.68C449.35,-37.68 235.72,-37.68 235.72,-37.68 229.72,-37.68 223.72,-31.68 223.72,-25.68 223.72,-25.68 223.72,-12 223.72,-12 223.72,-6 229.72,0 235.72,0 235.72,0 449.35,0 449.35,0 455.35,0 461.35,-6 461.35,-12 461.35,-12 461.35,-25.68 461.35,-25.68 461.35,-31.68 455.35,-37.68 449.35,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="342.53" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">SaaS and identity endpoints</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>KONG&#45;&gt;SAAS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M342.53,-77.2C342.53,-68.34 342.53,-57.52 342.53,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.16,-47.72 342.53,-40.22 339.91,-47.72 345.16,-47.72"/>
+</g>
+
+<g id="node8" class="node">
+<title>ERP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M714.38,-37.68C714.38,-37.68 502.68,-37.68 502.68,-37.68 496.68,-37.68 490.68,-31.68 490.68,-25.68 490.68,-25.68 490.68,-12 490.68,-12 490.68,-6 496.68,0 502.68,0 502.68,0 714.38,0 714.38,0 720.38,0 726.38,-6 726.38,-12 726.38,-12 726.38,-25.68 726.38,-25.68 726.38,-31.68 720.38,-37.68 714.38,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="608.53" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Separate ERP security path</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>KONG&#45;&gt;ERP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M407.26,-77.1C445.87,-66.12 494.99,-52.14 535.05,-40.75"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="535.59,-43.32 542.08,-38.75 534.15,-38.27 535.59,-43.32"/>
+</g>
+</g>
+</svg>

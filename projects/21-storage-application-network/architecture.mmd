@@ -1,0 +1,7 @@
+flowchart TD
+HOST["Four database / application hosts"] --> DATA["Database VLAN and SVI"]
+HOST --> ISCSI["Storage access VLAN - L2"]
+HOST --> MIRROR["Storage mirror VLAN - L2"]
+ILO["Host management ports"] --> MGMT["Management VLAN and SVI"]
+DATA --> CORE["Existing switch stack / uplinks"]
+MGMT --> CORE

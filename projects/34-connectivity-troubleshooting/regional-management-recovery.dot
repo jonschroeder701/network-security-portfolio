@@ -1,0 +1,23 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"USER" [label="Prisma remote user"];
+"VPN" [label="Included tunnel destination"];
+"DC" [label="Data-center core and security\nrouting"];
+"SITE" [label="Regional core routing"];
+"PRM" [label="Regional perimeter firewall"];
+"TARGET" [label="Target firewall private tunnel"];
+"GUI" [label="HTTPS administration on TCP\n8443"];
+"FMG" [label="FortiManager"];
+"RETURN" [label="Reply-route and session-log\nchecks"];
+"USER" -> "VPN" [label="",style=solid,color="#47749a"];
+"VPN" -> "DC" [label="",style=solid,color="#47749a"];
+"DC" -> "SITE" [label="",style=solid,color="#47749a"];
+"SITE" -> "PRM" [label="",style=solid,color="#47749a"];
+"PRM" -> "TARGET" [label="",style=solid,color="#47749a"];
+"TARGET" -> "GUI" [label="",style=solid,color="#47749a"];
+"TARGET" -> "FMG" [label="Correct internal source and\nTCP 541",style=solid,color="#47749a"];
+"RETURN" -> "DC" [label="Verify each reverse hop",style=dashed,color="#a66b16"];
+"RETURN" -> "PRM" [label="Verify local-in and next hop",style=dashed,color="#a66b16"];
+}

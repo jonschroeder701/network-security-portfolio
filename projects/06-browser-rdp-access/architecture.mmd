@@ -1,0 +1,7 @@
+flowchart TD
+G["Contractor group"] --> E["SCM remote-connection entitlement"]
+E --> P["Proxy / Mobile User policy"]
+P --> R["Service connection and return route"]
+R --> F["On-premises policy"]
+F --> H["Approved RDP target"]
+G -. "Denied other targets" .-> X["Negative access test"]

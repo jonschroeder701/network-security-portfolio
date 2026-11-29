@@ -1,0 +1,8 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#fcfcfa", pad=0.32, nodesep=0.42, ranksep=0.53, labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=17, fontcolor="#173344", label="IDENTITY MIGRATION    /    DESIGN DETAIL 02", color="#a1bdc6", style="rounded", margin=0];
+node [shape=box, style="rounded,filled", color="#608c99", fillcolor="#e9f3f4", fontname="DejaVu Sans", fontcolor="#163d48", fontsize=11, margin="0.18,0.10", penwidth=1.2];
+edge [color="#477282", fontname="DejaVu Sans", fontsize=9, fontcolor="#314f60", arrowsize=0.76,penwidth=1.2];
+subgraph cluster_source {label="01   IDENTITY TEAM  /  handoff"; meta [label="New IdP metadata"]; sign [label="Signing trust"];}
+subgraph cluster_fw {label="02   FIREWALL  /  service bindings"; p [label="Candidate SAML profile"]; tls [label="TLS service profile"]; sel [label="Portal / gateway selection"]; prior [label="Prior known-good bindings",fillcolor="#fff0cc"]; meta->p; sign->p; p->sel; tls->sel; prior->sel [style=dashed,label="rollback"];}
+login [label="Fresh sign-in"]; tunnel [label="Tunnel established"]; resource [label="Protected resource reachable",fillcolor="#d7f3e6"]; sel->login->tunnel->resource;
+}

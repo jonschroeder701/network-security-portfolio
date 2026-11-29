@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"Q" [label="Authenticated API request"];
+"J" [label="Service-category JSON"];
+"SEL" [label="Select active Explicit Proxy\negress"];
+"A" [label="Destination allowlist proposal"];
+"B" [label="Browser source observation"];
+"T" [label="Destination-side retest"];
+"Q" -> "J" [label="",style=solid,color="#47749a"];
+"J" -> "SEL" [label="",style=solid,color="#47749a"];
+"SEL" -> "A" [label="",style=solid,color="#47749a"];
+"B" -> "SEL" [label="",style=solid,color="#47749a"];
+"A" -> "T" [label="",style=solid,color="#47749a"];
+}

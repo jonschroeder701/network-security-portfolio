@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"SCOPE" [label="Approved control / assessment\nscope"];
+"RULE" [label="Scoped network policy"];
+"TOOL" [label="Security tool dependency"];
+"END" [label="Endpoint readiness"];
+"TEST" [label="Positive / negative acceptance"];
+"OWNER" [label="Security-owner result"];
+"SCOPE" -> "RULE" [label="",style=solid,color="#47749a"];
+"RULE" -> "TOOL" [label="",style=solid,color="#47749a"];
+"END" -> "TEST" [label="",style=solid,color="#47749a"];
+"TOOL" -> "TEST" [label="",style=solid,color="#47749a"];
+"TEST" -> "OWNER" [label="",style=solid,color="#47749a"];
+}

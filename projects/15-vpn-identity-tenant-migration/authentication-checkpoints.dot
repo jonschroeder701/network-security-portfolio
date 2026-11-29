@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"CLIENT" [label="GlobalProtect client"];
+"TLS" [label="Portal TLS and certificate"];
+"IDP" [label="Tenant and SAML metadata"];
+"ACS" [label="Portal and gateway reply URLs"];
+"AUTH" [label="Authentication accepted"];
+"TUNNEL" [label="Tunnel establishment and\nroutes"];
+"APP" [label="Authorized application test"];
+"FALL" [label="Working prior-tenant fallback"];
+"CLIENT" -> "TLS" [label="",style=solid,color="#47749a"];
+"TLS" -> "IDP" [label="",style=solid,color="#47749a"];
+"IDP" -> "ACS" [label="",style=solid,color="#47749a"];
+"ACS" -> "AUTH" [label="",style=solid,color="#47749a"];
+"AUTH" -> "TUNNEL" [label="",style=solid,color="#47749a"];
+"TUNNEL" -> "APP" [label="",style=solid,color="#47749a"];
+"IDP" -> "FALL" [label="Deferred target dependency",style=dashed,color="#a66b16"];
+}

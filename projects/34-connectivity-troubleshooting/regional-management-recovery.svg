@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="554pt" height="666pt"
+ viewBox="0.00 0.00 554.00 666.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 645.72)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-645.72 533.58,-645.72 533.58,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>USER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M189.21,-625.56C189.21,-625.56 38.97,-625.56 38.97,-625.56 32.97,-625.56 26.97,-619.56 26.97,-613.56 26.97,-613.56 26.97,-599.88 26.97,-599.88 26.97,-593.88 32.97,-587.88 38.97,-587.88 38.97,-587.88 189.21,-587.88 189.21,-587.88 195.21,-587.88 201.21,-593.88 201.21,-599.88 201.21,-599.88 201.21,-613.56 201.21,-613.56 201.21,-619.56 195.21,-625.56 189.21,-625.56"/>
+<text xml:space="preserve" text-anchor="middle" x="114.09" y="-601.62" font-family="Arial" font-size="17.00" fill="#18344b">Prisma remote user</text>
+</g>
+
+<g id="node2" class="node">
+<title>VPN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M216.19,-536.68C216.19,-536.68 12,-536.68 12,-536.68 6,-536.68 0,-530.68 0,-524.68 0,-524.68 0,-511 0,-511 0,-505 6,-499 12,-499 12,-499 216.19,-499 216.19,-499 222.19,-499 228.19,-505 228.19,-511 228.19,-511 228.19,-524.68 228.19,-524.68 228.19,-530.68 222.19,-536.68 216.19,-536.68"/>
+<text xml:space="preserve" text-anchor="middle" x="114.09" y="-512.74" font-family="Arial" font-size="17.00" fill="#18344b">Included tunnel destination</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>USER&#45;&gt;VPN</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M114.09,-587.29C114.09,-575.43 114.09,-559.79 114.09,-546.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="116.72,-546.71 114.09,-539.21 111.47,-546.71 116.72,-546.71"/>
+</g>
+
+<g id="node3" class="node">
+<title>DC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M320.55,-434.4C320.55,-434.4 95.64,-434.4 95.64,-434.4 89.64,-434.4 83.64,-428.4 83.64,-422.4 83.64,-422.4 83.64,-388.32 83.64,-388.32 83.64,-382.32 89.64,-376.32 95.64,-376.32 95.64,-376.32 320.55,-376.32 320.55,-376.32 326.55,-376.32 332.55,-382.32 332.55,-388.32 332.55,-388.32 332.55,-422.4 332.55,-422.4 332.55,-428.4 326.55,-434.4 320.55,-434.4"/>
+<text xml:space="preserve" text-anchor="middle" x="208.09" y="-410.46" font-family="Arial" font-size="17.00" fill="#18344b">Data&#45;center core and security</text>
+<text xml:space="preserve" text-anchor="middle" x="208.09" y="-390.06" font-family="Arial" font-size="17.00" fill="#18344b">routing</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>VPN&#45;&gt;DC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M129.61,-498.6C142.71,-483.2 161.84,-460.72 177.94,-441.8"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="179.58,-443.93 182.44,-436.51 175.58,-440.52 179.58,-443.93"/>
+</g>
+
+<g id="node4" class="node">
+<title>SITE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M312.85,-321.92C312.85,-321.92 149.33,-321.92 149.33,-321.92 143.33,-321.92 137.33,-315.92 137.33,-309.92 137.33,-309.92 137.33,-296.24 137.33,-296.24 137.33,-290.24 143.33,-284.24 149.33,-284.24 149.33,-284.24 312.85,-284.24 312.85,-284.24 318.85,-284.24 324.85,-290.24 324.85,-296.24 324.85,-296.24 324.85,-309.92 324.85,-309.92 324.85,-315.92 318.85,-321.92 312.85,-321.92"/>
+<text xml:space="preserve" text-anchor="middle" x="231.09" y="-297.98" font-family="Arial" font-size="17.00" fill="#18344b">Regional core routing</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>DC&#45;&gt;SITE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M214.62,-375.89C217.82,-361.97 221.64,-345.28 224.8,-331.5"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="227.31,-332.3 226.43,-324.41 222.2,-331.13 227.31,-332.3"/>
+</g>
+
+<g id="node5" class="node">
+<title>PRM</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M408.68,-243.24C408.68,-243.24 205.51,-243.24 205.51,-243.24 199.51,-243.24 193.51,-237.24 193.51,-231.24 193.51,-231.24 193.51,-217.56 193.51,-217.56 193.51,-211.56 199.51,-205.56 205.51,-205.56 205.51,-205.56 408.68,-205.56 408.68,-205.56 414.68,-205.56 420.68,-211.56 420.68,-217.56 420.68,-217.56 420.68,-231.24 420.68,-231.24 420.68,-237.24 414.68,-243.24 408.68,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="307.09" y="-219.3" font-family="Arial" font-size="17.00" fill="#18344b">Regional perimeter firewall</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>SITE&#45;&gt;PRM</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M249.1,-283.91C259.06,-273.86 271.58,-261.23 282.44,-250.27"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="284.15,-252.28 287.56,-245.1 280.42,-248.58 284.15,-252.28"/>
+</g>
+
+<g id="node6" class="node">
+<title>TARGET</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M414.83,-164.56C414.83,-164.56 199.36,-164.56 199.36,-164.56 193.36,-164.56 187.36,-158.56 187.36,-152.56 187.36,-152.56 187.36,-138.88 187.36,-138.88 187.36,-132.88 193.36,-126.88 199.36,-126.88 199.36,-126.88 414.83,-126.88 414.83,-126.88 420.83,-126.88 426.83,-132.88 426.83,-138.88 426.83,-138.88 426.83,-152.56 426.83,-152.56 426.83,-158.56 420.83,-164.56 414.83,-164.56"/>
+<text xml:space="preserve" text-anchor="middle" x="307.09" y="-140.62" font-family="Arial" font-size="17.00" fill="#18344b">Target firewall private tunnel</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>PRM&#45;&gt;TARGET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M307.09,-205.23C307.09,-196.03 307.09,-184.67 307.09,-174.42"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="309.72,-174.49 307.09,-166.99 304.47,-174.5 309.72,-174.49"/>
+</g>
+
+<g id="node7" class="node">
+<title>GUI</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M312.37,-58.08C312.37,-58.08 81.82,-58.08 81.82,-58.08 75.82,-58.08 69.82,-52.08 69.82,-46.08 69.82,-46.08 69.82,-12 69.82,-12 69.82,-6 75.82,0 81.82,0 81.82,0 312.37,0 312.37,0 318.37,0 324.37,-6 324.37,-12 324.37,-12 324.37,-46.08 324.37,-46.08 324.37,-52.08 318.37,-58.08 312.37,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="197.09" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">HTTPS administration on TCP</text>
+<text xml:space="preserve" text-anchor="middle" x="197.09" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">8443</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>TARGET&#45;&gt;GUI</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M289.42,-126.29C273.7,-109.91 250.29,-85.5 230.98,-65.37"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="233.05,-63.74 225.96,-60.14 229.26,-67.37 233.05,-63.74"/>
+</g>
+
+<g id="node8" class="node">
+<title>FMG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M468.6,-47.88C468.6,-47.88 365.58,-47.88 365.58,-47.88 359.58,-47.88 353.58,-41.88 353.58,-35.88 353.58,-35.88 353.58,-22.2 353.58,-22.2 353.58,-16.2 359.58,-10.2 365.58,-10.2 365.58,-10.2 468.6,-10.2 468.6,-10.2 474.6,-10.2 480.6,-16.2 480.6,-22.2 480.6,-22.2 480.6,-35.88 480.6,-35.88 480.6,-41.88 474.6,-47.88 468.6,-47.88"/>
+<text xml:space="preserve" text-anchor="middle" x="417.09" y="-23.94" font-family="Arial" font-size="17.00" fill="#18344b">FortiManager</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>TARGET&#45;&gt;FMG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M324.77,-126.29C343.29,-106.98 372.51,-76.52 393.1,-55.05"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="394.8,-57.07 398.1,-49.84 391.01,-53.44 394.8,-57.07"/>
+<text xml:space="preserve" text-anchor="middle" x="441.05" y="-96.08" font-family="Arial" font-size="12.00" fill="#35566f">Correct internal source and</text>
+<text xml:space="preserve" text-anchor="middle" x="441.05" y="-81.68" font-family="Arial" font-size="12.00" fill="#35566f">TCP 541</text>
+</g>
+
+<g id="node9" class="node">
+<title>RETURN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M482.89,-546.88C482.89,-546.88 269.3,-546.88 269.3,-546.88 263.3,-546.88 257.3,-540.88 257.3,-534.88 257.3,-534.88 257.3,-500.8 257.3,-500.8 257.3,-494.8 263.3,-488.8 269.3,-488.8 269.3,-488.8 482.89,-488.8 482.89,-488.8 488.89,-488.8 494.89,-494.8 494.89,-500.8 494.89,-500.8 494.89,-534.88 494.89,-534.88 494.89,-540.88 488.89,-546.88 482.89,-546.88"/>
+<text xml:space="preserve" text-anchor="middle" x="376.09" y="-522.94" font-family="Arial" font-size="17.00" fill="#18344b">Reply&#45;route and session&#45;log</text>
+<text xml:space="preserve" text-anchor="middle" x="376.09" y="-502.54" font-family="Arial" font-size="17.00" fill="#18344b">checks</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>RETURN&#45;&gt;DC</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M287.43,-488.2C255.57,-477.91 227.36,-468.8 227.36,-468.8 227.36,-468.8 223.75,-457.12 219.66,-443.86"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="222.24,-443.29 217.52,-436.9 217.22,-444.84 222.24,-443.29"/>
+<text xml:space="preserve" text-anchor="middle" x="290.73" y="-458" font-family="Arial" font-size="12.00" fill="#35566f">Verify each reverse hop</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>RETURN&#45;&gt;PRM</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M371.56,-488.32C361.68,-426.21 339.09,-284.24 339.09,-284.24 339.09,-284.24 329.91,-267.36 321.39,-251.69"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="323.87,-250.76 317.98,-245.42 319.26,-253.27 323.87,-250.76"/>
+<text xml:space="preserve" text-anchor="middle" x="422.88" y="-345.52" font-family="Arial" font-size="12.00" fill="#35566f">Verify local&#45;in and next hop</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"SRC" [label="Approved metric source -\nverify"];
+"COL" [label="Five-minute collection"];
+"DATA" [label="Timestamped samples"];
+"QA" [label="Gap / units / reset checks"];
+"GRAPH" [label="Time-series view"];
+"SIZE" [label="Capacity decisions"];
+"ERR" [label="Collection health"];
+"SRC" -> "COL" [label="",style=solid,color="#47749a"];
+"COL" -> "DATA" [label="",style=solid,color="#47749a"];
+"DATA" -> "QA" [label="",style=solid,color="#47749a"];
+"QA" -> "GRAPH" [label="",style=solid,color="#47749a"];
+"GRAPH" -> "SIZE" [label="",style=solid,color="#47749a"];
+"COL" -> "ERR" [label="Errors tracked separately",style=dashed,color="#a66b16"];
+}

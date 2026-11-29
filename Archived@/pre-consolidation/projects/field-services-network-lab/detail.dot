@@ -1,0 +1,7 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#fcfcfa", pad=0.32, nodesep=0.42, ranksep=0.53, labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=17, fontcolor="#173344", label="TECHNICIAN TRAINING    /    DESIGN DETAIL 06", color="#a1bdc6", style="rounded", margin=0];
+node [shape=box, style="rounded,filled", color="#608c99", fillcolor="#e9f3f4", fontname="DejaVu Sans", fontcolor="#163d48", fontsize=11, margin="0.18,0.10", penwidth=1.2];
+edge [color="#477282", fontname="DejaVu Sans", fontsize=9, fontcolor="#314f60", arrowsize=0.76,penwidth=1.2];
+subgraph cluster_edges {label="01   CHOOSE ONE PHYSICAL ARRANGEMENT"; asa [label="ASA + external AP"]; fw [label="FortiWiFi\nIntegrated wireless and DHCP"];}
+wan [label="WAN / integration"]; sw [label="Inside switch"]; srv [label="Application server"]; terms [label="Two terminals"]; admin [label="Approved management origin"]; up [label="Upstream management rules"]; local [label="Local-in management policy"]; wan->asa; wan->fw; asa->sw; fw->sw; sw->srv; sw->terms; admin->up->local->fw [style=dashed];
+}

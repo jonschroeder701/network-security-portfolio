@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="713pt" height="361pt"
+ viewBox="0.00 0.00 713.00 361.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 341.08)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-341.08 693.24,-341.08 693.24,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>OLD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M221.8,-320.92C221.8,-320.92 12,-320.92 12,-320.92 6,-320.92 0,-314.92 0,-308.92 0,-308.92 0,-295.24 0,-295.24 0,-289.24 6,-283.24 12,-283.24 12,-283.24 221.8,-283.24 221.8,-283.24 227.8,-283.24 233.8,-289.24 233.8,-295.24 233.8,-295.24 233.8,-308.92 233.8,-308.92 233.8,-314.92 227.8,-320.92 221.8,-320.92"/>
+<text xml:space="preserve" text-anchor="middle" x="116.9" y="-296.98" font-family="Arial" font-size="17.00" fill="#18344b">Legacy Internet / VPN pairs</text>
+</g>
+
+<g id="node2" class="node">
+<title>NEW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M495.9,-136.76C495.9,-136.76 323.91,-136.76 323.91,-136.76 317.91,-136.76 311.91,-130.76 311.91,-124.76 311.91,-124.76 311.91,-111.08 311.91,-111.08 311.91,-105.08 317.91,-99.08 323.91,-99.08 323.91,-99.08 495.9,-99.08 495.9,-99.08 501.9,-99.08 507.9,-105.08 507.9,-111.08 507.9,-111.08 507.9,-124.76 507.9,-124.76 507.9,-130.76 501.9,-136.76 495.9,-136.76"/>
+<text xml:space="preserve" text-anchor="middle" x="409.9" y="-112.82" font-family="Arial" font-size="17.00" fill="#18344b">Replacement HA pairs</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>OLD&#45;&gt;NEW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M114.52,-282.85C111.72,-261.45 107.46,-228.84 107.46,-228.84 107.46,-228.84 107.46,-191.16 107.46,-191.16 107.46,-191.16 234.33,-160.86 323.73,-139.5"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="324.2,-142.09 330.89,-137.79 322.98,-136.98 324.2,-142.09"/>
+<text xml:space="preserve" text-anchor="middle" x="186.18" y="-213.6" font-family="Arial" font-size="12.00" fill="#35566f">Staged configuration and port</text>
+<text xml:space="preserve" text-anchor="middle" x="186.18" y="-199.2" font-family="Arial" font-size="12.00" fill="#35566f">mapping</text>
+</g>
+
+<g id="node3" class="node">
+<title>SW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M528.02,-228.84C528.02,-228.84 291.79,-228.84 291.79,-228.84 285.79,-228.84 279.79,-222.84 279.79,-216.84 279.79,-216.84 279.79,-203.16 279.79,-203.16 279.79,-197.16 285.79,-191.16 291.79,-191.16 291.79,-191.16 528.02,-191.16 528.02,-191.16 534.02,-191.16 540.02,-197.16 540.02,-203.16 540.02,-203.16 540.02,-216.84 540.02,-216.84 540.02,-222.84 534.02,-228.84 528.02,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="409.9" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Upstream routers and switches</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>OLD&#45;&gt;SW</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M176.9,-282.63C224.6,-267.97 291.36,-247.45 341.2,-232.12"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="341.7,-234.71 348.1,-230 340.16,-229.69 341.7,-234.71"/>
+<text xml:space="preserve" text-anchor="middle" x="317.3" y="-252.44" font-family="Arial" font-size="12.00" fill="#35566f">Rollback path</text>
+</g>
+
+<g id="node4" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M509.13,-58.08C509.13,-58.08 310.67,-58.08 310.67,-58.08 304.67,-58.08 298.67,-52.08 298.67,-46.08 298.67,-46.08 298.67,-12 298.67,-12 298.67,-6 304.67,0 310.67,0 310.67,0 509.13,0 509.13,0 515.13,0 521.13,-6 521.13,-12 521.13,-12 521.13,-46.08 521.13,-46.08 521.13,-52.08 515.13,-58.08 509.13,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="409.9" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Internal services and VPN</text>
+<text xml:space="preserve" text-anchor="middle" x="409.9" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">users</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>NEW&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M409.9,-98.49C409.9,-89.56 409.9,-78.48 409.9,-67.85"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="412.53,-68.17 409.9,-60.67 407.28,-68.17 412.53,-68.17"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>SW&#45;&gt;NEW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M409.9,-190.77C409.9,-178.07 409.9,-160.9 409.9,-146.53"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="412.53,-146.59 409.9,-139.09 407.28,-146.59 412.53,-146.59"/>
+</g>
+
+<g id="node5" class="node">
+<title>M</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M661.08,-228.84C661.08,-228.84 580.73,-228.84 580.73,-228.84 574.73,-228.84 568.73,-222.84 568.73,-216.84 568.73,-216.84 568.73,-203.16 568.73,-203.16 568.73,-197.16 574.73,-191.16 580.73,-191.16 580.73,-191.16 661.08,-191.16 661.08,-191.16 667.08,-191.16 673.08,-197.16 673.08,-203.16 673.08,-203.16 673.08,-216.84 673.08,-216.84 673.08,-222.84 667.08,-228.84 661.08,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="620.9" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Panorama</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>M&#45;&gt;NEW</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M577.69,-190.55C543.99,-176.16 497.06,-156.13 461.4,-140.9"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="462.79,-138.64 454.86,-138.11 460.73,-143.47 462.79,-138.64"/>
+<text xml:space="preserve" text-anchor="middle" x="575.05" y="-160.36" font-family="Arial" font-size="12.00" fill="#35566f">Policy / templates</text>
+</g>
+</g>
+</svg>

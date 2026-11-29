@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="530pt" height="548pt"
+ viewBox="0.00 0.00 530.00 548.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 527.84)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-527.84 509.65,-527.84 509.65,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>OBJ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M424.33,-507.68C424.33,-507.68 268.38,-507.68 268.38,-507.68 262.38,-507.68 256.38,-501.68 256.38,-495.68 256.38,-495.68 256.38,-461.6 256.38,-461.6 256.38,-455.6 262.38,-449.6 268.38,-449.6 268.38,-449.6 424.33,-449.6 424.33,-449.6 430.33,-449.6 436.33,-455.6 436.33,-461.6 436.33,-461.6 436.33,-495.68 436.33,-495.68 436.33,-501.68 430.33,-507.68 424.33,-507.68"/>
+<text xml:space="preserve" text-anchor="middle" x="346.35" y="-483.74" font-family="Arial" font-size="17.00" fill="#18344b">Address and service</text>
+<text xml:space="preserve" text-anchor="middle" x="346.35" y="-463.34" font-family="Arial" font-size="17.00" fill="#18344b">definitions</text>
+</g>
+
+<g id="node2" class="node">
+<title>GROUP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M462.14,-409.6C462.14,-409.6 230.57,-409.6 230.57,-409.6 224.57,-409.6 218.57,-403.6 218.57,-397.6 218.57,-397.6 218.57,-383.92 218.57,-383.92 218.57,-377.92 224.57,-371.92 230.57,-371.92 230.57,-371.92 462.14,-371.92 462.14,-371.92 468.14,-371.92 474.14,-377.92 474.14,-383.92 474.14,-383.92 474.14,-397.6 474.14,-397.6 474.14,-403.6 468.14,-409.6 462.14,-409.6"/>
+<text xml:space="preserve" text-anchor="middle" x="346.35" y="-385.66" font-family="Arial" font-size="17.00" fill="#18344b">Groups and nested references</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>OBJ&#45;&gt;GROUP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M346.35,-449.04C346.35,-439.48 346.35,-428.85 346.35,-419.37"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="348.98,-419.46 346.35,-411.96 343.73,-419.46 348.98,-419.46"/>
+</g>
+
+<g id="node3" class="node">
+<title>SEC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M188.71,-331.92C188.71,-331.92 12,-331.92 12,-331.92 6,-331.92 0,-325.92 0,-319.92 0,-319.92 0,-306.24 0,-306.24 0,-300.24 6,-294.24 12,-294.24 12,-294.24 188.71,-294.24 188.71,-294.24 194.71,-294.24 200.71,-300.24 200.71,-306.24 200.71,-306.24 200.71,-319.92 200.71,-319.92 200.71,-325.92 194.71,-331.92 188.71,-331.92"/>
+<text xml:space="preserve" text-anchor="middle" x="100.35" y="-307.98" font-family="Arial" font-size="17.00" fill="#18344b">Security and NAT rules</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>GROUP&#45;&gt;SEC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M286.49,-371.34C250.94,-360.41 205.74,-346.5 168.78,-335.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="169.88,-332.72 161.94,-333.03 168.34,-337.74 169.88,-332.72"/>
+</g>
+
+<g id="node4" class="node">
+<title>OTHER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M477.49,-331.92C477.49,-331.92 241.22,-331.92 241.22,-331.92 235.22,-331.92 229.22,-325.92 229.22,-319.92 229.22,-319.92 229.22,-306.24 229.22,-306.24 229.22,-300.24 235.22,-294.24 241.22,-294.24 241.22,-294.24 477.49,-294.24 477.49,-294.24 483.49,-294.24 489.49,-300.24 489.49,-306.24 489.49,-306.24 489.49,-319.92 489.49,-319.92 489.49,-325.92 483.49,-331.92 477.49,-331.92"/>
+<text xml:space="preserve" text-anchor="middle" x="359.35" y="-307.98" font-family="Arial" font-size="17.00" fill="#18344b">PBF and decryption references</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>GROUP&#45;&gt;OTHER</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M349.5,-371.44C351.04,-362.49 352.92,-351.53 354.63,-341.6"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="357.18,-342.27 355.86,-334.43 352,-341.38 357.18,-342.27"/>
+</g>
+
+<g id="node6" class="node">
+<title>CHECK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M325.77,-254.24C325.77,-254.24 132.94,-254.24 132.94,-254.24 126.94,-254.24 120.94,-248.24 120.94,-242.24 120.94,-242.24 120.94,-208.16 120.94,-208.16 120.94,-202.16 126.94,-196.16 132.94,-196.16 132.94,-196.16 325.77,-196.16 325.77,-196.16 331.77,-196.16 337.77,-202.16 337.77,-208.16 337.77,-208.16 337.77,-242.24 337.77,-242.24 337.77,-248.24 331.77,-254.24 325.77,-254.24"/>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-230.3" font-family="Arial" font-size="17.00" fill="#18344b">Shared and device&#45;group</text>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-209.9" font-family="Arial" font-size="17.00" fill="#18344b">coverage check</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>SEC&#45;&gt;CHECK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M128.03,-293.66C142.79,-283.83 161.43,-271.42 178.69,-259.93"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="180.07,-262.16 184.86,-255.82 177.16,-257.79 180.07,-262.16"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>OTHER&#45;&gt;CHECK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M331.47,-293.66C316.59,-283.83 297.8,-271.42 280.42,-259.93"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="281.89,-257.76 274.19,-255.82 279,-262.14 281.89,-257.76"/>
+</g>
+
+<g id="node5" class="node">
+<title>PROFILE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M164.63,-409.6C164.63,-409.6 36.08,-409.6 36.08,-409.6 30.08,-409.6 24.08,-403.6 24.08,-397.6 24.08,-397.6 24.08,-383.92 24.08,-383.92 24.08,-377.92 30.08,-371.92 36.08,-371.92 36.08,-371.92 164.63,-371.92 164.63,-371.92 170.63,-371.92 176.63,-377.92 176.63,-383.92 176.63,-383.92 176.63,-397.6 176.63,-397.6 176.63,-403.6 170.63,-409.6 164.63,-409.6"/>
+<text xml:space="preserve" text-anchor="middle" x="100.35" y="-385.66" font-family="Arial" font-size="17.00" fill="#18344b">Profiles and tags</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>PROFILE&#45;&gt;SEC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M100.35,-371.44C100.35,-362.58 100.35,-351.76 100.35,-341.91"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="102.98,-341.96 100.35,-334.46 97.73,-341.96 102.98,-341.96"/>
+</g>
+
+<g id="node7" class="node">
+<title>LOAD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M305.91,-156.16C305.91,-156.16 152.8,-156.16 152.8,-156.16 146.8,-156.16 140.8,-150.16 140.8,-144.16 140.8,-144.16 140.8,-110.08 140.8,-110.08 140.8,-104.08 146.8,-98.08 152.8,-98.08 152.8,-98.08 305.91,-98.08 305.91,-98.08 311.91,-98.08 317.91,-104.08 317.91,-110.08 317.91,-110.08 317.91,-144.16 317.91,-144.16 317.91,-150.16 311.91,-156.16 305.91,-156.16"/>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-132.22" font-family="Arial" font-size="17.00" fill="#18344b">Ordered partial&#45;load</text>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-111.82" font-family="Arial" font-size="17.00" fill="#18344b">transcription</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>CHECK&#45;&gt;LOAD</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M229.35,-195.63C229.35,-186.33 229.35,-175.85 229.35,-165.97"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="231.98,-166.21 229.35,-158.71 226.73,-166.21 231.98,-166.21"/>
+</g>
+
+<g id="node8" class="node">
+<title>TEST</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M328.58,-58.08C328.58,-58.08 130.13,-58.08 130.13,-58.08 124.13,-58.08 118.13,-52.08 118.13,-46.08 118.13,-46.08 118.13,-12 118.13,-12 118.13,-6 124.13,0 130.13,0 130.13,0 328.58,0 328.58,0 334.58,0 340.58,-6 340.58,-12 340.58,-12 340.58,-46.08 340.58,-46.08 340.58,-52.08 334.58,-58.08 328.58,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Commit, push and service</text>
+<text xml:space="preserve" text-anchor="middle" x="229.35" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">validation</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>LOAD&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M229.35,-97.55C229.35,-88.25 229.35,-77.77 229.35,-67.89"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="231.98,-68.13 229.35,-60.63 226.73,-68.13 231.98,-68.13"/>
+</g>
+</g>
+</svg>

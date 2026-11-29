@@ -1,0 +1,10 @@
+flowchart TD
+RULE["Legacy policy and actual use"] --> FMG["Hardened package and site variables"]
+NAT["Public and private NAT mappings"] --> FMG
+ROUTE["Core routes and retained integration"] --> CUT["Controlled site cutover"]
+FMG --> CUT
+UNDER["Two underlays and four overlays"] --> CUT
+CUT --> NET["Routing and HA checks"]
+CUT --> APP["Application and origin checks"]
+NET --> ACCEPT["Per-site acceptance"]
+APP --> ACCEPT

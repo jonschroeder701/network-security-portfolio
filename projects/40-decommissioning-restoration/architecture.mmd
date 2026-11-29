@@ -1,0 +1,7 @@
+flowchart TD
+OWNER["Owner confirms lifecycle state"] --> DEPS["Cross-platform dependency search"]
+DEPS --> ISOLATE["Reversible access / port isolation"]
+ISOLATE --> CHECK["Dependency validation"]
+CHECK --> REMOVE["Final cleanup / physical retirement"]
+CHECK -. "Still required" .-> RESTORE["Restore objects and access"]
+RESTORE --> OWNER

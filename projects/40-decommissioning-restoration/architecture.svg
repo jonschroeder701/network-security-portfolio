@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="507pt" height="467pt"
+ viewBox="0.00 0.00 507.00 467.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 447.16)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-447.16 486.85,-447.16 486.85,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>OWNER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M382.17,-427C382.17,-427 154.46,-427 154.46,-427 148.46,-427 142.46,-421 142.46,-415 142.46,-415 142.46,-401.32 142.46,-401.32 142.46,-395.32 148.46,-389.32 154.46,-389.32 154.46,-389.32 382.17,-389.32 382.17,-389.32 388.17,-389.32 394.17,-395.32 394.17,-401.32 394.17,-401.32 394.17,-415 394.17,-415 394.17,-421 388.17,-427 382.17,-427"/>
+<text xml:space="preserve" text-anchor="middle" x="268.31" y="-403.06" font-family="Arial" font-size="17.00" fill="#18344b">Owner confirms lifecycle state</text>
+</g>
+
+<g id="node2" class="node">
+<title>DEPS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M293.68,-348.32C293.68,-348.32 82.94,-348.32 82.94,-348.32 76.94,-348.32 70.94,-342.32 70.94,-336.32 70.94,-336.32 70.94,-302.24 70.94,-302.24 70.94,-296.24 76.94,-290.24 82.94,-290.24 82.94,-290.24 293.68,-290.24 293.68,-290.24 299.68,-290.24 305.68,-296.24 305.68,-302.24 305.68,-302.24 305.68,-336.32 305.68,-336.32 305.68,-342.32 299.68,-348.32 293.68,-348.32"/>
+<text xml:space="preserve" text-anchor="middle" x="188.31" y="-324.38" font-family="Arial" font-size="17.00" fill="#18344b">Cross&#45;platform dependency</text>
+<text xml:space="preserve" text-anchor="middle" x="188.31" y="-303.98" font-family="Arial" font-size="17.00" fill="#18344b">search</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>OWNER&#45;&gt;DEPS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M251.35,-388.73C242.54,-379.17 231.46,-367.14 221.06,-355.85"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="223.05,-354.13 216.04,-350.39 219.18,-357.68 223.05,-354.13"/>
+</g>
+
+<g id="node3" class="node">
+<title>ISOLATE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M279.98,-249.24C279.98,-249.24 96.65,-249.24 96.65,-249.24 90.65,-249.24 84.65,-243.24 84.65,-237.24 84.65,-237.24 84.65,-203.16 84.65,-203.16 84.65,-197.16 90.65,-191.16 96.65,-191.16 96.65,-191.16 279.98,-191.16 279.98,-191.16 285.98,-191.16 291.98,-197.16 291.98,-203.16 291.98,-203.16 291.98,-237.24 291.98,-237.24 291.98,-243.24 285.98,-249.24 279.98,-249.24"/>
+<text xml:space="preserve" text-anchor="middle" x="188.31" y="-225.3" font-family="Arial" font-size="17.00" fill="#18344b">Reversible access / port</text>
+<text xml:space="preserve" text-anchor="middle" x="188.31" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">isolation</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>DEPS&#45;&gt;ISOLATE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M188.31,-289.68C188.31,-280 188.31,-269.04 188.31,-258.78"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="190.94,-259.07 188.31,-251.57 185.69,-259.07 190.94,-259.07"/>
+</g>
+
+<g id="node4" class="node">
+<title>CHECK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M275.28,-150.16C275.28,-150.16 101.35,-150.16 101.35,-150.16 95.35,-150.16 89.35,-144.16 89.35,-138.16 89.35,-138.16 89.35,-124.48 89.35,-124.48 89.35,-118.48 95.35,-112.48 101.35,-112.48 101.35,-112.48 275.28,-112.48 275.28,-112.48 281.28,-112.48 287.28,-118.48 287.28,-124.48 287.28,-124.48 287.28,-138.16 287.28,-138.16 287.28,-144.16 281.28,-150.16 275.28,-150.16"/>
+<text xml:space="preserve" text-anchor="middle" x="188.31" y="-126.22" font-family="Arial" font-size="17.00" fill="#18344b">Dependency validation</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>ISOLATE&#45;&gt;CHECK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M188.31,-190.75C188.31,-180.88 188.31,-169.83 188.31,-160.02"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="190.94,-160.18 188.31,-152.68 185.69,-160.18 190.94,-160.18"/>
+</g>
+
+<g id="node5" class="node">
+<title>REMOVE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M190.63,-58.08C190.63,-58.08 12,-58.08 12,-58.08 6,-58.08 0,-52.08 0,-46.08 0,-46.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 190.63,0 190.63,0 196.63,0 202.63,-6 202.63,-12 202.63,-12 202.63,-46.08 202.63,-46.08 202.63,-52.08 196.63,-58.08 190.63,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="101.31" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Final cleanup / physical</text>
+<text xml:space="preserve" text-anchor="middle" x="101.31" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">retirement</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>CHECK&#45;&gt;REMOVE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M172.36,-111.93C161.13,-98.98 145.73,-81.24 132.15,-65.58"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="134.24,-63.99 127.34,-60.04 130.28,-67.43 134.24,-63.99"/>
+</g>
+
+<g id="node6" class="node">
+<title>RESTORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M454.69,-47.88C454.69,-47.88 243.94,-47.88 243.94,-47.88 237.94,-47.88 231.94,-41.88 231.94,-35.88 231.94,-35.88 231.94,-22.2 231.94,-22.2 231.94,-16.2 237.94,-10.2 243.94,-10.2 243.94,-10.2 454.69,-10.2 454.69,-10.2 460.69,-10.2 466.69,-16.2 466.69,-22.2 466.69,-22.2 466.69,-35.88 466.69,-35.88 466.69,-41.88 460.69,-47.88 454.69,-47.88"/>
+<text xml:space="preserve" text-anchor="middle" x="349.31" y="-23.94" font-family="Arial" font-size="17.00" fill="#18344b">Restore objects and access</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>CHECK&#45;&gt;RESTORE</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M213.6,-112.05C234.45,-96.98 260.62,-78.08 260.62,-78.08 260.62,-78.08 284.34,-65.23 307.25,-52.82"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="308.2,-55.29 313.54,-49.41 305.7,-50.68 308.2,-55.29"/>
+<text xml:space="preserve" text-anchor="middle" x="293.96" y="-81.68" font-family="Arial" font-size="12.00" fill="#35566f">Still required</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>RESTORE&#45;&gt;OWNER</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M349.31,-48.43C349.31,-77.38 349.31,-130.32 349.31,-130.32 349.31,-320.28 349.31,-320.28 349.31,-320.28 349.31,-320.28 315.86,-356.17 291.95,-381.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="290.03,-380.02 286.83,-387.3 293.87,-383.6 290.03,-380.02"/>
+</g>
+</g>
+</svg>

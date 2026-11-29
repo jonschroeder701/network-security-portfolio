@@ -1,0 +1,7 @@
+flowchart TD
+INV["Routing inventory"] --> LAB["Policy equivalence and lab checks"]
+LAB --> SHIFT["Traffic-shift readiness"]
+SHIFT --> SITE["First-site migration gate"]
+SITE --> VALID["Routing / application validation"]
+VALID --> NEXT["Next site / estate"]
+VALID -. "Failed gate" .-> BACK["Rollback"]

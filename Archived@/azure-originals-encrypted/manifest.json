@@ -1,0 +1,9 @@
+{
+  "format": "NSPARCHIVE1, RSA-3072 OAEP SHA256, AES-256 GCM",
+  "original_azure_file_count": 349,
+  "evidence_file_count": 315,
+  "evidence_png_count": 303,
+  "original_history_bundle_included": true,
+  "encrypted_bytes": 31702762,
+  "encrypted_sha256": "3c419a976ac29fa569bf8d482bb45b86483fd4117bc6ca875809835980a29a73"
+}

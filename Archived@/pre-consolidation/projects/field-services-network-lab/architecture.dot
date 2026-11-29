@@ -1,0 +1,6 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.26", nodesep="0.35", ranksep="0.50", labelloc=t, labeljust=l, fontname="DejaVu Sans Bold", fontsize=16, fontcolor="#17344a", label="Employer training environment  |  repeatable handoff", color="#91abc0", style="rounded", margin=0];
+ node [shape=box, style="rounded,filled", color="#487393", fillcolor="#eaf3fa", fontname="DejaVu Sans", fontcolor="#12334b", fontsize=11, margin="0.17,0.10", penwidth=1.2];
+ edge [color="#467487", fontname="DejaVu Sans", fontsize=9, fontcolor="#315664", arrowsize=0.7, penwidth=1.1];
+wan [label="WAN and integration services"]; edge1 [label="Arrangement A\nASA plus external wireless"]; edge2 [label="Arrangement B\nFortiWiFi integrated wireless"]; sw [label="Shared access switch"]; srv [label="Application server"]; term [label="Training terminals"]; manager [label="Central manager"]; wan->edge1; wan->edge2; manager->edge2 [label=" provision"]; edge1->sw [label=" alternative A"]; edge2->sw [label=" alternative B"]; sw->srv; sw->term;
+}
