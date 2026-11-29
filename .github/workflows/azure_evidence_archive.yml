@@ -1,0 +1,29 @@
+name: Prepare secure Azure evidence archive and curated images
+on:
+  push:
+    branches: [azure-evidence-prep-2026-11-29]
+permissions:
+  contents: write
+jobs:
+  archive-and-sanitize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'cryptography>=44,<48' 'Pillow>=11,<13'
+      - name: Create encrypted originals, redact and curate images
+        run: python tools/azure_archive_curate.py
+      - name: Commit verified evidence updates to the feature branch
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git diff --cached --quiet && exit 1
+          git commit -m 'Archive Azure originals encrypted and publish curated screenshots'
+          git push origin HEAD:azure-evidence-prep-2026-11-29
