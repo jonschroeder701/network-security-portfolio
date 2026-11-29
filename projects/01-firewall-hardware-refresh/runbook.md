@@ -30,6 +30,6 @@ The steps below are a portfolio runbook reconstructed from the engineering metho
 
 Stop on unexpected scope, loss of recovery access or unexplained behavior. Preserve the last known working state and follow the approved project-specific rollback or ownership handoff. A successful configuration commit, open TCP port or assigned task is not full acceptance.
 
-The specific outstanding evidence is: No measured all-site outage duration, complete final cable map, or independently captured acceptance bundle is attached. One site reported no outages; do not generalize that to an issue-free program.
+Still missing: an independently captured timing record, complete final cable map and full acceptance bundle. The engineer separately confirmed that both data-center cutovers completed with **zero downtime** in November 2026.
 
 Use the [change template](../../templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../templates/INCIDENT_REVIEW.md) where diagnosis is still open.

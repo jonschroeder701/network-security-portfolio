@@ -13,7 +13,7 @@ From February 2025 through July 2026, I contributed roughly four hours per week 
 
 ## Outcome
 
-Hundreds of rules were remediated. The roughly 10,000 figure describes the review scope, not the number of rules removed. A final total for deleted, disabled, or consolidated rules was not established, so this case does not claim a total reduction.
+Hundreds of rules were remediated. The roughly 10,000 figure describes the **entire review program**, not the number of rules removed. The approximately 2,000-rule [Panorama scripting/cleanup effort (P14)](../14-panorama-cleanup-scripting/README.md) was a **subset** of this program, including roughly 200 unused rules disabled in the scoped effort. Do not add the two counts or misrepresent either as deleted rules. A single verified overall deleted/disabled/consolidated-rule total is not available.
 
 ## Conceptual review flow
 

@@ -4,11 +4,11 @@
 
 | Skill / platform | Project evidence | Attribution |
 |---|---|---|
-| Palo Alto/Panorama | P01, P02, P03, P14, P24, P27, P41 | Migration, policy reconciliation, logging recovery, authored CLI scripting and delivered training |
-| Prisma Access/Browser/SCM | P05, P06, P08, P11, P15, P25 | Implemented access and API consumption; DLP rollout remains planning/participation |
+| Palo Alto/Panorama | P01, [separate PA-5400-family refresh](../projects/palo-alto-datacenter-refresh/README.md), P02, P03, P14, P24, P27, P41 | Two distinct zero-downtime hardware refreshes, config reconciliation, logging recovery, and personal merge scripting; P14 is a subset of broader rule-cleanup effort |
+| Prisma Access/Browser/SCM | P05, P06, P08, P11, P15, P25 | Completed multi-phase GlobalProtect/Entra migration after IGT Entra/Everi AD group synchronization; separate browser/API work, DLP pilot remains unverified |
 | FortiGate/FortiManager | P10, P16, P18, P23, P31, P38 | Policy/migration/lab/maintenance work; manager migration assignment is not completion |
 | Cisco Nexus/Catalyst/ASA | P04, P13, P19, P20, P21, P29, P34 | Architecture, staging, switching/routing and incident analysis |
-| F5 WAF/LTM/F5OS | P03, P07, P12, P22, P35 | App delivery/security troubleshooting, HA/trust and platform recovery |
+| F5 WAF/LTM/F5OS | P03, P07, P12, P22, P35, [application-delivery case studies](../projects/application-delivery/README.md) | Agentic AP and BeOnPay were separate successful initiatives; avoid assigning shared WAF test measurements to a particular project without evidence |
 | BGP/OSPF/EIGRP/DMVPN | P13, P26, P34 | Route propagation and return-path work; routing-engine conversion is an assessment |
 | Azure/AWS networking | [Personal Azure lab](../projects/AZURE_LAB/README.md), P15, P22, P33, P34 | Separate hands-on Azure hub/spoke, NSGs, NVA, Private Endpoint, managed identity, VPN/BGP and bounded Bicep practice from enterprise project collaborations; AWS Terraform exercise documented separately if published |
 | DNS/DHCP/IPAM/AAA | P03, P05, P09, P20, P36, P40 | Dependency integration, relay, management updates and lifecycle cleanup |

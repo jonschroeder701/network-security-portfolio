@@ -6,7 +6,7 @@
 
 Personally implemented networking for production, QA and UAT; managed environment-specific traffic requirements, WAF troubleshooting, certificates/allowlists and application-owner acceptance.
 
-The October update confirms go-live and testing of all three environments. Of six subsequent inbound changes, four tested successfully and two remained under investigation. Later URI-routing/webhook work is incremental scope.
+The historical October QA/UAT/production implementation was successfully brought online; four of six later inbound additions were tested successfully and two were still under investigation then. **Agentic AP** and **BeOnPay validation** were separately confirmed successful IGT projects in November 2026. The acceptance worksheet below is reconstructed for a general application/API workstream: it is not an executed BeOnPay validation sheet or a combined acceptance record for both named projects.
 
 ## Reconstructed workflow and acceptance checks
 

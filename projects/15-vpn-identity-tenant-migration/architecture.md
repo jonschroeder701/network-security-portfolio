@@ -10,14 +10,14 @@ P <--> ID["Approved identity tenant"]
 P --> G["Gateway authentication"]
 G --> T["Tunnel and routes"]
 T --> APP["Authorized application"]
-ID -. "Deferred target synchronization" .-> NEW["Target tenant"]
+ID -. "Required group sync completed" .-> NEW["Target tenant"]
 ```
 
 This is a reconstructed logical relationship diagram. Solid arrows describe the relationship in the case; dashed arrows mark a dependency, alternative, fallback or separate workstream as labeled. Arrows do not establish all physical hops, an exhaustive security boundary, encrypted transport, deployment completion or tested redundancy.
 
-**Current evidence:** Encountered issues were fixed and three VPN services reverted to a working original-tenant configuration. Final migration to the target tenant remained deferred for Entra synchronization.
+**Current outcome:** After an interim three-VPN fallback, the same migration ultimately completed when the infrastructure team synchronized IGT Entra groups with Everi Active Directory (engineer-confirmed November 2026). The dashed dependency represents the now-resolved group synchronization prerequisite, not a still-deferred project.
 
-**Topology limits:** Need target-tenant synchronization completion, exact final approved trust settings and portal-to-business-operation acceptance. User migration totals and outage duration remain unknown.
+**Topology limits:** The diagram depicts logical layers, not the precise production tenant trust, a count of every enrolled user, or independently measured end-to-end migration downtime. Exact per-VPN acceptance evidence has not been published.
 
 Functional labels replace private device/site identities. Concrete examples use the shared synthetic address register; no original-to-replacement map is published.
 

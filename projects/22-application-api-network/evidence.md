@@ -4,7 +4,7 @@
 
 ## Current project-level conclusion
 
-The October update confirms go-live and testing of all three environments. Of six subsequent inbound changes, four tested successfully and two remained under investigation. Later URI-routing/webhook work is incremental scope.
+The October evidence snapshot confirms QA/UAT/production go-live and testing, with four of six **subsequent incremental inbound changes** tested successfully and two still under investigation at that checkpoint. The engineer later confirmed that **Agentic AP** and **BeOnPay validation** were two distinct successful projects (November 2026). Neither the 30 change ledger entries nor general WAF tests are conclusively mapped to one named application in this file; avoid transferring their counts without record-level identification.
 
 ## Source basis
 
@@ -60,3 +60,7 @@ Personally implemented networking for production, QA and UAT; managed environmen
 ## Hardware, software and date source audit
 
 The [October 21 source register](../../docs/VERSION_DATE_REGISTER.md) preserves model/revision/build evidence, filename and document dates, configuration clocks and source coverage. Runtime, boot targets, legacy template versions and proposed hardware remain distinct.
+
+## Named-project attribution
+
+[Agentic AP / BeOnPay overview](../application-delivery/README.md). Both projects were successful, but the historical service-change ledger retains workstream-based tags rather than an independent, complete application-to-change crosswalk. Successful project outcomes and unfinished incremental requests are compatible; keep separate result units and dates.

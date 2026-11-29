@@ -2,7 +2,7 @@
 
 **Technical review:** [Low-level design and diagnostic decisions](engineering-notes.md) · [Configuration or evidence example](profile-bindings.yaml) · [Historical validation](validation.md)
 
-Authentication migration · four VPNs
+Authentication migration · four VPNs · final cutover phase of the same multi-phase program recorded in [P15](../15-vpn-identity-tenant-migration/README.md)
 
 I moved the firewall-side authentication configuration for four GlobalProtect VPNs to a new Entra tenant. The services supported a population of about 10,000; they were backup or limited-use paths, so that figure describes the covered population, not concurrent sessions. I received no reports of lost user access during the migration.
 
@@ -23,3 +23,6 @@ A successful sign-in proves that an identity provider issued a response. It does
 **Acceptance.** I tested a user login, gateway/tunnel establishment and access to a protected resource. The work covered all four VPN services; no per-user test count is available.
 
 [Validation notes and limits](validation.md) · [Editable diagram source](architecture.dot)
+
+## Relationship to the interim rollback
+Earlier in the same migration, three VPN services were temporarily returned to the original tenant while group synchronization was incomplete. The migration was subsequently completed after IGT Entra ID synchronized required groups with Everi Active Directory, as confirmed by the engineer in November 2026. The three-service rollback is **not** a second independent project or additional VPN count. The historical four-VPN acceptance narrative is retained as evidence for the cutover phase; it is not proof of testing every user.

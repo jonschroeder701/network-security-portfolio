@@ -25,3 +25,5 @@
 These detailed registers preserve historical evidence; for a short hiring-manager review, start from the portfolio homepage instead.
 
 [Archived pre-consolidation documentation and supplemental cases](../Archived@/README.md) — historical originals retained with their original filenames.
+
+[November 2026 status clarifications](STATUS_CORRECTIONS.md) · [Separate application-delivery projects](../projects/application-delivery/README.md) · [Public archive](../Archived@/README.md)

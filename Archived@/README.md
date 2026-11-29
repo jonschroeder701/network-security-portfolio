@@ -15,3 +15,7 @@ The archive is intentionally a byte-for-byte snapshot. Some relative links withi
 - [Former field-services training case](pre-consolidation/projects/field-services-network-lab/README.md)
 
 Original file paths are retained as nested archive paths; no content was summarized away in these copies.
+
+## November 2026 project reconciliation
+
+[Project correction archive and SHA manifest](reconciliation-2026-11-29/ARCHIVE_MANIFEST.md) preserves original versions of documents replaced after the owner clarified hardware refreshes, identity migration completion, policy cleanup scope, and separate application deliveries. This is a **public** archive; sensitive raw Azure exports are not stored here.

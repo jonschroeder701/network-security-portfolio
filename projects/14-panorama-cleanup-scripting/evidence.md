@@ -4,7 +4,7 @@
 
 ## Current project-level conclusion
 
-Cleanup completion is directly confirmed. Approximately 2,000 rules were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
+Cleanup completion is confirmed. Approximately **2,000 rules** in this scripted workstream were reviewed, about half edited and 200 unused rules disabled. This is a **subset of the larger approximately 10,000-rule review** described [separately](../firewall-policy-cleanup/README.md), not an additive count. Weekly four-hour sessions describe cadence; total hours are unknown.
 
 ## Source basis
 

@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Evidence](evidence.md)
 
-**Current status:** Completed cleanup; recurring governance continues. Cleanup completion is directly confirmed. Approximately 2,000 rules were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
+**Current status:** Completed scripted cleanup within the larger firewall policy governance program. The approximately **2,000 rules reviewed** here were a **subset** of the approximately **10,000-rule program**; about half of this subset were edited and about 200 unused rules disabled. Do not add the populations. Weekly four-hour sessions describe cadence; total hours are unknown.
 
 These selected passages retain technical detail and historical checkpoints from the supplied summaries. “The user” means the portfolio author. References to recordings/configuration exports describe the inventory’s earlier review; those underlying artifacts were not newly supplied or re-inspected for this build. Earlier checkpoints do not override the current conclusion above. New examples mentioned in source material are not historical implementation evidence.
 

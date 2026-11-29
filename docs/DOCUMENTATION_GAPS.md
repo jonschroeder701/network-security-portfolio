@@ -13,7 +13,7 @@ There is already enough evidence to publish substantial case studies. The follow
 | P28 metrics | Author-confirmed setup and method investigation | Final production playbook or collector, approved API/OID, scheduler, units, time-series export and collection-health results | Demonstrate a reproducible operational collector and actual coverage |
 | P14 scripting | Personal CLI script authorship confirmed | Original scripts now transcribed and sanitized; matching lab XML and execution/validation records remain useful | Validate the preserved original commands against a safe matching fixture |
 | P22 application/API | All three environments went live; later additions open | Final two inbound retests, Kong URI/listener requirements, authenticated business tests and webhook acceptance | Close incremental integration gaps without overstating the earlier probe report |
-| P15 identity migration | Working fallback; target migration deferred | Final Entra synchronization result, approved trust settings and portal/gateway/tunnel/application acceptance | Establish final target-tenant migration |
+| P15 identity migration | Final migration completed (engineer-confirmed after IGT Entra/Everi AD group synchronization) | Exact completion date, final trust settings, original per-VPN acceptance logs and user totals | Add verifiable final-state metrics; do not reclassify the completed project as pending |
 | P38 manager migration | Five-site plan and personal task assignment | Actual execution dates, manager builds, per-site import/install/sync results and connectivity checks | Confirm the assigned migration completed |
 | P25 DLP/CASB | Onboarding participation and pilot planning | Pilot population, tenant/builds, endpoint install results and Security-owned DLP/CASB test results | State exact participation and successful rollout scope |
 
@@ -54,3 +54,9 @@ The repository uses a neutral title and no personal contact details. A public di
 ## Documentation coverage update — October 21
 
 All 42 projects now have a documented overview, technical notes, runbook, evidence map, rendered SVG and editable diagram source. P14 original commands are recovered and sanitized. Remaining items above concern missing factual results or executable lab context, not an absence of basic documentation. Source ownership is confirmed by the author.
+
+## November 2026 reconciliation notes
+
+- Both hardware refresh projects were confirmed completed with **zero downtime**; independent per-cutover timing logs and final cable maps could strengthen the supporting evidence.
+- P14's ~2,000 rules are a subset of the larger ~10,000-rule review; an overall unique deleted/disabled total remains unverified.
+- Agentic AP and BeOnPay validation were separate successful deployments/validation projects; additional BeOnPay-specific topology and transaction evidence would strengthen its case study.

@@ -26,10 +26,10 @@ The reviewed `main` tree contains 924 tracked files: 42 numbered professional wo
 | `20-container-platform-network-rollout/` ↔ `container-platform-network/` | Consolidated into P20; original archived | Preserve per-origin ingress tests and the CNI ownership boundary |
 | `21-storage-application-network/` ↔ `segmented-storage-network/` | Consolidated into P21; original archived | Preserve Layer 2 vs Layer 3 role mapping and endpoint acceptance |
 | `17-application-training-lab/` ↔ `field-services-network-lab/` | Consolidated into P17; original archived | Preserve swap tests, class delivery details and FortiAP role caveat |
-| `22-application-api-network/` ↔ `application-delivery-waf/` | Related; keep separate pending confirmation | Verify same application/deployment and which WAF incidents belong to each |
-| `15-vpn-identity-tenant-migration/` ↔ `remote-access-identity-cutover/` | **Do not merge yet** | P15 says target migration deferred; other case reports four services moved and tested. Could be separate phases or projects |
-| `01-firewall-hardware-refresh/` ↔ `palo-alto-datacenter-refresh/` | **Do not merge yet** | P01 identifies PA-3440 replacement targets; older summary says PA-3200 to PA-5400. Dates and zero-downtime claims also differ |
-| `14-panorama-cleanup-scripting/` ↔ `firewall-policy-cleanup/` | Related but distinct scopes until reconciled | P14 ~2,000-rule scripted cleanup; older narrative ~10,000 reviewed across a broader effort. Do not add the counts |
+| `22-application-api-network/` ↔ `application-delivery-waf/` | Keep as related scope; confirmed Agentic AP and BeOnPay are **two different, successful** IGT projects | Preserve separate project identities; historical WAF and API test records are not yet mapped to a specific named application |
+| `15-vpn-identity-tenant-migration/` ↔ `remote-access-identity-cutover/` | **Same multi-phase program; completed** | Interim three-VPN fallback then successful cutover after IGT Entra synchronized required groups with Everi Active Directory; four-VPN cutover case is not a separate migration |
+| `01-firewall-hardware-refresh/` ↔ `palo-alto-datacenter-refresh/` | **Two independent, completed projects** | P01 PA-5220/PA-3250 → PA-3440; separate PA-3200 → PA-5400-family refresh. Both completed with zero downtime; keep distinct |
+| `14-panorama-cleanup-scripting/` ↔ `firewall-policy-cleanup/` | **Subset confirmed** | P14 ~2,000-rule scripted cleanup was part of the broader ~10,000-rule program; count overlap explicitly, not independently |
 | `voice-firewall-discovery/` | Keep as distinct case | Useful log-based reverse engineering; do not bury in generic incident ledger |
 | `enterprise-access-and-wireless/` | Keep as distinct case | ClearPass estate scale and Aruba wireless scope are different measures |
 
@@ -56,8 +56,16 @@ The reviewed `main` tree contains 924 tracked files: 42 numbered professional wo
 
 **Phase 1 — Navigation: COMPLETED in the consolidation PR.** The root README, project index, Azure lab links, validation summary and evidence guidance were updated.  
 **Phase 2 — Privacy:** audit screenshots, JSON/CSV, CLI transcriptions, Word/PDF metadata and Git history; rotate any exposed live secrets.  
-**Phase 3 — Deduplication: PARTIAL.** Four strong overlap pairs were moved to the public archive and unique points incorporated. P01/P15/P22/P14 distinctions remain unresolved and were intentionally left untouched.  
+**Phase 3 — Deduplication: PARTIAL.** Four overlap pairs were archived and folded into their canonical project summaries. Engineer-confirmed P01/P15/P22/P14 relationships are now reconciled in the public documentation; cross-project WAF test attribution and some acceptance details remain to be evidenced.  
 **Phase 4 — Archive:** move non-public raw evidence to a **separate private repository or local archive** rather than a hidden subfolder of this public repository. Remove redundant public copies only after review and proper history remediation.  
 **Phase 5 — Validation:** test links, diagrams, examples and public navigation using a signed-out browser.
 
 This pass does **not** rewrite Git history or move sensitive Azure exports into `Archived@`. Archival inside a public repository **does not** sanitize information; private storage and history remediation require a separate security workflow.
+
+## November 2026 engineer-confirmed reconciliation
+- **Firewall hardware:** two distinct Palo Alto refresh projects; all refreshes completed without downtime. Do not interpret model-family differences as contradictory inventory.
+- **VPN identity:** one multi-phase project, with an interim rollback followed by final completion after Entra/Active Directory group synchronization.
+- **Policy:** the scripted ~2,000-rule set is included in the ~10,000-rule review population.
+- **Applications:** Agentic AP and BeOnPay validation are distinct successful projects. Detailed BeOnPay configuration and test measurements are not independently documented in the present public package.
+
+These clarifications are new author statements, not retrospective evidence that previously missing console logs or acceptance artifacts were captured.

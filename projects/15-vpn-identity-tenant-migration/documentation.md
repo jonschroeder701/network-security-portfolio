@@ -1,6 +1,6 @@
 # P15 — Documentation map and provenance
 
-**Project:** VPN identity-tenant migration and fallback. **Current supported status:** Specific fixes completed; target migration deferred.
+**Project:** Multi-phase VPN identity-tenant migration and fallback. **Current supported status:** Completed after IGT Entra/Everi Active Directory group synchronization (engineer-confirmed November 2026); the earlier target deferral was a historical phase.
 
 ## Ownership clarification — October 21, 2026
 

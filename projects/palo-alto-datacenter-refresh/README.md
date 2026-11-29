@@ -1,8 +1,8 @@
-# Palo Alto Data-Center Firewall Refresh
+# Palo Alto Data-Center Firewall Refresh — Separate PA-3200/PA-5400 Project
 
 ## Scope
 
-In September 2026, I completed an engineering-led refresh of four Palo Alto HA pairs—eight appliances total—across two data centers, moving from the PA-3200 to the PA-5400 family.
+In September 2026, I completed an engineering-led refresh of four Palo Alto HA pairs—eight appliances total—across two data centers, moving from the PA-3200 to the PA-5400 family. **This was a separate refresh** from the [PA-3440 replacement program (P01)](../01-firewall-hardware-refresh/README.md), which replaced PA-5220 and PA-3250 devices. The two hardware descriptions must not be treated as contradictory versions of a single project.
 
 ## My contribution
 
@@ -13,7 +13,7 @@ In September 2026, I completed an engineering-led refresh of four Palo Alto HA p
 
 ## Outcome
 
-The refresh completed with zero downtime and no reported issues.
+This project completed with zero downtime, as confirmed by the engineer. The separate P01 refresh also completed with zero downtime; the figures and appliance generations from the two projects are not combined.
 
 ## Scope and diagram boundary
 

@@ -4,7 +4,7 @@
 
 ## Current project-level conclusion
 
-Encountered issues were fixed and three VPN services reverted to a working original-tenant configuration. Final migration to the target tenant remained deferred for Entra synchronization.
+**Overall migration completed (engineer-confirmed November 2026).** Earlier service-change records established an interim three-VPN rollback to the original tenant while IGT Entra group synchronization with Everi Active Directory was incomplete. Infrastructure subsequently resolved the group synchronization dependency; the network migration then completed. The related four-VPN [cutover narrative](../remote-access-identity-cutover/README.md) is a phase of the same project, not four additional VPNs to be added to the rollback population.
 
 ## Source basis
 
@@ -26,7 +26,7 @@ Project-level confirmation can establish an outcome beyond the last notification
 
 ## What would improve this case
 
-Need target-tenant synchronization completion, exact final approved trust settings and portal-to-business-operation acceptance. User migration totals and outage duration remain unknown.
+Entra-to-AD group synchronization and overall migration completion are now author-confirmed. Exact completion date, per-VPN final SAML/portal/gateway/tunnel acceptance logs, approved final trust settings, user migration totals and measured downtime remain unverified in this published source set.
 
 ## Attribution boundary
 

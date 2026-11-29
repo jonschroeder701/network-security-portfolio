@@ -24,3 +24,10 @@ Explain the original problem and your responsibility. Walk through the diagram, 
 ## Legacy and overlapping narratives
 
 The [unified project index](../projects/README.md) includes eight additional narratives and two older summaries; see the [crosswalk](CONSOLIDATION_PLAN.md) before combining outcomes or equipment counts.
+
+## Engineer-confirmed project distinctions
+
+- [PA-3440 hardware refresh](../projects/01-firewall-hardware-refresh/README.md) and [separate PA-5400-family refresh](../projects/palo-alto-datacenter-refresh/README.md): both zero downtime.
+- [Completed multi-phase VPN identity migration](../projects/15-vpn-identity-tenant-migration/README.md): historical rollback is not final status.
+- [Agentic AP and BeOnPay](../projects/application-delivery/README.md): two distinct successful IGT application projects.
+- [2,000-rule scripted subset](../projects/14-panorama-cleanup-scripting/README.md) within [10,000-rule cleanup program](../projects/firewall-policy-cleanup/README.md).

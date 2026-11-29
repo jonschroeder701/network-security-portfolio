@@ -6,7 +6,7 @@
 
 Personally authored ordered CLI merge scripts for two environments; reviewed and hardened rules, disabled unused rules, standardized profiles/tags and reconciled local/Shared references.
 
-Cleanup completion is directly confirmed. Approximately 2,000 rules were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
+Cleanup completion is confirmed. Approximately **2,000 reviewed rules** (subset of the [approximately 10,000-rule program](../firewall-policy-cleanup/README.md)) were reviewed, about half edited and about 200 unused rules disabled. Weekly four-hour sessions describe cadence; total hours are unknown.
 
 ## Reconstructed workflow and acceptance checks
 
