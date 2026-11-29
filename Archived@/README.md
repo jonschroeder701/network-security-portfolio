@@ -19,3 +19,7 @@ Original file paths are retained as nested archive paths; no content was summari
 ## November 2026 project reconciliation
 
 [Project correction archive and SHA manifest](reconciliation-2026-11-29/ARCHIVE_MANIFEST.md) preserves original versions of documents replaced after the owner clarified hardware refreshes, identity migration completion, policy cleanup scope, and separate application deliveries. This is a **public** archive; sensitive raw Azure exports are not stored here.
+
+## Post-sanitization recovery note
+
+The original Azure images and exports, plus the previous Git history bundle, are preserved in the [encrypted archive](azure-originals-encrypted/README.md) requiring the owner's separately held private key. The public `main` history now has a new clean root commit. Older GitHub pull-request refs can still reference previous versions; see the [security status](../docs/SECURITY_REVIEW.md). The original plaintext source collection was **not** reintroduced into this public archive.

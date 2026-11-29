@@ -22,3 +22,7 @@ python tools/decrypt_azure_archive.py \
 Extract the restored ZIP into **private storage only**, verify the checksum list, and do not push its contents back into the public portfolio.
 
 This archive deliberately retains the original pre-cleanup Git objects and file bytes for recovery. It does **not** remove copies already acquired by third parties or historical GitHub PR/cached references. Those require a history cleanup and possibly GitHub Support. This is encrypted preservation in a public repository; a truly private GitHub repository or offline encrypted backup remains an additional recommended storage option.
+
+## Post-rewrite recovery note
+
+The active `main` history was replaced with a clean-root commit on November 29, 2026, after the encrypted original-source archive was verified. Old ordinary feature branches were removed, but GitHub's read-only PR refs for #1, #2, and #3 still point to older commits. This means some historical screenshots may still be retrievable until GitHub Support evaluates their removal. The [Support handoff](GITHUB_SUPPORT_PURGE.md) details those remaining references. Users with a GitHub Desktop clone of the old history should **re-clone** rather than merging the old branch into sanitized `main`.

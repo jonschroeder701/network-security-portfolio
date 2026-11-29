@@ -19,8 +19,16 @@ The active public evidence folder was reduced from **303 raw evidence screenshot
 
 1. Check the [encrypted archive manifest](../Archived@/azure-originals-encrypted/manifest.json), its ciphertext SHA-256 digest and the privately held decryption key.
 2. Review the [four curated screenshots](../projects/AZURE_LAB/PUBLIC_EVIDENCE/README.md) without signing in; verify no account identity, tenant, subscription, access token or billing data is visible.
-3. Remove exposure through public branch history with a verified fresh-root rewrite only after the original history bundle is safely encrypted and recoverable.
-4. Inspect GitHub pull request refs and any distributed forks/caches; contact GitHub Support for inaccessible refs/cached object removal when warranted.
+3. **Completed:** replaced `main` with a new root commit after verifying the encrypted archive. The active branch history no longer reaches the original Azure screenshots.
+4. **Pending GitHub Support:** prior pull-request references and some historical SHA-based URLs are still accessible. Ask GitHub Support whether it can dereference the affected PRs and purge cached objects. See [GitHub support handoff](GITHUB_SUPPORT_PURGE.md).
 5. If any active credential is identified, revoke or rotate it. Rewrite/redaction alone does not invalidate a compromised secret.
 
 The historical source inventory and author-confirmed technical outcomes remain preserved in the encrypted backup; the selected public evidence remains useful for technical interviews without exposing the raw screenshot collection.
+
+## Verified post-rewrite status — November 29, 2026
+
+The public `main` ref now points to root commit `c6ac0a94a80c844a4524abef9bcf8b8e3186ff02`, with **zero parents**. Its tree SHA matches the previously validated sanitized merge tree, so the rewrite did not discard any files from that sanitized release. All three obsolete feature branches and the one-time rewrite branch were deleted. GitHub reports one remaining ordinary branch (`main`) and no repository forks at the time checked.
+
+**Still accessible:** GitHub's internal, read-only `refs/pull/1/head`, `refs/pull/2/head`, and `refs/pull/3/head` continue referencing older commits. At least one pre-rewrite commit was independently retrievable by SHA after the rewrite. These records may still expose original screenshots and are **not** erased by rewriting `main`. [GitHub's official guidance](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) explains that GitHub Support may dereference affected PRs, run server-side garbage collection, and purge cached views in qualifying cases. Support determines eligibility; we have not submitted a support request.
+
+No new raw screenshots or private decryption keys were added to the publicly accessible current tree. Historical off-platform copies/clones remain outside repository-owner control.

@@ -73,3 +73,7 @@ These clarifications are new author statements, not retrospective evidence that 
 ## Azure evidence publication update — November 29, 2026
 
 The Azure lab now provides a short curated screenshot index and keeps the original screenshots/exports in a separately decryptable, authenticated encrypted `Archived@/azure-originals-encrypted/` bundle. The encrypted contents include the original Azure documentation and a Git bundle covering pre-cleanup history. This encryption-based preservation should **not** be confused with private GitHub directory permissions. Historical public Git refs, pull request refs, caches and forks require a separate cleanup/verification workflow. The [security review](SECURITY_REVIEW.md) describes the remaining limitations.
+
+## Git history update — November 29, 2026
+
+The current public `main` branch was rewritten to a fresh initial root commit `c6ac0a94a80c844a4524abef9bcf8b8e3186ff02`; all ordinary obsolete branches were removed. The sanitized tree is unchanged from the validated pull-request release. GitHub-internal pull request refs remain accessible and require possible GitHub Support intervention. See the [status and remaining concerns](SECURITY_REVIEW.md) and [Support handoff](GITHUB_SUPPORT_PURGE.md).
