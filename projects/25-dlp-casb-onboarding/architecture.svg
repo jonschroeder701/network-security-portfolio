@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="807pt" height="311pt"
+ viewBox="0.00 0.00 807.00 311.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 290.88)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-290.88 786.77,-290.88 786.77,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>PLAN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M461.71,-270.72C461.71,-270.72 301.02,-270.72 301.02,-270.72 295.02,-270.72 289.02,-264.72 289.02,-258.72 289.02,-258.72 289.02,-245.04 289.02,-245.04 289.02,-239.04 295.02,-233.04 301.02,-233.04 301.02,-233.04 461.71,-233.04 461.71,-233.04 467.71,-233.04 473.71,-239.04 473.71,-245.04 473.71,-245.04 473.71,-258.72 473.71,-258.72 473.71,-264.72 467.71,-270.72 461.71,-270.72"/>
+<text xml:space="preserve" text-anchor="middle" x="381.37" y="-246.78" font-family="Arial" font-size="17.00" fill="#18344b">Approved pilot scope</text>
+</g>
+
+<g id="node2" class="node">
+<title>NET</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M222.73,-193.04C222.73,-193.04 12,-193.04 12,-193.04 6,-193.04 0,-187.04 0,-181.04 0,-181.04 0,-167.36 0,-167.36 0,-161.36 6,-155.36 12,-155.36 12,-155.36 222.73,-155.36 222.73,-155.36 228.73,-155.36 234.73,-161.36 234.73,-167.36 234.73,-167.36 234.73,-181.04 234.73,-181.04 234.73,-187.04 228.73,-193.04 222.73,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="117.37" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Network: access integration</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>PLAN&#45;&gt;NET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M317.12,-232.46C278.81,-221.48 230.05,-207.5 190.3,-196.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="191.27,-193.65 183.33,-194.11 189.82,-198.7 191.27,-193.65"/>
+</g>
+
+<g id="node3" class="node">
+<title>END</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M486.76,-193.04C486.76,-193.04 275.98,-193.04 275.98,-193.04 269.98,-193.04 263.98,-187.04 263.98,-181.04 263.98,-181.04 263.98,-167.36 263.98,-167.36 263.98,-161.36 269.98,-155.36 275.98,-155.36 275.98,-155.36 486.76,-155.36 486.76,-155.36 492.76,-155.36 498.76,-161.36 498.76,-167.36 498.76,-167.36 498.76,-181.04 498.76,-181.04 498.76,-187.04 492.76,-193.04 486.76,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="381.37" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Endpoint: client deployment</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>PLAN&#45;&gt;END</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M381.37,-232.56C381.37,-223.7 381.37,-212.88 381.37,-203.03"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="383.99,-203.08 381.37,-195.58 378.74,-203.08 383.99,-203.08"/>
+</g>
+
+<g id="node4" class="node">
+<title>SEC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M754.61,-193.04C754.61,-193.04 540.12,-193.04 540.12,-193.04 534.12,-193.04 528.12,-187.04 528.12,-181.04 528.12,-181.04 528.12,-167.36 528.12,-167.36 528.12,-161.36 534.12,-155.36 540.12,-155.36 540.12,-155.36 754.61,-155.36 754.61,-155.36 760.61,-155.36 766.61,-161.36 766.61,-167.36 766.61,-167.36 766.61,-181.04 766.61,-181.04 766.61,-187.04 760.61,-193.04 754.61,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="647.37" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Security: DLP / CASB policy</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>PLAN&#45;&gt;SEC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M446.1,-232.46C484.7,-221.48 533.83,-207.5 573.88,-196.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="574.42,-198.68 580.92,-194.11 572.98,-193.63 574.42,-198.68"/>
+</g>
+
+<g id="node5" class="node">
+<title>TEST</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M464.07,-115.36C464.07,-115.36 298.66,-115.36 298.66,-115.36 292.66,-115.36 286.66,-109.36 286.66,-103.36 286.66,-103.36 286.66,-89.68 286.66,-89.68 286.66,-83.68 292.66,-77.68 298.66,-77.68 298.66,-77.68 464.07,-77.68 464.07,-77.68 470.07,-77.68 476.07,-83.68 476.07,-89.68 476.07,-89.68 476.07,-103.36 476.07,-103.36 476.07,-109.36 470.07,-115.36 464.07,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="381.37" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Joint pilot acceptance</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>NET&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M181.61,-154.78C219.92,-143.8 268.68,-129.82 308.44,-118.43"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="308.92,-121.02 315.4,-116.43 307.47,-115.97 308.92,-121.02"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>END&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M381.37,-154.88C381.37,-146.02 381.37,-135.2 381.37,-125.35"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="383.99,-125.4 381.37,-117.9 378.74,-125.4 383.99,-125.4"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>SEC&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M582.64,-154.78C544.03,-143.8 494.91,-129.82 454.85,-118.43"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="455.75,-115.95 447.82,-116.43 454.31,-121 455.75,-115.95"/>
+</g>
+
+<g id="node6" class="node">
+<title>GATE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M442.33,-37.68C442.33,-37.68 320.4,-37.68 320.4,-37.68 314.4,-37.68 308.4,-31.68 308.4,-25.68 308.4,-25.68 308.4,-12 308.4,-12 308.4,-6 314.4,0 320.4,0 320.4,0 442.33,0 442.33,0 448.33,0 454.33,-6 454.33,-12 454.33,-12 454.33,-25.68 454.33,-25.68 454.33,-31.68 448.33,-37.68 442.33,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="381.37" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Rollout decision</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>TEST&#45;&gt;GATE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M381.37,-77.2C381.37,-68.34 381.37,-57.52 381.37,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="383.99,-47.72 381.37,-40.22 378.74,-47.72 383.99,-47.72"/>
+</g>
+</g>
+</svg>

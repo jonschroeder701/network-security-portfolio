@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="455pt" height="427pt"
+ viewBox="0.00 0.00 455.00 427.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 406.36)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-406.36 434.86,-406.36 434.86,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>REMOTE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M291.24,-386.2C291.24,-386.2 116.39,-386.2 116.39,-386.2 110.39,-386.2 104.39,-380.2 104.39,-374.2 104.39,-374.2 104.39,-360.52 104.39,-360.52 104.39,-354.52 110.39,-348.52 116.39,-348.52 116.39,-348.52 291.24,-348.52 291.24,-348.52 297.24,-348.52 303.24,-354.52 303.24,-360.52 303.24,-360.52 303.24,-374.2 303.24,-374.2 303.24,-380.2 297.24,-386.2 291.24,-386.2"/>
+<text xml:space="preserve" text-anchor="middle" x="203.81" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">Partner routing domain</text>
+</g>
+
+<g id="node2" class="node">
+<title>VPN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M293.11,-307.52C293.11,-307.52 114.52,-307.52 114.52,-307.52 108.52,-307.52 102.52,-301.52 102.52,-295.52 102.52,-295.52 102.52,-281.84 102.52,-281.84 102.52,-275.84 108.52,-269.84 114.52,-269.84 114.52,-269.84 293.11,-269.84 293.11,-269.84 299.11,-269.84 305.11,-275.84 305.11,-281.84 305.11,-281.84 305.11,-295.52 305.11,-295.52 305.11,-301.52 299.11,-307.52 293.11,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="203.81" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">Temporary IPsec peers</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>REMOTE&#45;&gt;VPN</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M203.81,-348.19C203.81,-338.99 203.81,-327.63 203.81,-317.38"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="206.44,-317.45 203.81,-309.95 201.19,-317.46 206.44,-317.45"/>
+</g>
+
+<g id="node3" class="node">
+<title>CORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M265.71,-228.84C265.71,-228.84 141.91,-228.84 141.91,-228.84 135.91,-228.84 129.91,-222.84 129.91,-216.84 129.91,-216.84 129.91,-203.16 129.91,-203.16 129.91,-197.16 135.91,-191.16 141.91,-191.16 141.91,-191.16 265.71,-191.16 265.71,-191.16 271.71,-191.16 277.71,-197.16 277.71,-203.16 277.71,-203.16 277.71,-216.84 277.71,-216.84 277.71,-222.84 271.71,-228.84 265.71,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="203.81" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Local core / DCI</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>VPN&#45;&gt;CORE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M203.81,-269.51C203.81,-260.31 203.81,-248.95 203.81,-238.7"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="206.44,-238.77 203.81,-231.27 201.19,-238.78 206.44,-238.77"/>
+</g>
+
+<g id="node4" class="node">
+<title>RED</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M173.63,-126.56C173.63,-126.56 12,-126.56 12,-126.56 6,-126.56 0,-120.56 0,-114.56 0,-114.56 0,-100.88 0,-100.88 0,-94.88 6,-88.88 12,-88.88 12,-88.88 173.63,-88.88 173.63,-88.88 179.63,-88.88 185.63,-94.88 185.63,-100.88 185.63,-100.88 185.63,-114.56 185.63,-114.56 185.63,-120.56 179.63,-126.56 173.63,-126.56"/>
+<text xml:space="preserve" text-anchor="middle" x="92.81" y="-102.62" font-family="Arial" font-size="17.00" fill="#18344b">Scoped redistribution</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>CORE&#45;&gt;RED</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M183.45,-190.61C165.62,-174.49 139.55,-150.95 119.95,-133.23"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="121.83,-131.4 114.5,-128.32 118.31,-135.29 121.83,-131.4"/>
+</g>
+
+<g id="node6" class="node">
+<title>NEW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M402.7,-136.76C402.7,-136.76 226.93,-136.76 226.93,-136.76 220.93,-136.76 214.93,-130.76 214.93,-124.76 214.93,-124.76 214.93,-90.68 214.93,-90.68 214.93,-84.68 220.93,-78.68 226.93,-78.68 226.93,-78.68 402.7,-78.68 402.7,-78.68 408.7,-78.68 414.7,-84.68 414.7,-90.68 414.7,-90.68 414.7,-124.76 414.7,-124.76 414.7,-130.76 408.7,-136.76 402.7,-136.76"/>
+<text xml:space="preserve" text-anchor="middle" x="314.81" y="-112.82" font-family="Arial" font-size="17.00" fill="#18344b">Direct hosted&#45;workload</text>
+<text xml:space="preserve" text-anchor="middle" x="314.81" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">interconnect</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>CORE&#45;&gt;NEW</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M224.17,-190.61C238.76,-177.43 258.85,-159.28 276.41,-143.42"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="277.98,-145.53 281.79,-138.56 274.46,-141.64 277.98,-145.53"/>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-160.36" font-family="Arial" font-size="12.00" fill="#35566f">Later phase</text>
+</g>
+
+<g id="node5" class="node">
+<title>BR</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M143.86,-37.68C143.86,-37.68 41.77,-37.68 41.77,-37.68 35.77,-37.68 29.77,-31.68 29.77,-25.68 29.77,-25.68 29.77,-12 29.77,-12 29.77,-6 35.77,0 41.77,0 41.77,0 143.86,0 143.86,0 149.86,0 155.86,-6 155.86,-12 155.86,-12 155.86,-25.68 155.86,-25.68 155.86,-31.68 149.86,-37.68 143.86,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="92.81" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Branch paths</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>RED&#45;&gt;BR</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M92.81,-88.29C92.81,-76.43 92.81,-60.79 92.81,-47.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="95.44,-47.71 92.81,-40.21 90.19,-47.71 95.44,-47.71"/>
+</g>
+</g>
+</svg>

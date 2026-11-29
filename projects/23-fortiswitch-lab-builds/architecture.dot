@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"FM" [label="FortiGate controller"];
+"FL" [label="FortiLink"];
+"SW" [label="Managed FortiSwitch"];
+"A" [label="Application endpoint"];
+"B" [label="Test equipment"];
+"UP" [label="Upstream / cloud security path"];
+"FM" -> "FL" [label="",style=solid,color="#47749a"];
+"FL" -> "SW" [label="",style=solid,color="#47749a"];
+"SW" -> "A" [label="",style=solid,color="#47749a"];
+"SW" -> "B" [label="",style=solid,color="#47749a"];
+"FM" -> "UP" [label="",style=solid,color="#47749a"];
+"A" -> "UP" [label="Application tests",style=dashed,color="#a66b16"];
+}

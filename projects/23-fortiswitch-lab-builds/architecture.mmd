@@ -1,0 +1,7 @@
+flowchart TD
+FM["FortiGate controller"] --> FL["FortiLink"]
+FL --> SW["Managed FortiSwitch"]
+SW --> A["Application endpoint"]
+SW --> B["Test equipment"]
+FM --> UP["Upstream / cloud security path"]
+A -. "Application tests" .-> UP

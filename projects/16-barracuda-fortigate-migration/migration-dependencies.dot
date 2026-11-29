@@ -1,0 +1,23 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"RULE" [label="Legacy policy and actual use"];
+"FMG" [label="Hardened package and site\nvariables"];
+"NAT" [label="Public and private NAT\nmappings"];
+"ROUTE" [label="Core routes and retained\nintegration"];
+"CUT" [label="Controlled site cutover"];
+"UNDER" [label="Two underlays and four\noverlays"];
+"NET" [label="Routing and HA checks"];
+"APP" [label="Application and origin checks"];
+"ACCEPT" [label="Per-site acceptance"];
+"RULE" -> "FMG" [label="",style=solid,color="#47749a"];
+"NAT" -> "FMG" [label="",style=solid,color="#47749a"];
+"ROUTE" -> "CUT" [label="",style=solid,color="#47749a"];
+"FMG" -> "CUT" [label="",style=solid,color="#47749a"];
+"UNDER" -> "CUT" [label="",style=solid,color="#47749a"];
+"CUT" -> "NET" [label="",style=solid,color="#47749a"];
+"CUT" -> "APP" [label="",style=solid,color="#47749a"];
+"NET" -> "ACCEPT" [label="",style=solid,color="#47749a"];
+"APP" -> "ACCEPT" [label="",style=solid,color="#47749a"];
+}

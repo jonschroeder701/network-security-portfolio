@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"FAIL" [label="Observed failure"];
+"DNS" [label="DNS and request correctness"];
+"PATH" [label="Forward / return path"];
+"POLICY" [label="Policy and security inspection"];
+"TCP" [label="Listener / TCP / TLS"];
+"APP" [label="Authentication / business\noperation"];
+"OUT" [label="Scoped outcome or owner\nhandoff"];
+"FAIL" -> "DNS" [label="",style=solid,color="#47749a"];
+"DNS" -> "PATH" [label="",style=solid,color="#47749a"];
+"PATH" -> "POLICY" [label="",style=solid,color="#47749a"];
+"POLICY" -> "TCP" [label="",style=solid,color="#47749a"];
+"TCP" -> "APP" [label="",style=solid,color="#47749a"];
+"APP" -> "OUT" [label="",style=solid,color="#47749a"];
+}

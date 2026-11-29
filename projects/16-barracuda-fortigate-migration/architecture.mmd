@@ -1,0 +1,8 @@
+flowchart TD
+LEG["Legacy policy / NAT / routing"] --> REVIEW["Use and dependency review"]
+REVIEW --> VAR["Site metavariables and policy package"]
+TPL["Ordered provisioning templates"] --> VAR
+VAR --> FG["FortiGate HA pair"]
+FG --> CORE["Existing Cisco core"]
+FG --> VPN["Two underlays / four overlays"]
+CORE --> APP["Regional applications"]

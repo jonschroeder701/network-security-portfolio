@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="535pt" height="724pt"
+ viewBox="0.00 0.00 535.00 724.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 703.6)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-703.6 515.32,-703.6 515.32,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>OLD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M219.43,-683.44C219.43,-683.44 51.2,-683.44 51.2,-683.44 45.2,-683.44 39.2,-677.44 39.2,-671.44 39.2,-671.44 39.2,-637.36 39.2,-637.36 39.2,-631.36 45.2,-625.36 51.2,-625.36 51.2,-625.36 219.43,-625.36 219.43,-625.36 225.43,-625.36 231.43,-631.36 231.43,-637.36 231.43,-637.36 231.43,-671.44 231.43,-671.44 231.43,-677.44 225.43,-683.44 219.43,-683.44"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-659.5" font-family="Arial" font-size="17.00" fill="#18344b">Old manager effective</text>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-639.1" font-family="Arial" font-size="17.00" fill="#18344b">configuration</text>
+</g>
+
+<g id="node2" class="node">
+<title>LOCAL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M237.86,-585.36C237.86,-585.36 32.77,-585.36 32.77,-585.36 26.77,-585.36 20.77,-579.36 20.77,-573.36 20.77,-573.36 20.77,-559.68 20.77,-559.68 20.77,-553.68 26.77,-547.68 32.77,-547.68 32.77,-547.68 237.86,-547.68 237.86,-547.68 243.86,-547.68 249.86,-553.68 249.86,-559.68 249.86,-559.68 249.86,-573.36 249.86,-573.36 249.86,-579.36 243.86,-585.36 237.86,-585.36"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-561.42" font-family="Arial" font-size="17.00" fill="#18344b">Retain configuration locally</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>OLD&#45;&gt;LOCAL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-624.8C135.31,-615.24 135.31,-604.61 135.31,-595.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-595.22 135.31,-587.72 132.69,-595.22 137.94,-595.22"/>
+</g>
+
+<g id="node3" class="node">
+<title>IMPORT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M230.29,-507.68C230.29,-507.68 40.33,-507.68 40.33,-507.68 34.33,-507.68 28.33,-501.68 28.33,-495.68 28.33,-495.68 28.33,-482 28.33,-482 28.33,-476 34.33,-470 40.33,-470 40.33,-470 230.29,-470 230.29,-470 236.29,-470 242.29,-476 242.29,-482 242.29,-482 242.29,-495.68 242.29,-495.68 242.29,-501.68 236.29,-507.68 230.29,-507.68"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-483.74" font-family="Arial" font-size="17.00" fill="#18344b">Import into new manager</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>LOCAL&#45;&gt;IMPORT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-547.2C135.31,-538.34 135.31,-527.52 135.31,-517.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-517.72 135.31,-510.22 132.69,-517.72 137.94,-517.72"/>
+</g>
+
+<g id="node4" class="node">
+<title>SPLIT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M242.12,-430C242.12,-430 28.51,-430 28.51,-430 22.51,-430 16.51,-424 16.51,-418 16.51,-418 16.51,-383.92 16.51,-383.92 16.51,-377.92 22.51,-371.92 28.51,-371.92 28.51,-371.92 242.12,-371.92 242.12,-371.92 248.12,-371.92 254.12,-377.92 254.12,-383.92 254.12,-383.92 254.12,-418 254.12,-418 254.12,-424 248.12,-430 242.12,-430"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-406.06" font-family="Arial" font-size="17.00" fill="#18344b">Separate local and template</text>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-385.66" font-family="Arial" font-size="17.00" fill="#18344b">settings</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>IMPORT&#45;&gt;SPLIT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-469.63C135.31,-460.96 135.31,-450.25 135.31,-439.92"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-440.09 135.31,-432.59 132.69,-440.09 137.94,-440.09"/>
+</g>
+
+<g id="node5" class="node">
+<title>VALID</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M258.63,-331.92C258.63,-331.92 12,-331.92 12,-331.92 6,-331.92 0,-325.92 0,-319.92 0,-319.92 0,-306.24 0,-306.24 0,-300.24 6,-294.24 12,-294.24 12,-294.24 258.63,-294.24 258.63,-294.24 264.63,-294.24 270.63,-300.24 270.63,-306.24 270.63,-306.24 270.63,-319.92 270.63,-319.92 270.63,-325.92 264.63,-331.92 258.63,-331.92"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-307.98" font-family="Arial" font-size="17.00" fill="#18344b">Resolve commit and push errors</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>SPLIT&#45;&gt;VALID</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-371.36C135.31,-361.8 135.31,-351.17 135.31,-341.69"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-341.78 135.31,-334.28 132.69,-341.78 137.94,-341.78"/>
+</g>
+
+<g id="node6" class="node">
+<title>MERGE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M252.51,-254.24C252.51,-254.24 18.12,-254.24 18.12,-254.24 12.12,-254.24 6.12,-248.24 6.12,-242.24 6.12,-242.24 6.12,-208.16 6.12,-208.16 6.12,-202.16 12.12,-196.16 18.12,-196.16 18.12,-196.16 252.51,-196.16 252.51,-196.16 258.51,-196.16 264.51,-202.16 264.51,-208.16 264.51,-208.16 264.51,-242.24 264.51,-242.24 264.51,-248.24 258.51,-254.24 252.51,-254.24"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-230.3" font-family="Arial" font-size="17.00" fill="#18344b">Merge into existing groups and</text>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-209.9" font-family="Arial" font-size="17.00" fill="#18344b">templates</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>VALID&#45;&gt;MERGE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-293.87C135.31,-285.2 135.31,-274.49 135.31,-264.16"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-264.33 135.31,-256.83 132.69,-264.33 137.94,-264.33"/>
+</g>
+
+<g id="node7" class="node">
+<title>DEDUP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M252.53,-145.96C252.53,-145.96 18.1,-145.96 18.1,-145.96 12.1,-145.96 6.1,-139.96 6.1,-133.96 6.1,-133.96 6.1,-120.28 6.1,-120.28 6.1,-114.28 12.1,-108.28 18.1,-108.28 18.1,-108.28 252.53,-108.28 252.53,-108.28 258.53,-108.28 264.53,-114.28 264.53,-120.28 264.53,-120.28 264.53,-133.96 264.53,-133.96 264.53,-139.96 258.53,-145.96 252.53,-145.96"/>
+<text xml:space="preserve" text-anchor="middle" x="135.31" y="-122.02" font-family="Arial" font-size="17.00" fill="#18344b">Deduplicate and validate again</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>MERGE&#45;&gt;DEDUP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M135.31,-195.63C135.31,-183.06 135.31,-168.35 135.31,-155.87"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="137.94,-155.9 135.31,-148.4 132.69,-155.9 137.94,-155.9"/>
+</g>
+
+<g id="node9" class="node">
+<title>ACCEPT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M364.49,-58.08C364.49,-58.08 164.14,-58.08 164.14,-58.08 158.14,-58.08 152.14,-52.08 152.14,-46.08 152.14,-46.08 152.14,-12 152.14,-12 152.14,-6 158.14,0 164.14,0 164.14,0 364.49,0 364.49,0 370.49,0 376.49,-6 376.49,-12 376.49,-12 376.49,-46.08 376.49,-46.08 376.49,-52.08 370.49,-58.08 364.49,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="264.31" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Policy, routing and service</text>
+<text xml:space="preserve" text-anchor="middle" x="264.31" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">acceptance</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>DEDUP&#45;&gt;ACCEPT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M159.88,-107.82C176.41,-95.51 198.71,-78.9 218.46,-64.2"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="219.86,-66.42 224.3,-59.84 216.72,-62.21 219.86,-66.42"/>
+</g>
+
+<g id="node8" class="node">
+<title>PORT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M483.16,-156.16C483.16,-156.16 305.47,-156.16 305.47,-156.16 299.47,-156.16 293.47,-150.16 293.47,-144.16 293.47,-144.16 293.47,-110.08 293.47,-110.08 293.47,-104.08 299.47,-98.08 305.47,-98.08 305.47,-98.08 483.16,-98.08 483.16,-98.08 489.16,-98.08 495.16,-104.08 495.16,-110.08 495.16,-110.08 495.16,-144.16 495.16,-144.16 495.16,-150.16 489.16,-156.16 483.16,-156.16"/>
+<text xml:space="preserve" text-anchor="middle" x="394.31" y="-132.22" font-family="Arial" font-size="17.00" fill="#18344b">Physical cable and port</text>
+<text xml:space="preserve" text-anchor="middle" x="394.31" y="-111.82" font-family="Arial" font-size="17.00" fill="#18344b">migration</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>PORT&#45;&gt;ACCEPT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M355.66,-97.55C341.51,-87.1 325.36,-75.16 310.61,-64.26"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="312.22,-62.18 304.62,-59.83 309.09,-66.4 312.22,-62.18"/>
+</g>
+</g>
+</svg>

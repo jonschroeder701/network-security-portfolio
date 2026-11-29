@@ -1,0 +1,7 @@
+flowchart TD
+STAGE["Rack and configure"] --> SHIP["Ship mapped equipment"]
+SHIP --> SITE["Site cutover readiness"]
+SITE --> CORE["Uplink / routing verification"]
+CORE --> DOWN["Controlled downstream reconnection"]
+DOWN --> NOC["NOC and application checks"]
+SITE -. "Remote hands / console / power" .-> SUPPORT["Recovery dependencies"]

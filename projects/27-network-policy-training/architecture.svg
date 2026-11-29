@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="260pt" height="604pt"
+ viewBox="0.00 0.00 260.00 604.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 584.12)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-584.12 239.76,-584.12 239.76,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>REQ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M182.09,-563.96C182.09,-563.96 37.51,-563.96 37.51,-563.96 31.51,-563.96 25.51,-557.96 25.51,-551.96 25.51,-551.96 25.51,-538.28 25.51,-538.28 25.51,-532.28 31.51,-526.28 37.51,-526.28 37.51,-526.28 182.09,-526.28 182.09,-526.28 188.09,-526.28 194.09,-532.28 194.09,-538.28 194.09,-538.28 194.09,-551.96 194.09,-551.96 194.09,-557.96 188.09,-563.96 182.09,-563.96"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-540.02" font-family="Arial" font-size="17.00" fill="#18344b">Traffic requirement</text>
+</g>
+
+<g id="node2" class="node">
+<title>FLOW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M196.29,-485.28C196.29,-485.28 23.31,-485.28 23.31,-485.28 17.31,-485.28 11.31,-479.28 11.31,-473.28 11.31,-473.28 11.31,-439.2 11.31,-439.2 11.31,-433.2 17.31,-427.2 23.31,-427.2 23.31,-427.2 196.29,-427.2 196.29,-427.2 202.29,-427.2 208.29,-433.2 208.29,-439.2 208.29,-439.2 208.29,-473.28 208.29,-473.28 208.29,-479.28 202.29,-485.28 196.29,-485.28"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-461.34" font-family="Arial" font-size="17.00" fill="#18344b">Path and device&#45;group</text>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-440.94" font-family="Arial" font-size="17.00" fill="#18344b">selection</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>REQ&#45;&gt;FLOW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M109.8,-525.69C109.8,-516.76 109.8,-505.68 109.8,-495.05"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="112.43,-495.37 109.8,-487.87 107.18,-495.37 112.43,-495.37"/>
+</g>
+
+<g id="node3" class="node">
+<title>POLICY</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M207.6,-386.2C207.6,-386.2 12,-386.2 12,-386.2 6,-386.2 0,-380.2 0,-374.2 0,-374.2 0,-360.52 0,-360.52 0,-354.52 6,-348.52 12,-348.52 12,-348.52 207.6,-348.52 207.6,-348.52 213.6,-348.52 219.6,-354.52 219.6,-360.52 219.6,-360.52 219.6,-374.2 219.6,-374.2 219.6,-380.2 213.6,-386.2 207.6,-386.2"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">Objects / App&#45;ID / profiles</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>FLOW&#45;&gt;POLICY</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M109.8,-426.79C109.8,-416.92 109.8,-405.87 109.8,-396.06"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="112.43,-396.22 109.8,-388.72 107.18,-396.22 112.43,-396.22"/>
+</g>
+
+<g id="node4" class="node">
+<title>REVIEW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M203.83,-307.52C203.83,-307.52 15.77,-307.52 15.77,-307.52 9.77,-307.52 3.77,-301.52 3.77,-295.52 3.77,-295.52 3.77,-281.84 3.77,-281.84 3.77,-275.84 9.77,-269.84 15.77,-269.84 15.77,-269.84 203.83,-269.84 203.83,-269.84 209.83,-269.84 215.83,-275.84 215.83,-281.84 215.83,-281.84 215.83,-295.52 215.83,-295.52 215.83,-301.52 209.83,-307.52 203.83,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">Peer review and preview</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>POLICY&#45;&gt;REVIEW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M109.8,-348.19C109.8,-338.99 109.8,-327.63 109.8,-317.38"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="112.43,-317.45 109.8,-309.95 107.18,-317.46 112.43,-317.45"/>
+</g>
+
+<g id="node5" class="node">
+<title>PUSH</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M194.86,-228.84C194.86,-228.84 24.75,-228.84 24.75,-228.84 18.75,-228.84 12.75,-222.84 12.75,-216.84 12.75,-216.84 12.75,-203.16 12.75,-203.16 12.75,-197.16 18.75,-191.16 24.75,-191.16 24.75,-191.16 194.86,-191.16 194.86,-191.16 200.86,-191.16 206.86,-197.16 206.86,-203.16 206.86,-203.16 206.86,-216.84 206.86,-216.84 206.86,-222.84 200.86,-228.84 194.86,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Scoped commit / push</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>REVIEW&#45;&gt;PUSH</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M109.8,-269.51C109.8,-260.31 109.8,-248.95 109.8,-238.7"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="112.43,-238.77 109.8,-231.27 107.18,-238.78 112.43,-238.77"/>
+</g>
+
+<g id="node6" class="node">
+<title>TEST</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M207.15,-150.16C207.15,-150.16 12.45,-150.16 12.45,-150.16 6.45,-150.16 0.45,-144.16 0.45,-138.16 0.45,-138.16 0.45,-104.08 0.45,-104.08 0.45,-98.08 6.45,-92.08 12.45,-92.08 12.45,-92.08 207.15,-92.08 207.15,-92.08 213.15,-92.08 219.15,-98.08 219.15,-104.08 219.15,-104.08 219.15,-138.16 219.15,-138.16 219.15,-144.16 213.15,-150.16 207.15,-150.16"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-126.22" font-family="Arial" font-size="17.00" fill="#18344b">Session / log / application</text>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">checks</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>PUSH&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M109.8,-190.57C109.8,-181.64 109.8,-170.56 109.8,-159.93"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="112.43,-160.25 109.8,-152.75 107.18,-160.25 112.43,-160.25"/>
+</g>
+
+<g id="node7" class="node">
+<title>LEARN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M184,-37.68C184,-37.68 35.6,-37.68 35.6,-37.68 29.6,-37.68 23.6,-31.68 23.6,-25.68 23.6,-25.68 23.6,-12 23.6,-12 23.6,-6 29.6,0 35.6,0 35.6,0 184,0 184,0 190,0 196,-6 196,-12 196,-12 196,-25.68 196,-25.68 196,-31.68 190,-37.68 184,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Knowledge transfer</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>TEST&#45;&gt;LEARN</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M109.8,-91.65C109.8,-77.86 109.8,-61.36 109.8,-47.65"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="112.43,-47.72 109.8,-40.22 107.18,-47.72 112.43,-47.72"/>
+<text xml:space="preserve" text-anchor="middle" x="151.83" y="-61.28" font-family="Arial" font-size="12.00" fill="#35566f">Explain findings</text>
+</g>
+</g>
+</svg>

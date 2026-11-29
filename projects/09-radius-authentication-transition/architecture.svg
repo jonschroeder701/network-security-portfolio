@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="654pt" height="355pt"
+ viewBox="0.00 0.00 654.00 355.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 335.08)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-335.08 634.16,-335.08 634.16,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>LOGIN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M268.61,-314.92C268.61,-314.92 119.3,-314.92 119.3,-314.92 113.3,-314.92 107.3,-308.92 107.3,-302.92 107.3,-302.92 107.3,-289.24 107.3,-289.24 107.3,-283.24 113.3,-277.24 119.3,-277.24 119.3,-277.24 268.61,-277.24 268.61,-277.24 274.61,-277.24 280.61,-283.24 280.61,-289.24 280.61,-289.24 280.61,-302.92 280.61,-302.92 280.61,-308.92 274.61,-314.92 268.61,-314.92"/>
+<text xml:space="preserve" text-anchor="middle" x="193.95" y="-290.98" font-family="Arial" font-size="17.00" fill="#18344b">Administrative login</text>
+</g>
+
+<g id="node2" class="node">
+<title>SEQ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M288.01,-236.24C288.01,-236.24 99.9,-236.24 99.9,-236.24 93.9,-236.24 87.9,-230.24 87.9,-224.24 87.9,-224.24 87.9,-210.56 87.9,-210.56 87.9,-204.56 93.9,-198.56 99.9,-198.56 99.9,-198.56 288.01,-198.56 288.01,-198.56 294.01,-198.56 300.01,-204.56 300.01,-210.56 300.01,-210.56 300.01,-224.24 300.01,-224.24 300.01,-230.24 294.01,-236.24 288.01,-236.24"/>
+<text xml:space="preserve" text-anchor="middle" x="193.95" y="-212.3" font-family="Arial" font-size="17.00" fill="#18344b">Authentication sequence</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>LOGIN&#45;&gt;SEQ</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M193.95,-276.91C193.95,-267.71 193.95,-256.35 193.95,-246.1"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="196.58,-246.17 193.95,-238.67 191.33,-246.18 196.58,-246.17"/>
+</g>
+
+<g id="node3" class="node">
+<title>NEW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M167.91,-129.76C167.91,-129.76 12,-129.76 12,-129.76 6,-129.76 0,-123.76 0,-117.76 0,-117.76 0,-104.08 0,-104.08 0,-98.08 6,-92.08 12,-92.08 12,-92.08 167.91,-92.08 167.91,-92.08 173.91,-92.08 179.91,-98.08 179.91,-104.08 179.91,-104.08 179.91,-117.76 179.91,-117.76 179.91,-123.76 173.91,-129.76 167.91,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="89.95" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">New RADIUS profile</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>SEQ&#45;&gt;NEW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M175.84,-198.2C158.94,-181.23 133.59,-155.76 114.81,-136.89"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="116.75,-135.12 109.6,-131.66 113.03,-138.82 116.75,-135.12"/>
+</g>
+
+<g id="node5" class="node">
+<title>OLD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M378.85,-129.76C378.85,-129.76 221.06,-129.76 221.06,-129.76 215.06,-129.76 209.06,-123.76 209.06,-117.76 209.06,-117.76 209.06,-104.08 209.06,-104.08 209.06,-98.08 215.06,-92.08 221.06,-92.08 221.06,-92.08 378.85,-92.08 378.85,-92.08 384.85,-92.08 390.85,-98.08 390.85,-104.08 390.85,-104.08 390.85,-117.76 390.85,-117.76 390.85,-123.76 384.85,-129.76 378.85,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="299.95" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">Prior RADIUS profile</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>SEQ&#45;&gt;OLD</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M212.42,-198.2C229.64,-181.23 255.48,-155.76 274.62,-136.89"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="276.45,-138.78 279.94,-131.64 272.76,-135.04 276.45,-138.78"/>
+<text xml:space="preserve" text-anchor="middle" x="322.94" y="-167.76" font-family="Arial" font-size="12.00" fill="#35566f">Configured continuation</text>
+<text xml:space="preserve" text-anchor="middle" x="322.94" y="-153.36" font-family="Arial" font-size="12.00" fill="#35566f">conditions</text>
+</g>
+
+<g id="node4" class="node">
+<title>OK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M358.09,-37.68C358.09,-37.68 241.82,-37.68 241.82,-37.68 235.82,-37.68 229.82,-31.68 229.82,-25.68 229.82,-25.68 229.82,-12 229.82,-12 229.82,-6 235.82,0 241.82,0 241.82,0 358.09,0 358.09,0 364.09,0 370.09,-6 370.09,-12 370.09,-12 370.09,-25.68 370.09,-25.68 370.09,-31.68 364.09,-37.68 358.09,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="299.95" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Authorized role</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>NEW&#45;&gt;OK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M132.96,-91.47C166.51,-77.08 213.21,-57.05 248.7,-41.82"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="249.34,-44.41 255.2,-39.04 247.27,-39.58 249.34,-44.41"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>OLD&#45;&gt;OK</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M299.95,-91.69C299.95,-78.99 299.95,-61.82 299.95,-47.45"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="302.58,-47.51 299.95,-40.01 297.33,-47.51 302.58,-47.51"/>
+</g>
+
+<g id="node6" class="node">
+<title>LOCAL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M602,-129.76C602,-129.76 431.9,-129.76 431.9,-129.76 425.9,-129.76 419.9,-123.76 419.9,-117.76 419.9,-117.76 419.9,-104.08 419.9,-104.08 419.9,-98.08 425.9,-92.08 431.9,-92.08 431.9,-92.08 602,-92.08 602,-92.08 608,-92.08 614,-98.08 614,-104.08 614,-104.08 614,-117.76 614,-117.76 614,-123.76 608,-129.76 602,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="516.95" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">Local recovery access</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>LOCAL&#45;&gt;OK</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M472.52,-91.47C437.85,-77.08 389.59,-57.05 352.91,-41.82"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="354.08,-39.47 346.15,-39.02 352.07,-44.32 354.08,-39.47"/>
+<text xml:space="preserve" text-anchor="middle" x="485.16" y="-61.28" font-family="Arial" font-size="12.00" fill="#35566f">Independent verification</text>
+</g>
+</g>
+</svg>

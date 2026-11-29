@@ -1,0 +1,6 @@
+flowchart TD
+OLD["Legacy Internet / VPN pairs"] -->|"Staged configuration and port mapping"| NEW["Replacement HA pairs"]
+SW["Upstream routers and switches"] --> NEW
+NEW --> APP["Internal services and VPN users"]
+M["Panorama"] -. "Policy / templates" .-> NEW
+OLD -. "Rollback path" .-> SW

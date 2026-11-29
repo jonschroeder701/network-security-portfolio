@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"A" [label="HA host serving traffic"];
+"APP" [label="Applications"];
+"B" [label="Maintenance host"];
+"U" [label="Host upgrade"];
+"FAIL" [label="Access / tenant / link faults"];
+"REC" [label="Vendor rollback and role\ncorrection"];
+"RETRY" [label="Successful retry and optics\nreplacement"];
+"TEST" [label="Tenant / link / HA checks"];
+"A" -> "APP" [label="Preserve service",style=dashed,color="#a66b16"];
+"B" -> "U" [label="",style=solid,color="#47749a"];
+"U" -> "FAIL" [label="",style=solid,color="#47749a"];
+"FAIL" -> "REC" [label="",style=solid,color="#47749a"];
+"REC" -> "RETRY" [label="",style=solid,color="#47749a"];
+"RETRY" -> "TEST" [label="",style=solid,color="#47749a"];
+}

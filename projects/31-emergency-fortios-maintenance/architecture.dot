@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"APP" [label="Approved urgent maintenance"];
+"BASE" [label="Site baseline and backup"];
+"UP" [label="Controlled device sequence"];
+"HA" [label="Version / HA / route checks"];
+"TEST" [label="Application and monitoring\nchecks"];
+"NEXT" [label="Next site and final register"];
+"APP" -> "BASE" [label="",style=solid,color="#47749a"];
+"BASE" -> "UP" [label="",style=solid,color="#47749a"];
+"UP" -> "HA" [label="",style=solid,color="#47749a"];
+"HA" -> "TEST" [label="",style=solid,color="#47749a"];
+"TEST" -> "NEXT" [label="",style=solid,color="#47749a"];
+}

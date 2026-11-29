@@ -1,0 +1,9 @@
+flowchart TD
+OBJ["Address and service definitions"] --> GROUP["Groups and nested references"]
+GROUP --> SEC["Security and NAT rules"]
+GROUP --> OTHER["PBF and decryption references"]
+PROFILE["Profiles and tags"] --> SEC
+SEC --> CHECK["Shared and device-group coverage check"]
+OTHER --> CHECK
+CHECK --> LOAD["Ordered partial-load transcription"]
+LOAD --> TEST["Commit, push and service validation"]

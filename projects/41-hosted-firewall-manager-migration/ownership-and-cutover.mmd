@@ -1,0 +1,9 @@
+flowchart TD
+OLD["Old manager effective configuration"] --> LOCAL["Retain configuration locally"]
+LOCAL --> IMPORT["Import into new manager"]
+IMPORT --> SPLIT["Separate local and template settings"]
+SPLIT --> VALID["Resolve commit and push errors"]
+VALID --> MERGE["Merge into existing groups and templates"]
+MERGE --> DEDUP["Deduplicate and validate again"]
+PORT["Physical cable and port migration"] --> ACCEPT["Policy, routing and service acceptance"]
+DEDUP --> ACCEPT

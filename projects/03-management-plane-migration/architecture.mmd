@@ -1,0 +1,7 @@
+flowchart TD
+IP["Management address changes"] --> DEP["DNS / IPAM / monitoring / managers"]
+IP --> AAA["AAA route and attributes"]
+IP --> HA["F5 trust and failover references"]
+AAA --> ACCESS["SSH and GUI validation"]
+HA --> SYNC["Directed sync and HA validation"]
+DEP --> ACCESS

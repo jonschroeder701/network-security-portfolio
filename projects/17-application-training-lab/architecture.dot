@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"A" [label="ASA with external AP"];
+"SW" [label="Application access switch"];
+"F" [label="FortiWiFi with integrated\nwireless"];
+"S" [label="Application server"];
+"T" [label="Two training terminals"];
+"EXT" [label="External integration simulator"];
+"A" -> "SW" [label="Alternative arrangement",style=dashed,color="#a66b16"];
+"F" -> "SW" [label="Alternative arrangement",style=dashed,color="#a66b16"];
+"SW" -> "S" [label="",style=solid,color="#47749a"];
+"SW" -> "T" [label="",style=solid,color="#47749a"];
+"EXT" -> "A" [label="",style=solid,color="#47749a"];
+"EXT" -> "F" [label="",style=solid,color="#47749a"];
+}

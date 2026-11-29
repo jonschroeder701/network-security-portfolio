@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="511pt" height="447pt"
+ viewBox="0.00 0.00 511.00 447.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 426.76)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-426.76 490.74,-426.76 490.74,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>L</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M201.97,-406.6C201.97,-406.6 12,-406.6 12,-406.6 6,-406.6 0,-400.6 0,-394.6 0,-394.6 0,-380.92 0,-380.92 0,-374.92 6,-368.92 12,-368.92 12,-368.92 201.97,-368.92 201.97,-368.92 207.97,-368.92 213.97,-374.92 213.97,-380.92 213.97,-380.92 213.97,-394.6 213.97,-394.6 213.97,-400.6 207.97,-406.6 201.97,-406.6"/>
+<text xml:space="preserve" text-anchor="middle" x="106.98" y="-382.66" font-family="Arial" font-size="17.00" fill="#18344b">Active local configuration</text>
+</g>
+
+<g id="node2" class="node">
+<title>C</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M311.86,-327.92C311.86,-327.92 152.11,-327.92 152.11,-327.92 146.11,-327.92 140.11,-321.92 140.11,-315.92 140.11,-315.92 140.11,-281.84 140.11,-281.84 140.11,-275.84 146.11,-269.84 152.11,-269.84 152.11,-269.84 311.86,-269.84 311.86,-269.84 317.86,-269.84 323.86,-275.84 323.86,-281.84 323.86,-281.84 323.86,-315.92 323.86,-315.92 323.86,-321.92 317.86,-327.92 311.86,-327.92"/>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-303.98" font-family="Arial" font-size="17.00" fill="#18344b">Scope and reference</text>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">reconciliation</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>L&#45;&gt;C</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M133.49,-368.33C147.91,-358.31 166.2,-345.6 183.1,-333.85"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="184.47,-336.1 189.13,-329.66 181.48,-331.79 184.47,-336.1"/>
+</g>
+
+<g id="node4" class="node">
+<title>E</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M307.12,-228.84C307.12,-228.84 156.84,-228.84 156.84,-228.84 150.84,-228.84 144.84,-222.84 144.84,-216.84 144.84,-216.84 144.84,-182.76 144.84,-182.76 144.84,-176.76 150.84,-170.76 156.84,-170.76 156.84,-170.76 307.12,-170.76 307.12,-170.76 313.12,-170.76 319.12,-176.76 319.12,-182.76 319.12,-182.76 319.12,-216.84 319.12,-216.84 319.12,-222.84 313.12,-228.84 307.12,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">Ordered merge and</text>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-184.5" font-family="Arial" font-size="17.00" fill="#18344b">deduplication</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M231.98,-269.28C231.98,-259.6 231.98,-248.64 231.98,-238.38"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="234.61,-238.67 231.98,-231.17 229.36,-238.67 234.61,-238.67"/>
+</g>
+
+<g id="node3" class="node">
+<title>M</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M458.58,-406.6C458.58,-406.6 255.39,-406.6 255.39,-406.6 249.39,-406.6 243.39,-400.6 243.39,-394.6 243.39,-394.6 243.39,-380.92 243.39,-380.92 243.39,-374.92 249.39,-368.92 255.39,-368.92 255.39,-368.92 458.58,-368.92 458.58,-368.92 464.58,-368.92 470.58,-374.92 470.58,-380.92 470.58,-380.92 470.58,-394.6 470.58,-394.6 470.58,-400.6 464.58,-406.6 458.58,-406.6"/>
+<text xml:space="preserve" text-anchor="middle" x="356.98" y="-382.66" font-family="Arial" font-size="17.00" fill="#18344b">Existing Panorama objects</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>M&#45;&gt;C</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M330.47,-368.33C316.06,-358.31 297.76,-345.6 280.86,-333.85"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="282.49,-331.79 274.83,-329.66 279.49,-336.1 282.49,-331.79"/>
+</g>
+
+<g id="node5" class="node">
+<title>V</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M326.01,-129.76C326.01,-129.76 137.95,-129.76 137.95,-129.76 131.95,-129.76 125.95,-123.76 125.95,-117.76 125.95,-117.76 125.95,-104.08 125.95,-104.08 125.95,-98.08 131.95,-92.08 137.95,-92.08 137.95,-92.08 326.01,-92.08 326.01,-92.08 332.01,-92.08 338.01,-98.08 338.01,-104.08 338.01,-104.08 338.01,-117.76 338.01,-117.76 338.01,-123.76 332.01,-129.76 326.01,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">Commit / push validation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>E&#45;&gt;V</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M231.98,-170.35C231.98,-160.48 231.98,-149.43 231.98,-139.62"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="234.61,-139.78 231.98,-132.28 229.36,-139.78 234.61,-139.78"/>
+</g>
+
+<g id="node6" class="node">
+<title>H</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M299.09,-37.68C299.09,-37.68 164.87,-37.68 164.87,-37.68 158.87,-37.68 152.87,-31.68 152.87,-25.68 152.87,-25.68 152.87,-12 152.87,-12 152.87,-6 158.87,0 164.87,0 164.87,0 299.09,0 299.09,0 305.09,0 311.09,-6 311.09,-12 311.09,-12 311.09,-25.68 311.09,-25.68 311.09,-31.68 305.09,-37.68 299.09,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="231.98" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Managed HA pair</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>V&#45;&gt;H</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M229.54,-91.44C228.27,-81.84 226.98,-72.08 226.98,-72.08 226.98,-72.08 226.98,-57.68 226.98,-57.68 226.98,-57.68 227.56,-53.28 228.33,-47.47"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="230.9,-48.05 229.28,-40.27 225.7,-47.36 230.9,-48.05"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>H&#45;&gt;V</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M231.98,-38.04C231.98,-50.73 231.98,-67.9 231.98,-82.28"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="229.36,-82.22 231.98,-89.72 234.61,-82.22 229.36,-82.22"/>
+<text xml:space="preserve" text-anchor="middle" x="300.02" y="-61.28" font-family="Arial" font-size="12.00" fill="#35566f">Traffic and sync evidence</text>
+</g>
+</g>
+</svg>

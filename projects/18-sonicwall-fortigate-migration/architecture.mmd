@@ -1,0 +1,7 @@
+flowchart TD
+S1["Legacy site A"] --> MAP["Zone / NAT / VPN reconciliation"]
+S2["Legacy site B"] --> MAP
+MAP --> F1["Replacement site A"]
+MAP --> F2["Replacement site B"]
+F1 --> TEST["Per-site acceptance"]
+F2 --> TEST

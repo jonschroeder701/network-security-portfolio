@@ -1,0 +1,8 @@
+flowchart TD
+CLIENT["Approved clients / webhook sources"] --> EDGE["Edge firewall"]
+EDGE --> WAF["F5 WAF and client listener"]
+WAF --> LTM["LTM / backend routing"]
+LTM --> KONG["Kong gateway nodes"]
+KONG --> API["Internal business APIs"]
+KONG --> SAAS["SaaS and identity endpoints"]
+KONG --> ERP["Separate ERP security path"]

@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"DRIVER" [label="Vulnerability / reliability /\ncompatibility"];
+"PLAN" [label="Version and dependency review"];
+"SEQ" [label="HA / inactive-site sequence"];
+"CHANGE" [label="Approved maintenance"];
+"VERIFY" [label="Runtime / content / traffic\nchecks"];
+"REG" [label="Final device register"];
+"DRIVER" -> "PLAN" [label="",style=solid,color="#47749a"];
+"PLAN" -> "SEQ" [label="",style=solid,color="#47749a"];
+"SEQ" -> "CHANGE" [label="",style=solid,color="#47749a"];
+"CHANGE" -> "VERIFY" [label="",style=solid,color="#47749a"];
+"VERIFY" -> "REG" [label="",style=solid,color="#47749a"];
+}

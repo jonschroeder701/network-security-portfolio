@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"IP" [label="Endpoint IP-to-MAC correlation"];
+"CORE" [label="Core forwarding entry"];
+"AGG" [label="Aggregation uplink"];
+"TOR" [label="Top-of-rack host bundle"];
+"HOST" [label="ESXi uplink / VM"];
+"VLAN" [label="VLAN and effective trunk\nmembership"];
+"IP" -> "CORE" [label="",style=solid,color="#47749a"];
+"CORE" -> "AGG" [label="",style=solid,color="#47749a"];
+"AGG" -> "TOR" [label="",style=solid,color="#47749a"];
+"TOR" -> "HOST" [label="",style=solid,color="#47749a"];
+"VLAN" -> "AGG" [label="Cross-check each hop",style=dashed,color="#a66b16"];
+"VLAN" -> "TOR" [label="Cross-check host attachment",style=dashed,color="#a66b16"];
+}

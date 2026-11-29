@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="479pt" height="409pt"
+ viewBox="0.00 0.00 479.00 409.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 388.96)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-388.96 458.55,-388.96 458.55,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>SCOPE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M247.31,-368.8C247.31,-368.8 12,-368.8 12,-368.8 6,-368.8 0,-362.8 0,-356.8 0,-356.8 0,-322.72 0,-322.72 0,-316.72 6,-310.72 12,-310.72 12,-310.72 247.31,-310.72 247.31,-310.72 253.31,-310.72 259.31,-316.72 259.31,-322.72 259.31,-322.72 259.31,-356.8 259.31,-356.8 259.31,-362.8 253.31,-368.8 247.31,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="129.66" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Approved control / assessment</text>
+<text xml:space="preserve" text-anchor="middle" x="129.66" y="-324.46" font-family="Arial" font-size="17.00" fill="#18344b">scope</text>
+</g>
+
+<g id="node2" class="node">
+<title>RULE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M215.66,-270.72C215.66,-270.72 43.65,-270.72 43.65,-270.72 37.65,-270.72 31.65,-264.72 31.65,-258.72 31.65,-258.72 31.65,-245.04 31.65,-245.04 31.65,-239.04 37.65,-233.04 43.65,-233.04 43.65,-233.04 215.66,-233.04 215.66,-233.04 221.66,-233.04 227.66,-239.04 227.66,-245.04 227.66,-245.04 227.66,-258.72 227.66,-258.72 227.66,-264.72 221.66,-270.72 215.66,-270.72"/>
+<text xml:space="preserve" text-anchor="middle" x="129.66" y="-246.78" font-family="Arial" font-size="17.00" fill="#18344b">Scoped network policy</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>SCOPE&#45;&gt;RULE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M129.66,-310.16C129.66,-300.6 129.66,-289.97 129.66,-280.49"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.28,-280.58 129.66,-273.08 127.03,-280.58 132.28,-280.58"/>
+</g>
+
+<g id="node3" class="node">
+<title>TOOL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M226.07,-193.04C226.07,-193.04 33.25,-193.04 33.25,-193.04 27.25,-193.04 21.25,-187.04 21.25,-181.04 21.25,-181.04 21.25,-167.36 21.25,-167.36 21.25,-161.36 27.25,-155.36 33.25,-155.36 33.25,-155.36 226.07,-155.36 226.07,-155.36 232.07,-155.36 238.07,-161.36 238.07,-167.36 238.07,-167.36 238.07,-181.04 238.07,-181.04 238.07,-187.04 232.07,-193.04 226.07,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="129.66" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Security tool dependency</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>RULE&#45;&gt;TOOL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M129.66,-232.56C129.66,-223.7 129.66,-212.88 129.66,-203.03"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.28,-203.08 129.66,-195.58 127.03,-203.08 132.28,-203.08"/>
+</g>
+
+<g id="node5" class="node">
+<title>TEST</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M356.44,-115.36C356.44,-115.36 124.88,-115.36 124.88,-115.36 118.88,-115.36 112.88,-109.36 112.88,-103.36 112.88,-103.36 112.88,-89.68 112.88,-89.68 112.88,-83.68 118.88,-77.68 124.88,-77.68 124.88,-77.68 356.44,-77.68 356.44,-77.68 362.44,-77.68 368.44,-83.68 368.44,-89.68 368.44,-89.68 368.44,-103.36 368.44,-103.36 368.44,-109.36 362.44,-115.36 356.44,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="240.66" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Positive / negative acceptance</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>TOOL&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M156.53,-154.88C171.41,-144.73 190.09,-132 206.06,-121.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="207.31,-123.44 212.02,-117.04 204.35,-119.1 207.31,-123.44"/>
+</g>
+
+<g id="node4" class="node">
+<title>END</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M426.39,-193.04C426.39,-193.04 278.92,-193.04 278.92,-193.04 272.92,-193.04 266.92,-187.04 266.92,-181.04 266.92,-181.04 266.92,-167.36 266.92,-167.36 266.92,-161.36 272.92,-155.36 278.92,-155.36 278.92,-155.36 426.39,-155.36 426.39,-155.36 432.39,-155.36 438.39,-161.36 438.39,-167.36 438.39,-167.36 438.39,-181.04 438.39,-181.04 438.39,-187.04 432.39,-193.04 426.39,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="352.66" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Endpoint readiness</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>END&#45;&gt;TEST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M325.54,-154.88C310.52,-144.73 291.68,-132 275.57,-121.11"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="277.22,-119.06 269.54,-117.04 274.28,-123.41 277.22,-119.06"/>
+</g>
+
+<g id="node6" class="node">
+<title>OWNER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M321.45,-37.68C321.45,-37.68 159.86,-37.68 159.86,-37.68 153.86,-37.68 147.86,-31.68 147.86,-25.68 147.86,-25.68 147.86,-12 147.86,-12 147.86,-6 153.86,0 159.86,0 159.86,0 321.45,0 321.45,0 327.45,0 333.45,-6 333.45,-12 333.45,-12 333.45,-25.68 333.45,-25.68 333.45,-31.68 327.45,-37.68 321.45,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="240.66" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Security&#45;owner result</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>TEST&#45;&gt;OWNER</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M240.66,-77.2C240.66,-68.34 240.66,-57.52 240.66,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="243.28,-47.72 240.66,-40.22 238.03,-47.72 243.28,-47.72"/>
+</g>
+</g>
+</svg>

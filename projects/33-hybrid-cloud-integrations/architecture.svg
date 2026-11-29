@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="529pt" height="409pt"
+ viewBox="0.00 0.00 529.00 409.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 388.96)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-388.96 508.72,-388.96 508.72,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>REQ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M360.24,-368.8C360.24,-368.8 120.2,-368.8 120.2,-368.8 114.2,-368.8 108.2,-362.8 108.2,-356.8 108.2,-356.8 108.2,-343.12 108.2,-343.12 108.2,-337.12 114.2,-331.12 120.2,-331.12 120.2,-331.12 360.24,-331.12 360.24,-331.12 366.24,-331.12 372.24,-337.12 372.24,-343.12 372.24,-343.12 372.24,-356.8 372.24,-356.8 372.24,-362.8 366.24,-368.8 360.24,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="240.22" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Application owner requirements</text>
+</g>
+
+<g id="node2" class="node">
+<title>FLOW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M350.32,-291.12C350.32,-291.12 130.12,-291.12 130.12,-291.12 124.12,-291.12 118.12,-285.12 118.12,-279.12 118.12,-279.12 118.12,-245.04 118.12,-245.04 118.12,-239.04 124.12,-233.04 130.12,-233.04 130.12,-233.04 350.32,-233.04 350.32,-233.04 356.32,-233.04 362.32,-239.04 362.32,-245.04 362.32,-245.04 362.32,-279.12 362.32,-279.12 362.32,-285.12 356.32,-291.12 350.32,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="240.22" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">Source / destination / service</text>
+<text xml:space="preserve" text-anchor="middle" x="240.22" y="-246.78" font-family="Arial" font-size="17.00" fill="#18344b">intent</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>REQ&#45;&gt;FLOW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M240.22,-330.75C240.22,-322.08 240.22,-311.37 240.22,-301.04"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="242.85,-301.21 240.22,-293.71 237.6,-301.21 242.85,-301.21"/>
+</g>
+
+<g id="node3" class="node">
+<title>ON</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M210.44,-193.04C210.44,-193.04 12,-193.04 12,-193.04 6,-193.04 0,-187.04 0,-181.04 0,-181.04 0,-167.36 0,-167.36 0,-161.36 6,-155.36 12,-155.36 12,-155.36 210.44,-155.36 210.44,-155.36 216.44,-155.36 222.44,-161.36 222.44,-167.36 222.44,-167.36 222.44,-181.04 222.44,-181.04 222.44,-187.04 216.44,-193.04 210.44,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="111.22" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">On&#45;premises enforcement</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>FLOW&#45;&gt;ON</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M197.27,-232.48C180.64,-221.41 161.85,-208.91 146.08,-198.41"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="147.94,-196.49 140.25,-194.52 145.03,-200.86 147.94,-196.49"/>
+</g>
+
+<g id="node4" class="node">
+<title>CLOUD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M476.56,-193.04C476.56,-193.04 263.88,-193.04 263.88,-193.04 257.88,-193.04 251.88,-187.04 251.88,-181.04 251.88,-181.04 251.88,-167.36 251.88,-167.36 251.88,-161.36 257.88,-155.36 263.88,-155.36 263.88,-155.36 476.56,-155.36 476.56,-155.36 482.56,-155.36 488.56,-161.36 488.56,-167.36 488.56,-167.36 488.56,-181.04 488.56,-181.04 488.56,-187.04 482.56,-193.04 476.56,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="370.22" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">Cloud / SaaS dependencies</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>FLOW&#45;&gt;CLOUD</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M283.51,-232.48C300.27,-221.41 319.2,-208.91 335.09,-198.41"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="336.17,-200.84 340.98,-194.52 333.27,-196.46 336.17,-200.84"/>
+</g>
+
+<g id="node5" class="node">
+<title>NET</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M310.63,-115.36C310.63,-115.36 169.81,-115.36 169.81,-115.36 163.81,-115.36 157.81,-109.36 157.81,-103.36 157.81,-103.36 157.81,-89.68 157.81,-89.68 157.81,-83.68 163.81,-77.68 169.81,-77.68 169.81,-77.68 310.63,-77.68 310.63,-77.68 316.63,-77.68 322.63,-83.68 322.63,-89.68 322.63,-89.68 322.63,-103.36 322.63,-103.36 322.63,-109.36 316.63,-115.36 310.63,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="240.22" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Network validation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>ON&#45;&gt;NET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M142.45,-154.88C159.99,-144.59 182.04,-131.65 200.77,-120.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="202,-122.99 207.14,-116.93 199.34,-118.46 202,-122.99"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>CLOUD&#45;&gt;NET</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M338.75,-154.88C321.08,-144.59 298.85,-131.65 279.98,-120.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="281.35,-118.43 273.55,-116.92 278.71,-122.97 281.35,-118.43"/>
+</g>
+
+<g id="node6" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M354.58,-37.68C354.58,-37.68 125.86,-37.68 125.86,-37.68 119.86,-37.68 113.86,-31.68 113.86,-25.68 113.86,-25.68 113.86,-12 113.86,-12 113.86,-6 119.86,0 125.86,0 125.86,0 354.58,0 354.58,0 360.58,0 366.58,-6 366.58,-12 366.58,-12 366.58,-25.68 366.58,-25.68 366.58,-31.68 360.58,-37.68 354.58,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="240.22" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Application&#45;owner acceptance</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>NET&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M240.22,-77.2C240.22,-68.34 240.22,-57.52 240.22,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="242.85,-47.72 240.22,-40.22 237.6,-47.72 242.85,-47.72"/>
+</g>
+</g>
+</svg>

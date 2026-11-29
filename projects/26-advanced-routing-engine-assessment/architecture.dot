@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"INV" [label="Routing inventory"];
+"LAB" [label="Policy equivalence and lab\nchecks"];
+"SHIFT" [label="Traffic-shift readiness"];
+"SITE" [label="First-site migration gate"];
+"VALID" [label="Routing / application\nvalidation"];
+"NEXT" [label="Next site / estate"];
+"BACK" [label="Rollback"];
+"INV" -> "LAB" [label="",style=solid,color="#47749a"];
+"LAB" -> "SHIFT" [label="",style=solid,color="#47749a"];
+"SHIFT" -> "SITE" [label="",style=solid,color="#47749a"];
+"SITE" -> "VALID" [label="",style=solid,color="#47749a"];
+"VALID" -> "NEXT" [label="",style=solid,color="#47749a"];
+"VALID" -> "BACK" [label="Failed gate",style=dashed,color="#a66b16"];
+}

@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"CLIENT" [label="Approved clients / webhook\nsources"];
+"EDGE" [label="Edge firewall"];
+"WAF" [label="F5 WAF and client listener"];
+"LTM" [label="LTM / backend routing"];
+"KONG" [label="Kong gateway nodes"];
+"API" [label="Internal business APIs"];
+"SAAS" [label="SaaS and identity endpoints"];
+"ERP" [label="Separate ERP security path"];
+"CLIENT" -> "EDGE" [label="",style=solid,color="#47749a"];
+"EDGE" -> "WAF" [label="",style=solid,color="#47749a"];
+"WAF" -> "LTM" [label="",style=solid,color="#47749a"];
+"LTM" -> "KONG" [label="",style=solid,color="#47749a"];
+"KONG" -> "API" [label="",style=solid,color="#47749a"];
+"KONG" -> "SAAS" [label="",style=solid,color="#47749a"];
+"KONG" -> "ERP" [label="",style=solid,color="#47749a"];
+}

@@ -1,0 +1,7 @@
+flowchart TD
+CLIENT["Application clients"] --> EDGE["Approved origin steering"]
+EDGE --> FW["Regional firewall"]
+FW --> VIP["Cluster / application VIP role"]
+VIP --> WORK["Workload nodes and services"]
+MGMT["ALB and management roles"] --> WORK
+WORK --> DEP["Registries / identity / logging"]

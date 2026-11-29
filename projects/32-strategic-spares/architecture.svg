@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="553pt" height="528pt"
+ viewBox="0.00 0.00 553.00 528.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 507.44)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-507.44 533,-507.44 533,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>COUNT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M209.99,-487.28C209.99,-487.28 44.6,-487.28 44.6,-487.28 38.6,-487.28 32.6,-481.28 32.6,-475.28 32.6,-475.28 32.6,-461.6 32.6,-461.6 32.6,-455.6 38.6,-449.6 44.6,-449.6 44.6,-449.6 209.99,-449.6 209.99,-449.6 215.99,-449.6 221.99,-455.6 221.99,-461.6 221.99,-461.6 221.99,-475.28 221.99,-475.28 221.99,-481.28 215.99,-487.28 209.99,-487.28"/>
+<text xml:space="preserve" text-anchor="middle" x="127.29" y="-463.34" font-family="Arial" font-size="17.00" fill="#18344b">Physical count by site</text>
+</g>
+
+<g id="node2" class="node">
+<title>ID</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M213.29,-409.6C213.29,-409.6 41.3,-409.6 41.3,-409.6 35.3,-409.6 29.3,-403.6 29.3,-397.6 29.3,-397.6 29.3,-363.52 29.3,-363.52 29.3,-357.52 35.3,-351.52 41.3,-351.52 41.3,-351.52 213.29,-351.52 213.29,-351.52 219.29,-351.52 225.29,-357.52 225.29,-363.52 225.29,-363.52 225.29,-397.6 225.29,-397.6 225.29,-403.6 219.29,-409.6 213.29,-409.6"/>
+<text xml:space="preserve" text-anchor="middle" x="127.29" y="-385.66" font-family="Arial" font-size="17.00" fill="#18344b">Part / vendor / revision</text>
+<text xml:space="preserve" text-anchor="middle" x="127.29" y="-365.26" font-family="Arial" font-size="17.00" fill="#18344b">verification</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>COUNT&#45;&gt;ID</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M127.29,-449.23C127.29,-440.56 127.29,-429.85 127.29,-419.52"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="129.92,-419.69 127.29,-412.19 124.67,-419.69 129.92,-419.69"/>
+</g>
+
+<g id="node3" class="node">
+<title>QTY</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M242.59,-301.32C242.59,-301.32 12,-301.32 12,-301.32 6,-301.32 0,-295.32 0,-289.32 0,-289.32 0,-275.64 0,-275.64 0,-269.64 6,-263.64 12,-263.64 12,-263.64 242.59,-263.64 242.59,-263.64 248.59,-263.64 254.59,-269.64 254.59,-275.64 254.59,-275.64 254.59,-289.32 254.59,-289.32 254.59,-295.32 248.59,-301.32 242.59,-301.32"/>
+<text xml:space="preserve" text-anchor="middle" x="127.29" y="-277.38" font-family="Arial" font-size="17.00" fill="#18344b">On&#45;hand / reserved / incoming</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>ID&#45;&gt;QTY</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M127.29,-350.99C127.29,-338.42 127.29,-323.71 127.29,-311.23"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="129.92,-311.26 127.29,-303.76 124.67,-311.26 129.92,-311.26"/>
+</g>
+
+<g id="node5" class="node">
+<title>GAP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M330.35,-213.44C330.35,-213.44 194.24,-213.44 194.24,-213.44 188.24,-213.44 182.24,-207.44 182.24,-201.44 182.24,-201.44 182.24,-167.36 182.24,-167.36 182.24,-161.36 188.24,-155.36 194.24,-155.36 194.24,-155.36 330.35,-155.36 330.35,-155.36 336.35,-155.36 342.35,-161.36 342.35,-167.36 342.35,-167.36 342.35,-201.44 342.35,-201.44 342.35,-207.44 336.35,-213.44 330.35,-213.44"/>
+<text xml:space="preserve" text-anchor="middle" x="262.29" y="-189.5" font-family="Arial" font-size="17.00" fill="#18344b">Conditional deficit</text>
+<text xml:space="preserve" text-anchor="middle" x="262.29" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">calculation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>QTY&#45;&gt;GAP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M153.01,-263.18C170.38,-250.82 193.84,-234.12 214.58,-219.36"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="215.88,-221.65 220.47,-215.17 212.84,-217.38 215.88,-221.65"/>
+</g>
+
+<g id="node4" class="node">
+<title>TARGET</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M500.84,-311.52C500.84,-311.52 295.75,-311.52 295.75,-311.52 289.75,-311.52 283.75,-305.52 283.75,-299.52 283.75,-299.52 283.75,-265.44 283.75,-265.44 283.75,-259.44 289.75,-253.44 295.75,-253.44 295.75,-253.44 500.84,-253.44 500.84,-253.44 506.84,-253.44 512.84,-259.44 512.84,-265.44 512.84,-265.44 512.84,-299.52 512.84,-299.52 512.84,-305.52 506.84,-311.52 500.84,-311.52"/>
+<text xml:space="preserve" text-anchor="middle" x="398.29" y="-287.58" font-family="Arial" font-size="17.00" fill="#18344b">Approved target by SKU or</text>
+<text xml:space="preserve" text-anchor="middle" x="398.29" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">family</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>TARGET&#45;&gt;GAP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M357.86,-252.91C342.92,-242.36 325.85,-230.3 310.3,-219.32"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="312.06,-217.34 304.42,-215.16 309.03,-221.63 312.06,-217.34"/>
+</g>
+
+<g id="node6" class="node">
+<title>ORDER</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M354.92,-115.36C354.92,-115.36 169.67,-115.36 169.67,-115.36 163.67,-115.36 157.67,-109.36 157.67,-103.36 157.67,-103.36 157.67,-89.68 157.67,-89.68 157.67,-83.68 163.67,-77.68 169.67,-77.68 169.67,-77.68 354.92,-77.68 354.92,-77.68 360.92,-77.68 366.92,-83.68 366.92,-89.68 366.92,-89.68 366.92,-103.36 366.92,-103.36 366.92,-109.36 360.92,-115.36 354.92,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="262.29" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Separate order approval</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>GAP&#45;&gt;ORDER</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M262.29,-154.8C262.29,-145.24 262.29,-134.61 262.29,-125.13"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="264.92,-125.22 262.29,-117.72 259.67,-125.22 264.92,-125.22"/>
+</g>
+
+<g id="node7" class="node">
+<title>REC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M360.59,-37.68C360.59,-37.68 164,-37.68 164,-37.68 158,-37.68 152,-31.68 152,-25.68 152,-25.68 152,-12 152,-12 152,-6 158,0 164,0 164,0 360.59,0 360.59,0 366.59,0 372.59,-6 372.59,-12 372.59,-12 372.59,-25.68 372.59,-25.68 372.59,-31.68 366.59,-37.68 360.59,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="262.29" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Receipt and reconciliation</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>ORDER&#45;&gt;REC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M262.29,-77.2C262.29,-68.34 262.29,-57.52 262.29,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="264.92,-47.72 262.29,-40.22 259.67,-47.72 264.92,-47.72"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+flowchart TD
+L["Active local configuration"] --> C["Scope and reference reconciliation"]
+M["Existing Panorama objects"] --> C
+C --> E["Ordered merge and deduplication"]
+E --> V["Commit / push validation"]
+V --> H["Managed HA pair"]
+H -. "Traffic and sync evidence" .-> V

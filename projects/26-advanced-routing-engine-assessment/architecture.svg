@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="313pt" height="526pt"
+ viewBox="0.00 0.00 313.00 526.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 505.44)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-505.44 292.98,-505.44 292.98,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>INV</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M218.37,-485.28C218.37,-485.28 84.16,-485.28 84.16,-485.28 78.16,-485.28 72.16,-479.28 72.16,-473.28 72.16,-473.28 72.16,-459.6 72.16,-459.6 72.16,-453.6 78.16,-447.6 84.16,-447.6 84.16,-447.6 218.37,-447.6 218.37,-447.6 224.37,-447.6 230.37,-453.6 230.37,-459.6 230.37,-459.6 230.37,-473.28 230.37,-473.28 230.37,-479.28 224.37,-485.28 218.37,-485.28"/>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-461.34" font-family="Arial" font-size="17.00" fill="#18344b">Routing inventory</text>
+</g>
+
+<g id="node2" class="node">
+<title>LAB</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M252.88,-406.6C252.88,-406.6 49.65,-406.6 49.65,-406.6 43.65,-406.6 37.65,-400.6 37.65,-394.6 37.65,-394.6 37.65,-360.52 37.65,-360.52 37.65,-354.52 43.65,-348.52 49.65,-348.52 49.65,-348.52 252.88,-348.52 252.88,-348.52 258.88,-348.52 264.88,-354.52 264.88,-360.52 264.88,-360.52 264.88,-394.6 264.88,-394.6 264.88,-400.6 258.88,-406.6 252.88,-406.6"/>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-382.66" font-family="Arial" font-size="17.00" fill="#18344b">Policy equivalence and lab</text>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">checks</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>INV&#45;&gt;LAB</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M151.27,-447.01C151.27,-438.08 151.27,-427 151.27,-416.37"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="153.89,-416.69 151.27,-409.19 148.64,-416.69 153.89,-416.69"/>
+</g>
+
+<g id="node3" class="node">
+<title>SHIFT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M233.47,-307.52C233.47,-307.52 69.06,-307.52 69.06,-307.52 63.06,-307.52 57.06,-301.52 57.06,-295.52 57.06,-295.52 57.06,-281.84 57.06,-281.84 57.06,-275.84 63.06,-269.84 69.06,-269.84 69.06,-269.84 233.47,-269.84 233.47,-269.84 239.47,-269.84 245.47,-275.84 245.47,-281.84 245.47,-281.84 245.47,-295.52 245.47,-295.52 245.47,-301.52 239.47,-307.52 233.47,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">Traffic&#45;shift readiness</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>LAB&#45;&gt;SHIFT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M151.27,-348.11C151.27,-338.24 151.27,-327.19 151.27,-317.38"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="153.89,-317.54 151.27,-310.04 148.64,-317.54 153.89,-317.54"/>
+</g>
+
+<g id="node4" class="node">
+<title>SITE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M241.03,-228.84C241.03,-228.84 61.5,-228.84 61.5,-228.84 55.5,-228.84 49.5,-222.84 49.5,-216.84 49.5,-216.84 49.5,-203.16 49.5,-203.16 49.5,-197.16 55.5,-191.16 61.5,-191.16 61.5,-191.16 241.03,-191.16 241.03,-191.16 247.03,-191.16 253.03,-197.16 253.03,-203.16 253.03,-203.16 253.03,-216.84 253.03,-216.84 253.03,-222.84 247.03,-228.84 241.03,-228.84"/>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-204.9" font-family="Arial" font-size="17.00" fill="#18344b">First&#45;site migration gate</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>SHIFT&#45;&gt;SITE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M151.27,-269.51C151.27,-260.31 151.27,-248.95 151.27,-238.7"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="153.89,-238.77 151.27,-231.27 148.64,-238.78 153.89,-238.77"/>
+</g>
+
+<g id="node5" class="node">
+<title>VALID</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M229.25,-150.16C229.25,-150.16 73.28,-150.16 73.28,-150.16 67.28,-150.16 61.28,-144.16 61.28,-138.16 61.28,-138.16 61.28,-104.08 61.28,-104.08 61.28,-98.08 67.28,-92.08 73.28,-92.08 73.28,-92.08 229.25,-92.08 229.25,-92.08 235.25,-92.08 241.25,-98.08 241.25,-104.08 241.25,-104.08 241.25,-138.16 241.25,-138.16 241.25,-144.16 235.25,-150.16 229.25,-150.16"/>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-126.22" font-family="Arial" font-size="17.00" fill="#18344b">Routing / application</text>
+<text xml:space="preserve" text-anchor="middle" x="151.27" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">validation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>SITE&#45;&gt;VALID</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M151.27,-190.57C151.27,-181.64 151.27,-170.56 151.27,-159.93"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="153.89,-160.25 151.27,-152.75 148.64,-160.25 153.89,-160.25"/>
+</g>
+
+<g id="node6" class="node">
+<title>NEXT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M140.53,-37.68C140.53,-37.68 12,-37.68 12,-37.68 6,-37.68 0,-31.68 0,-25.68 0,-25.68 0,-12 0,-12 0,-6 6,0 12,0 12,0 140.53,0 140.53,0 146.53,0 152.53,-6 152.53,-12 152.53,-12 152.53,-25.68 152.53,-25.68 152.53,-31.68 146.53,-37.68 140.53,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="76.27" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Next site / estate</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>VALID&#45;&gt;NEXT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M129.97,-91.65C119.16,-77.19 106.11,-59.75 95.59,-45.68"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="97.81,-44.26 91.21,-39.82 93.6,-47.4 97.81,-44.26"/>
+</g>
+
+<g id="node7" class="node">
+<title>BACK</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M260.82,-37.68C260.82,-37.68 193.71,-37.68 193.71,-37.68 187.71,-37.68 181.71,-31.68 181.71,-25.68 181.71,-25.68 181.71,-12 181.71,-12 181.71,-6 187.71,0 193.71,0 193.71,0 260.82,0 260.82,0 266.82,0 272.82,-6 272.82,-12 272.82,-12 272.82,-25.68 272.82,-25.68 272.82,-31.68 266.82,-37.68 260.82,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="227.27" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Rollback</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>VALID&#45;&gt;BACK</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M172.84,-91.65C183.8,-77.19 197.02,-59.75 207.68,-45.68"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="209.69,-47.38 212.13,-39.82 205.5,-44.21 209.69,-47.38"/>
+<text xml:space="preserve" text-anchor="middle" x="227.99" y="-61.28" font-family="Arial" font-size="12.00" fill="#35566f">Failed gate</text>
+</g>
+</g>
+</svg>

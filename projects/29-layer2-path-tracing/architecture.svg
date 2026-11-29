@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="530pt" height="427pt"
+ viewBox="0.00 0.00 530.00 427.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 406.36)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-406.36 509.7,-406.36 509.7,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>IP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M249.19,-386.2C249.19,-386.2 12,-386.2 12,-386.2 6,-386.2 0,-380.2 0,-374.2 0,-374.2 0,-360.52 0,-360.52 0,-354.52 6,-348.52 12,-348.52 12,-348.52 249.19,-348.52 249.19,-348.52 255.19,-348.52 261.19,-354.52 261.19,-360.52 261.19,-360.52 261.19,-374.2 261.19,-374.2 261.19,-380.2 255.19,-386.2 249.19,-386.2"/>
+<text xml:space="preserve" text-anchor="middle" x="130.59" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">Endpoint IP&#45;to&#45;MAC correlation</text>
+</g>
+
+<g id="node2" class="node">
+<title>CORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M213.28,-297.32C213.28,-297.32 47.91,-297.32 47.91,-297.32 41.91,-297.32 35.91,-291.32 35.91,-285.32 35.91,-285.32 35.91,-271.64 35.91,-271.64 35.91,-265.64 41.91,-259.64 47.91,-259.64 47.91,-259.64 213.28,-259.64 213.28,-259.64 219.28,-259.64 225.28,-265.64 225.28,-271.64 225.28,-271.64 225.28,-285.32 225.28,-285.32 225.28,-291.32 219.28,-297.32 213.28,-297.32"/>
+<text xml:space="preserve" text-anchor="middle" x="130.59" y="-273.38" font-family="Arial" font-size="17.00" fill="#18344b">Core forwarding entry</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>IP&#45;&gt;CORE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.59,-347.93C130.59,-336.07 130.59,-320.43 130.59,-307.09"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="133.22,-307.35 130.59,-299.85 127.97,-307.35 133.22,-307.35"/>
+</g>
+
+<g id="node3" class="node">
+<title>AGG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M291.97,-195.04C291.97,-195.04 149.22,-195.04 149.22,-195.04 143.22,-195.04 137.22,-189.04 137.22,-183.04 137.22,-183.04 137.22,-169.36 137.22,-169.36 137.22,-163.36 143.22,-157.36 149.22,-157.36 149.22,-157.36 291.97,-157.36 291.97,-157.36 297.97,-157.36 303.97,-163.36 303.97,-169.36 303.97,-169.36 303.97,-183.04 303.97,-183.04 303.97,-189.04 297.97,-195.04 291.97,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="220.59" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Aggregation uplink</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>CORE&#45;&gt;AGG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M146.8,-259.08C163.02,-240.67 185.59,-215.04 185.59,-215.04 185.59,-215.04 190.89,-209.32 197.35,-202.33"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="199,-204.41 202.17,-197.12 195.15,-200.84 199,-204.41"/>
+</g>
+
+<g id="node4" class="node">
+<title>TOR</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M381.32,-116.36C381.32,-116.36 199.87,-116.36 199.87,-116.36 193.87,-116.36 187.87,-110.36 187.87,-104.36 187.87,-104.36 187.87,-90.68 187.87,-90.68 187.87,-84.68 193.87,-78.68 199.87,-78.68 199.87,-78.68 381.32,-78.68 381.32,-78.68 387.32,-78.68 393.32,-84.68 393.32,-90.68 393.32,-90.68 393.32,-104.36 393.32,-104.36 393.32,-110.36 387.32,-116.36 381.32,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="290.59" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Top&#45;of&#45;rack host bundle</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>AGG&#45;&gt;TOR</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M237.18,-157.03C246.27,-147.07 257.67,-134.58 267.61,-123.7"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="269.44,-125.59 272.56,-118.28 265.56,-122.05 269.44,-125.59"/>
+</g>
+
+<g id="node5" class="node">
+<title>HOST</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M354.86,-37.68C354.86,-37.68 226.33,-37.68 226.33,-37.68 220.33,-37.68 214.33,-31.68 214.33,-25.68 214.33,-25.68 214.33,-12 214.33,-12 214.33,-6 220.33,0 226.33,0 226.33,0 354.86,0 354.86,0 360.86,0 366.86,-6 366.86,-12 366.86,-12 366.86,-25.68 366.86,-25.68 366.86,-31.68 360.86,-37.68 354.86,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="290.59" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">ESXi uplink / VM</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>TOR&#45;&gt;HOST</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M290.59,-78.35C290.59,-69.15 290.59,-57.79 290.59,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="293.22,-47.61 290.59,-40.11 287.97,-47.62 293.22,-47.61"/>
+</g>
+
+<g id="node6" class="node">
+<title>VLAN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M456.58,-307.52C456.58,-307.52 266.61,-307.52 266.61,-307.52 260.61,-307.52 254.61,-301.52 254.61,-295.52 254.61,-295.52 254.61,-261.44 254.61,-261.44 254.61,-255.44 260.61,-249.44 266.61,-249.44 266.61,-249.44 456.58,-249.44 456.58,-249.44 462.58,-249.44 468.58,-255.44 468.58,-261.44 468.58,-261.44 468.58,-295.52 468.58,-295.52 468.58,-301.52 462.58,-307.52 456.58,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="361.59" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">VLAN and effective trunk</text>
+<text xml:space="preserve" text-anchor="middle" x="361.59" y="-263.18" font-family="Arial" font-size="17.00" fill="#18344b">membership</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>VLAN&#45;&gt;AGG</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M277.31,-248.84C247.03,-238.55 220.2,-229.44 220.2,-229.44 220.2,-229.44 220.2,-215.04 220.2,-215.04 220.2,-215.04 220.25,-210.64 220.31,-204.83"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="222.93,-205.17 220.38,-197.64 217.68,-205.12 222.93,-205.17"/>
+<text xml:space="preserve" text-anchor="middle" x="279.9" y="-218.64" font-family="Arial" font-size="12.00" fill="#35566f">Cross&#45;check each hop</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>VLAN&#45;&gt;TOR</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M352.87,-248.82C347.88,-232.4 342.59,-215.04 342.59,-215.04 342.59,-215.04 318.59,-157.36 318.59,-157.36 318.59,-157.36 310.71,-140.79 303.31,-125.24"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="305.74,-124.24 300.15,-118.59 301,-126.49 305.74,-124.24"/>
+<text xml:space="preserve" text-anchor="middle" x="411.84" y="-172.6" font-family="Arial" font-size="12.00" fill="#35566f">Cross&#45;check host attachment</text>
+</g>
+</g>
+</svg>

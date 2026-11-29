@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="573pt" height="487pt"
+ viewBox="0.00 0.00 573.00 487.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 466.64)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-466.64 552.86,-466.64 552.86,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>LEG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M231.24,-446.48C231.24,-446.48 12,-446.48 12,-446.48 6,-446.48 0,-440.48 0,-434.48 0,-434.48 0,-420.8 0,-420.8 0,-414.8 6,-408.8 12,-408.8 12,-408.8 231.24,-408.8 231.24,-408.8 237.24,-408.8 243.24,-414.8 243.24,-420.8 243.24,-420.8 243.24,-434.48 243.24,-434.48 243.24,-440.48 237.24,-446.48 231.24,-446.48"/>
+<text xml:space="preserve" text-anchor="middle" x="121.62" y="-422.54" font-family="Arial" font-size="17.00" fill="#18344b">Legacy policy / NAT / routing</text>
+</g>
+
+<g id="node2" class="node">
+<title>REVIEW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M229.84,-368.8C229.84,-368.8 13.4,-368.8 13.4,-368.8 7.4,-368.8 1.4,-362.8 1.4,-356.8 1.4,-356.8 1.4,-343.12 1.4,-343.12 1.4,-337.12 7.4,-331.12 13.4,-331.12 13.4,-331.12 229.84,-331.12 229.84,-331.12 235.84,-331.12 241.84,-337.12 241.84,-343.12 241.84,-343.12 241.84,-356.8 241.84,-356.8 241.84,-362.8 235.84,-368.8 229.84,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="121.62" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Use and dependency review</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>LEG&#45;&gt;REVIEW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M121.62,-408.32C121.62,-399.46 121.62,-388.64 121.62,-378.79"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="124.25,-378.84 121.62,-371.34 119,-378.84 124.25,-378.84"/>
+</g>
+
+<g id="node3" class="node">
+<title>VAR</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M373.14,-291.12C373.14,-291.12 150.1,-291.12 150.1,-291.12 144.1,-291.12 138.1,-285.12 138.1,-279.12 138.1,-279.12 138.1,-245.04 138.1,-245.04 138.1,-239.04 144.1,-233.04 150.1,-233.04 150.1,-233.04 373.14,-233.04 373.14,-233.04 379.14,-233.04 385.14,-239.04 385.14,-245.04 385.14,-245.04 385.14,-279.12 385.14,-279.12 385.14,-285.12 379.14,-291.12 373.14,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="261.62" y="-267.18" font-family="Arial" font-size="17.00" fill="#18344b">Site metavariables and policy</text>
+<text xml:space="preserve" text-anchor="middle" x="261.62" y="-246.78" font-family="Arial" font-size="17.00" fill="#18344b">package</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>REVIEW&#45;&gt;VAR</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M151.65,-330.54C167.82,-320.62 188.27,-308.07 207.14,-296.5"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="208.41,-298.8 213.43,-292.64 205.67,-294.33 208.41,-298.8"/>
+</g>
+
+<g id="node5" class="node">
+<title>FG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M328.71,-193.04C328.71,-193.04 194.53,-193.04 194.53,-193.04 188.53,-193.04 182.53,-187.04 182.53,-181.04 182.53,-181.04 182.53,-167.36 182.53,-167.36 182.53,-161.36 188.53,-155.36 194.53,-155.36 194.53,-155.36 328.71,-155.36 328.71,-155.36 334.71,-155.36 340.71,-161.36 340.71,-167.36 340.71,-167.36 340.71,-181.04 340.71,-181.04 340.71,-187.04 334.71,-193.04 328.71,-193.04"/>
+<text xml:space="preserve" text-anchor="middle" x="261.62" y="-169.1" font-family="Arial" font-size="17.00" fill="#18344b">FortiGate HA pair</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>VAR&#45;&gt;FG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M261.62,-232.48C261.62,-222.92 261.62,-212.29 261.62,-202.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="264.25,-202.9 261.62,-195.4 259,-202.9 264.25,-202.9"/>
+</g>
+
+<g id="node4" class="node">
+<title>TPL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M520.7,-368.8C520.7,-368.8 282.55,-368.8 282.55,-368.8 276.55,-368.8 270.55,-362.8 270.55,-356.8 270.55,-356.8 270.55,-343.12 270.55,-343.12 270.55,-337.12 276.55,-331.12 282.55,-331.12 282.55,-331.12 520.7,-331.12 520.7,-331.12 526.7,-331.12 532.7,-337.12 532.7,-343.12 532.7,-343.12 532.7,-356.8 532.7,-356.8 532.7,-362.8 526.7,-368.8 520.7,-368.8"/>
+<text xml:space="preserve" text-anchor="middle" x="401.62" y="-344.86" font-family="Arial" font-size="17.00" fill="#18344b">Ordered provisioning templates</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>TPL&#45;&gt;VAR</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M371.59,-330.54C355.42,-320.62 334.97,-308.07 316.11,-296.5"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="317.58,-294.33 309.81,-292.64 314.83,-298.8 317.58,-294.33"/>
+</g>
+
+<g id="node6" class="node">
+<title>CORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M215.86,-115.36C215.86,-115.36 69.39,-115.36 69.39,-115.36 63.39,-115.36 57.39,-109.36 57.39,-103.36 57.39,-103.36 57.39,-89.68 57.39,-89.68 57.39,-83.68 63.39,-77.68 69.39,-77.68 69.39,-77.68 215.86,-77.68 215.86,-77.68 221.86,-77.68 227.86,-83.68 227.86,-89.68 227.86,-89.68 227.86,-103.36 227.86,-103.36 227.86,-109.36 221.86,-115.36 215.86,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="142.62" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Existing Cisco core</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>FG&#45;&gt;CORE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M232.81,-154.88C216.71,-144.64 196.47,-131.77 179.25,-120.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="180.97,-118.8 173.24,-116.99 178.16,-123.23 180.97,-118.8"/>
+</g>
+
+<g id="node7" class="node">
+<title>VPN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M492.6,-115.36C492.6,-115.36 268.64,-115.36 268.64,-115.36 262.64,-115.36 256.64,-109.36 256.64,-103.36 256.64,-103.36 256.64,-89.68 256.64,-89.68 256.64,-83.68 262.64,-77.68 268.64,-77.68 268.64,-77.68 492.6,-77.68 492.6,-77.68 498.6,-77.68 504.6,-83.68 504.6,-89.68 504.6,-89.68 504.6,-103.36 504.6,-103.36 504.6,-109.36 498.6,-115.36 492.6,-115.36"/>
+<text xml:space="preserve" text-anchor="middle" x="380.62" y="-91.42" font-family="Arial" font-size="17.00" fill="#18344b">Two underlays / four overlays</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>FG&#45;&gt;VPN</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M290.43,-154.88C306.53,-144.64 326.77,-131.77 343.99,-120.81"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="345.09,-123.23 350.01,-116.99 342.27,-118.8 345.09,-123.23"/>
+</g>
+
+<g id="node8" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M224.39,-37.68C224.39,-37.68 60.86,-37.68 60.86,-37.68 54.86,-37.68 48.86,-31.68 48.86,-25.68 48.86,-25.68 48.86,-12 48.86,-12 48.86,-6 54.86,0 60.86,0 60.86,0 224.39,0 224.39,0 230.39,0 236.39,-6 236.39,-12 236.39,-12 236.39,-25.68 236.39,-25.68 236.39,-31.68 230.39,-37.68 224.39,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="142.62" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Regional applications</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>CORE&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M142.62,-77.2C142.62,-68.34 142.62,-57.52 142.62,-47.67"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="145.25,-47.72 142.62,-40.22 140,-47.72 145.25,-47.72"/>
+</g>
+</g>
+</svg>

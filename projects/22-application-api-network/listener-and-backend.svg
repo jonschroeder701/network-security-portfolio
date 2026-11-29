@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="549pt" height="505pt"
+ viewBox="0.00 0.00 549.00 505.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 485.04)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-485.04 529.23,-485.04 529.23,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>CLIENT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M255.84,-464.88C255.84,-464.88 12,-464.88 12,-464.88 6,-464.88 0,-458.88 0,-452.88 0,-452.88 0,-439.2 0,-439.2 0,-433.2 6,-427.2 12,-427.2 12,-427.2 255.84,-427.2 255.84,-427.2 261.84,-427.2 267.84,-433.2 267.84,-439.2 267.84,-439.2 267.84,-452.88 267.84,-452.88 267.84,-458.88 261.84,-464.88 255.84,-464.88"/>
+<text xml:space="preserve" text-anchor="middle" x="133.92" y="-440.94" font-family="Arial" font-size="17.00" fill="#18344b">Approved webhook or API client</text>
+</g>
+
+<g id="node2" class="node">
+<title>DNS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M210.94,-386.2C210.94,-386.2 56.9,-386.2 56.9,-386.2 50.9,-386.2 44.9,-380.2 44.9,-374.2 44.9,-374.2 44.9,-360.52 44.9,-360.52 44.9,-354.52 50.9,-348.52 56.9,-348.52 56.9,-348.52 210.94,-348.52 210.94,-348.52 216.94,-348.52 222.94,-354.52 222.94,-360.52 222.94,-360.52 222.94,-374.2 222.94,-374.2 222.94,-380.2 216.94,-386.2 210.94,-386.2"/>
+<text xml:space="preserve" text-anchor="middle" x="133.92" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">Public service name</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>CLIENT&#45;&gt;DNS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M133.92,-426.87C133.92,-417.67 133.92,-406.31 133.92,-396.06"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="136.54,-396.13 133.92,-388.63 131.29,-396.14 136.54,-396.13"/>
+</g>
+
+<g id="node3" class="node">
+<title>VIP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M222.74,-307.52C222.74,-307.52 45.1,-307.52 45.1,-307.52 39.1,-307.52 33.1,-301.52 33.1,-295.52 33.1,-295.52 33.1,-261.44 33.1,-261.44 33.1,-255.44 39.1,-249.44 45.1,-249.44 45.1,-249.44 222.74,-249.44 222.74,-249.44 228.74,-249.44 234.74,-255.44 234.74,-261.44 234.74,-261.44 234.74,-295.52 234.74,-295.52 234.74,-301.52 228.74,-307.52 222.74,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="133.92" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">F5 client&#45;facing HTTPS</text>
+<text xml:space="preserve" text-anchor="middle" x="133.92" y="-263.18" font-family="Arial" font-size="17.00" fill="#18344b">listener</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>DNS&#45;&gt;VIP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M133.92,-347.93C133.92,-339 133.92,-327.92 133.92,-317.29"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="136.54,-317.61 133.92,-310.11 131.29,-317.61 136.54,-317.61"/>
+</g>
+
+<g id="node4" class="node">
+<title>WAF</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M399.2,-195.04C399.2,-195.04 184.64,-195.04 184.64,-195.04 178.64,-195.04 172.64,-189.04 172.64,-183.04 172.64,-183.04 172.64,-169.36 172.64,-169.36 172.64,-163.36 178.64,-157.36 184.64,-157.36 184.64,-157.36 399.2,-157.36 399.2,-157.36 405.2,-157.36 411.2,-163.36 411.2,-169.36 411.2,-169.36 411.2,-183.04 411.2,-183.04 411.2,-189.04 405.2,-195.04 399.2,-195.04"/>
+<text xml:space="preserve" text-anchor="middle" x="291.92" y="-171.1" font-family="Arial" font-size="17.00" fill="#18344b">Request and URI evaluation</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>VIP&#45;&gt;WAF</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M178.77,-249.01C202.93,-233.68 232.36,-215 255.15,-200.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="256.33,-202.9 261.26,-196.66 253.52,-198.46 256.33,-202.9"/>
+</g>
+
+<g id="node5" class="node">
+<title>KONG</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M376.99,-116.36C376.99,-116.36 206.85,-116.36 206.85,-116.36 200.85,-116.36 194.85,-110.36 194.85,-104.36 194.85,-104.36 194.85,-90.68 194.85,-90.68 194.85,-84.68 200.85,-78.68 206.85,-78.68 206.85,-78.68 376.99,-78.68 376.99,-78.68 382.99,-78.68 388.99,-84.68 388.99,-90.68 388.99,-90.68 388.99,-104.36 388.99,-104.36 388.99,-110.36 382.99,-116.36 376.99,-116.36"/>
+<text xml:space="preserve" text-anchor="middle" x="291.92" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">Kong backend listener</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>WAF&#45;&gt;KONG</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M291.92,-157.03C291.92,-147.83 291.92,-136.47 291.92,-126.22"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="294.54,-126.29 291.92,-118.79 289.29,-126.3 294.54,-126.29"/>
+</g>
+
+<g id="node6" class="node">
+<title>BC</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M260.18,-37.68C260.18,-37.68 97.66,-37.68 97.66,-37.68 91.66,-37.68 85.66,-31.68 85.66,-25.68 85.66,-25.68 85.66,-12 85.66,-12 85.66,-6 91.66,0 97.66,0 97.66,0 260.18,0 260.18,0 266.18,0 272.18,-6 272.18,-12 272.18,-12 272.18,-25.68 272.18,-25.68 272.18,-31.68 266.18,-37.68 260.18,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="178.92" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Business&#45;system API</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>KONG&#45;&gt;BC</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M264.85,-78.15C249.59,-67.8 230.35,-54.74 213.95,-43.61"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="215.46,-41.47 207.78,-39.43 212.52,-45.81 215.46,-41.47"/>
+</g>
+
+<g id="node7" class="node">
+<title>CLOUD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M497.07,-37.68C497.07,-37.68 312.77,-37.68 312.77,-37.68 306.77,-37.68 300.77,-31.68 300.77,-25.68 300.77,-25.68 300.77,-12 300.77,-12 300.77,-6 306.77,0 312.77,0 312.77,0 497.07,0 497.07,0 503.07,0 509.07,-6 509.07,-12 509.07,-12 509.07,-25.68 509.07,-25.68 509.07,-31.68 503.07,-37.68 497.07,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="404.92" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">SaaS workflow endpoint</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>KONG&#45;&gt;CLOUD</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M318.99,-78.15C334.25,-67.8 353.49,-54.74 369.89,-43.61"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="371.32,-45.81 376.05,-39.43 368.37,-41.47 371.32,-45.81"/>
+</g>
+
+<g id="node8" class="node">
+<title>REQ</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M446.44,-307.52C446.44,-307.52 275.4,-307.52 275.4,-307.52 269.4,-307.52 263.4,-301.52 263.4,-295.52 263.4,-295.52 263.4,-261.44 263.4,-261.44 263.4,-255.44 269.4,-249.44 275.4,-249.44 275.4,-249.44 446.44,-249.44 446.44,-249.44 452.44,-249.44 458.44,-255.44 458.44,-261.44 458.44,-261.44 458.44,-295.52 458.44,-295.52 458.44,-301.52 452.44,-307.52 446.44,-307.52"/>
+<text xml:space="preserve" text-anchor="middle" x="360.92" y="-283.58" font-family="Arial" font-size="17.00" fill="#18344b">Application URI&#45;match</text>
+<text xml:space="preserve" text-anchor="middle" x="360.92" y="-263.18" font-family="Arial" font-size="17.00" fill="#18344b">requirement</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>REQ&#45;&gt;WAF</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M341.33,-249.01C331.38,-234.55 319.38,-217.11 309.7,-203.04"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="312.11,-201.92 305.7,-197.23 307.79,-204.9 312.11,-201.92"/>
+<text xml:space="preserve" text-anchor="middle" x="410.81" y="-218.64" font-family="Arial" font-size="12.00" fill="#35566f">Required before routing change</text>
+</g>
+</g>
+</svg>

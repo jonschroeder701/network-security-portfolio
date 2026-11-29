@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"L" [label="Active local configuration"];
+"C" [label="Scope and reference\nreconciliation"];
+"M" [label="Existing Panorama objects"];
+"E" [label="Ordered merge and\ndeduplication"];
+"V" [label="Commit / push validation"];
+"H" [label="Managed HA pair"];
+"L" -> "C" [label="",style=solid,color="#47749a"];
+"M" -> "C" [label="",style=solid,color="#47749a"];
+"C" -> "E" [label="",style=solid,color="#47749a"];
+"E" -> "V" [label="",style=solid,color="#47749a"];
+"V" -> "H" [label="",style=solid,color="#47749a"];
+"H" -> "V" [label="Traffic and sync evidence",style=dashed,color="#a66b16"];
+}

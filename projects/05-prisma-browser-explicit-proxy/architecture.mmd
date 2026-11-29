@@ -1,0 +1,8 @@
+flowchart TD
+U["Off-network browser"] --> PAC["PAC and browser policy"]
+PAC --> EP["Explicit Proxy"]
+EP --> DNS["Internal DNS forwarding"]
+EP --> SC["Service connection and routing"]
+SC --> FW["Downstream security policy"]
+FW --> APP["Internal application"]
+ID["Identity groups"] -. "Entitlements" .-> PAC

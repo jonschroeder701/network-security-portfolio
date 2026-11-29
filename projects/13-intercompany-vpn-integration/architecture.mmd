@@ -1,0 +1,6 @@
+flowchart TD
+REMOTE["Partner routing domain"] --> VPN["Temporary IPsec peers"]
+VPN --> CORE["Local core / DCI"]
+CORE --> RED["Scoped redistribution"]
+RED --> BR["Branch paths"]
+CORE -. "Later phase" .-> NEW["Direct hosted-workload interconnect"]

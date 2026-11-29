@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="552pt" height="491pt"
+ viewBox="0.00 0.00 552.00 491.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 470.56)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-470.56 531.41,-470.56 531.41,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>RESIZE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M226.5,-440.2C226.5,-440.2 33.75,-440.2 33.75,-440.2 27.75,-440.2 21.75,-434.2 21.75,-428.2 21.75,-428.2 21.75,-414.52 21.75,-414.52 21.75,-408.52 27.75,-402.52 33.75,-402.52 33.75,-402.52 226.5,-402.52 226.5,-402.52 232.5,-402.52 238.5,-408.52 238.5,-414.52 238.5,-414.52 238.5,-428.2 238.5,-428.2 238.5,-434.2 232.5,-440.2 226.5,-440.2"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-416.26" font-family="Arial" font-size="17.00" fill="#18344b">Failed system&#45;disk resize</text>
+</g>
+
+<g id="node2" class="node">
+<title>RESTORE</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M223.68,-352.32C223.68,-352.32 36.57,-352.32 36.57,-352.32 30.57,-352.32 24.57,-346.32 24.57,-340.32 24.57,-340.32 24.57,-306.24 24.57,-306.24 24.57,-300.24 30.57,-294.24 36.57,-294.24 36.57,-294.24 223.68,-294.24 223.68,-294.24 229.68,-294.24 235.68,-300.24 235.68,-306.24 235.68,-306.24 235.68,-340.32 235.68,-340.32 235.68,-346.32 229.68,-352.32 223.68,-352.32"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-328.38" font-family="Arial" font-size="17.00" fill="#18344b">Restore prior VMDK and</text>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-307.98" font-family="Arial" font-size="17.00" fill="#18344b">synchronize</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>RESIZE&#45;&gt;RESTORE</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.13,-402.29C130.13,-390.98 130.13,-375.99 130.13,-362.17"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.75,-362.31 130.13,-354.81 127.5,-362.31 132.75,-362.31"/>
+</g>
+
+<g id="node3" class="node">
+<title>DISKS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M248.25,-254.24C248.25,-254.24 12,-254.24 12,-254.24 6,-254.24 0,-248.24 0,-242.24 0,-242.24 0,-208.16 0,-208.16 0,-202.16 6,-196.16 12,-196.16 12,-196.16 248.25,-196.16 248.25,-196.16 254.25,-196.16 260.25,-202.16 260.25,-208.16 260.25,-208.16 260.25,-242.24 260.25,-242.24 260.25,-248.24 254.25,-254.24 248.25,-254.24"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-230.3" font-family="Arial" font-size="17.00" fill="#18344b">224 GB system plus eight 2 TB</text>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-209.9" font-family="Arial" font-size="17.00" fill="#18344b">log disks</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>RESTORE&#45;&gt;DISKS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.13,-293.71C130.13,-284.41 130.13,-273.93 130.13,-264.05"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.75,-264.29 130.13,-256.79 127.5,-264.29 132.75,-264.29"/>
+</g>
+
+<g id="node4" class="node">
+<title>HEALTH</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M233.64,-156.16C233.64,-156.16 44.61,-156.16 44.61,-156.16 38.61,-156.16 32.61,-150.16 32.61,-144.16 32.61,-144.16 32.61,-110.08 32.61,-110.08 32.61,-104.08 38.61,-98.08 44.61,-98.08 44.61,-98.08 233.64,-98.08 233.64,-98.08 239.64,-98.08 245.64,-104.08 245.64,-110.08 245.64,-110.08 245.64,-144.16 245.64,-144.16 245.64,-150.16 239.64,-156.16 233.64,-156.16"/>
+<text xml:space="preserve" text-anchor="middle" x="139.13" y="-132.22" font-family="Arial" font-size="17.00" fill="#18344b">Collector connection and</text>
+<text xml:space="preserve" text-anchor="middle" x="139.13" y="-111.82" font-family="Arial" font-size="17.00" fill="#18344b">health restored</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>DISKS&#45;&gt;HEALTH</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M132.8,-195.63C133.67,-186.33 134.65,-175.85 135.58,-165.97"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="138.17,-166.41 136.26,-158.7 132.95,-165.92 138.17,-166.41"/>
+</g>
+
+<g id="node9" class="node">
+<title>LOSS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M378.94,-58.08C378.94,-58.08 149.31,-58.08 149.31,-58.08 143.31,-58.08 137.31,-52.08 137.31,-46.08 137.31,-46.08 137.31,-12 137.31,-12 137.31,-6 143.31,0 149.31,0 149.31,0 378.94,0 378.94,0 384.94,0 390.94,-6 390.94,-12 390.94,-12 390.94,-46.08 390.94,-46.08 390.94,-52.08 384.94,-58.08 378.94,-58.08"/>
+<text xml:space="preserve" text-anchor="middle" x="264.13" y="-34.14" font-family="Arial" font-size="17.00" fill="#18344b">Separate TCP forwarding&#45;loss</text>
+<text xml:space="preserve" text-anchor="middle" x="264.13" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">investigation</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>HEALTH&#45;&gt;LOSS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M176.29,-97.55C189.9,-87.1 205.43,-75.16 219.61,-64.26"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="220.98,-66.51 225.33,-59.86 217.78,-62.35 220.98,-66.51"/>
+</g>
+
+<g id="node5" class="node">
+<title>PLUGIN</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M499.25,-450.4C499.25,-450.4 297,-450.4 297,-450.4 291,-450.4 285,-444.4 285,-438.4 285,-438.4 285,-404.32 285,-404.32 285,-398.32 291,-392.32 297,-392.32 297,-392.32 499.25,-392.32 499.25,-392.32 505.25,-392.32 511.25,-398.32 511.25,-404.32 511.25,-404.32 511.25,-438.4 511.25,-438.4 511.25,-444.4 505.25,-450.4 499.25,-450.4"/>
+<text xml:space="preserve" text-anchor="middle" x="398.13" y="-426.46" font-family="Arial" font-size="17.00" fill="#18344b">Plugin downgrade: commit</text>
+<text xml:space="preserve" text-anchor="middle" x="398.13" y="-406.06" font-family="Arial" font-size="17.00" fill="#18344b">failure</text>
+</g>
+
+<g id="node6" class="node">
+<title>REVERT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M483.66,-342.12C483.66,-342.12 312.59,-342.12 312.59,-342.12 306.59,-342.12 300.59,-336.12 300.59,-330.12 300.59,-330.12 300.59,-316.44 300.59,-316.44 300.59,-310.44 306.59,-304.44 312.59,-304.44 312.59,-304.44 483.66,-304.44 483.66,-304.44 489.66,-304.44 495.66,-310.44 495.66,-316.44 495.66,-316.44 495.66,-330.12 495.66,-330.12 495.66,-336.12 489.66,-342.12 483.66,-342.12"/>
+<text xml:space="preserve" text-anchor="middle" x="398.13" y="-318.18" font-family="Arial" font-size="17.00" fill="#18344b">Restore plugin version</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>PLUGIN&#45;&gt;REVERT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M398.13,-391.79C398.13,-379.22 398.13,-364.51 398.13,-352.03"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="400.75,-352.06 398.13,-344.56 395.5,-352.06 400.75,-352.06"/>
+</g>
+
+<g id="node7" class="node">
+<title>ENDPOINT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M495.45,-254.24C495.45,-254.24 300.81,-254.24 300.81,-254.24 294.81,-254.24 288.81,-248.24 288.81,-242.24 288.81,-242.24 288.81,-208.16 288.81,-208.16 288.81,-202.16 294.81,-196.16 300.81,-196.16 300.81,-196.16 495.45,-196.16 495.45,-196.16 501.45,-196.16 507.45,-202.16 507.45,-208.16 507.45,-208.16 507.45,-242.24 507.45,-242.24 507.45,-248.24 501.45,-254.24 495.45,-254.24"/>
+<text xml:space="preserve" text-anchor="middle" x="398.13" y="-230.3" font-family="Arial" font-size="17.00" fill="#18344b">Correct commercial cloud</text>
+<text xml:space="preserve" text-anchor="middle" x="398.13" y="-209.9" font-family="Arial" font-size="17.00" fill="#18344b">endpoint</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>REVERT&#45;&gt;ENDPOINT</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M398.13,-304.21C398.13,-292.9 398.13,-277.91 398.13,-264.09"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="400.75,-264.23 398.13,-256.73 395.5,-264.23 400.75,-264.23"/>
+</g>
+
+<g id="node8" class="node">
+<title>CLOUD</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M495.18,-145.96C495.18,-145.96 291.07,-145.96 291.07,-145.96 285.07,-145.96 279.07,-139.96 279.07,-133.96 279.07,-133.96 279.07,-120.28 279.07,-120.28 279.07,-114.28 285.07,-108.28 291.07,-108.28 291.07,-108.28 495.18,-108.28 495.18,-108.28 501.18,-108.28 507.18,-114.28 507.18,-120.28 507.18,-120.28 507.18,-133.96 507.18,-133.96 507.18,-139.96 501.18,-145.96 495.18,-145.96"/>
+<text xml:space="preserve" text-anchor="middle" x="393.13" y="-122.02" font-family="Arial" font-size="17.00" fill="#18344b">Cloud log visibility restored</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>ENDPOINT&#45;&gt;CLOUD</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M396.64,-195.63C395.98,-183.06 395.22,-168.35 394.57,-155.87"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="397.19,-155.75 394.18,-148.4 391.95,-156.02 397.19,-155.75"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>CLOUD&#45;&gt;LOSS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M368.56,-107.82C352.03,-95.51 329.73,-78.9 309.98,-64.2"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="311.72,-62.21 304.14,-59.84 308.58,-66.42 311.72,-62.21"/>
+</g>
+</g>
+</svg>

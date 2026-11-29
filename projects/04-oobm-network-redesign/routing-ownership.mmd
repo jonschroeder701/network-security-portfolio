@@ -1,0 +1,8 @@
+flowchart TD
+GW["Existing management gateways"] --> FG["FortiGate HA: new gateway owner"]
+FG -->|"Dedicated transit VLAN"| L2["Nexus OOBM vPC pair: Layer 2 transit"]
+L2 --> D1["DCI peer A: transit SVI"]
+L2 --> D2["DCI peer B: transit SVI"]
+D1 --> NET["Corporate routing domain"]
+D2 --> NET
+FILTER["Reviewed prefix export and active routes"] -. "Controls advertisement" .-> FG

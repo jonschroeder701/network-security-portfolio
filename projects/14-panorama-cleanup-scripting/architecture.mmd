@@ -1,0 +1,8 @@
+flowchart TD
+LOCAL["Effective configuration"] --> EXP["Expedition reconciliation"]
+EXP --> DEF["Definitions and groups"]
+DEF --> RULE["Profiles and rulebases"]
+RULE --> SCOPE["Shared and all device groups"]
+SCOPE --> VALID["Preview / commit / push"]
+VALID --> REVIEW["Traffic-guided rule review"]
+REVIEW -. "Recurring governance" .-> EXP

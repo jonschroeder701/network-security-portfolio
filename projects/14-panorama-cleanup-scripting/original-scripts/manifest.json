@@ -1,0 +1,34 @@
+{
+  "total_commands": 1008,
+  "files": [
+    {
+      "file": "vpn-scope.cli.txt",
+      "commands": 56,
+      "modes": {
+        "replace": 12,
+        "merge": 44
+      },
+      "origin": "sanitized user-confirmed original command transcription"
+    },
+    {
+      "file": "manager-a.cli.txt",
+      "commands": 476,
+      "modes": {
+        "replace": 102,
+        "merge": 374
+      },
+      "origin": "sanitized user-confirmed original command transcription"
+    },
+    {
+      "file": "manager-b.cli.txt",
+      "commands": 476,
+      "modes": {
+        "replace": 102,
+        "merge": 374
+      },
+      "origin": "sanitized user-confirmed original command transcription"
+    }
+  ],
+  "transformation": "Named XPath entries and source filenames are replaced consistently; typographic quotation marks are normalized to ASCII. localhost.localdomain is the standard XML device entry. Command order, category paths and merge/replace modes are preserved.",
+  "execution": "Not executed. Source XML exports are deliberately excluded."
+}

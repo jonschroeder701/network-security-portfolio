@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"ACCESS" [label="Administrative or VPN access"];
+"TRUST" [label="Certificate / SAML trust"];
+"AAA" [label="AAA and permitted role"];
+"DNS" [label="DNS / directory dependencies"];
+"TEST" [label="Path and privilege acceptance"];
+"REF" [label="Object reference review"];
+"ACCESS" -> "TRUST" [label="",style=solid,color="#47749a"];
+"ACCESS" -> "AAA" [label="",style=solid,color="#47749a"];
+"TRUST" -> "DNS" [label="",style=solid,color="#47749a"];
+"AAA" -> "DNS" [label="",style=solid,color="#47749a"];
+"DNS" -> "TEST" [label="",style=solid,color="#47749a"];
+"REF" -> "TRUST" [label="",style=solid,color="#47749a"];
+}

@@ -1,0 +1,7 @@
+flowchart TD
+FAIL["Observed failure"] --> DNS["DNS and request correctness"]
+DNS --> PATH["Forward / return path"]
+PATH --> POLICY["Policy and security inspection"]
+POLICY --> TCP["Listener / TCP / TLS"]
+TCP --> APP["Authentication / business operation"]
+APP --> OUT["Scoped outcome or owner handoff"]

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="572pt" height="584pt"
+ viewBox="0.00 0.00 572.00 584.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 563.72)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-563.72 551.43,-563.72 551.43,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>CLIENT</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M414.79,-543.56C414.79,-543.56 265.47,-543.56 265.47,-543.56 259.47,-543.56 253.47,-537.56 253.47,-531.56 253.47,-531.56 253.47,-517.88 253.47,-517.88 253.47,-511.88 259.47,-505.88 265.47,-505.88 265.47,-505.88 414.79,-505.88 414.79,-505.88 420.79,-505.88 426.79,-511.88 426.79,-517.88 426.79,-517.88 426.79,-531.56 426.79,-531.56 426.79,-537.56 420.79,-543.56 414.79,-543.56"/>
+<text xml:space="preserve" text-anchor="middle" x="340.13" y="-519.62" font-family="Arial" font-size="17.00" fill="#18344b">GlobalProtect client</text>
+</g>
+
+<g id="node2" class="node">
+<title>TLS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M436.52,-464.88C436.52,-464.88 243.74,-464.88 243.74,-464.88 237.74,-464.88 231.74,-458.88 231.74,-452.88 231.74,-452.88 231.74,-439.2 231.74,-439.2 231.74,-433.2 237.74,-427.2 243.74,-427.2 243.74,-427.2 436.52,-427.2 436.52,-427.2 442.52,-427.2 448.52,-433.2 448.52,-439.2 448.52,-439.2 448.52,-452.88 448.52,-452.88 448.52,-458.88 442.52,-464.88 436.52,-464.88"/>
+<text xml:space="preserve" text-anchor="middle" x="340.13" y="-440.94" font-family="Arial" font-size="17.00" fill="#18344b">Portal TLS and certificate</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>CLIENT&#45;&gt;TLS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M340.13,-505.55C340.13,-496.35 340.13,-484.99 340.13,-474.74"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="342.75,-474.81 340.13,-467.31 337.5,-474.82 342.75,-474.81"/>
+</g>
+
+<g id="node3" class="node">
+<title>IDP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M447.41,-386.2C447.41,-386.2 232.85,-386.2 232.85,-386.2 226.85,-386.2 220.85,-380.2 220.85,-374.2 220.85,-374.2 220.85,-360.52 220.85,-360.52 220.85,-354.52 226.85,-348.52 232.85,-348.52 232.85,-348.52 447.41,-348.52 447.41,-348.52 453.41,-348.52 459.41,-354.52 459.41,-360.52 459.41,-360.52 459.41,-374.2 459.41,-374.2 459.41,-380.2 453.41,-386.2 447.41,-386.2"/>
+<text xml:space="preserve" text-anchor="middle" x="340.13" y="-362.26" font-family="Arial" font-size="17.00" fill="#18344b">Tenant and SAML metadata</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>TLS&#45;&gt;IDP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M340.13,-426.87C340.13,-417.67 340.13,-406.31 340.13,-396.06"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="342.75,-396.13 340.13,-388.63 337.5,-396.14 342.75,-396.13"/>
+</g>
+
+<g id="node4" class="node">
+<title>ACS</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M248.26,-294.12C248.26,-294.12 12,-294.12 12,-294.12 6,-294.12 0,-288.12 0,-282.12 0,-282.12 0,-268.44 0,-268.44 0,-262.44 6,-256.44 12,-256.44 12,-256.44 248.26,-256.44 248.26,-256.44 254.26,-256.44 260.26,-262.44 260.26,-268.44 260.26,-268.44 260.26,-282.12 260.26,-282.12 260.26,-288.12 254.26,-294.12 248.26,-294.12"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-270.18" font-family="Arial" font-size="17.00" fill="#18344b">Portal and gateway reply URLs</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>IDP&#45;&gt;ACS</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M297.13,-347.91C263.58,-333.52 216.87,-313.49 181.38,-298.26"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="182.81,-296.02 174.88,-295.48 180.74,-300.85 182.81,-296.02"/>
+</g>
+
+<g id="node8" class="node">
+<title>FALL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M519.27,-294.12C519.27,-294.12 300.99,-294.12 300.99,-294.12 294.99,-294.12 288.99,-288.12 288.99,-282.12 288.99,-282.12 288.99,-268.44 288.99,-268.44 288.99,-262.44 294.99,-256.44 300.99,-256.44 300.99,-256.44 519.27,-256.44 519.27,-256.44 525.27,-256.44 531.27,-262.44 531.27,-268.44 531.27,-268.44 531.27,-282.12 531.27,-282.12 531.27,-288.12 525.27,-294.12 519.27,-294.12"/>
+<text xml:space="preserve" text-anchor="middle" x="410.13" y="-270.18" font-family="Arial" font-size="17.00" fill="#18344b">Working prior&#45;tenant fallback</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>IDP&#45;&gt;FALL</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M354.3,-348.13C364.64,-334.82 378.79,-316.6 390.27,-301.84"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="392.25,-303.57 394.78,-296.04 388.1,-300.35 392.25,-303.57"/>
+<text xml:space="preserve" text-anchor="middle" x="454.04" y="-317.72" font-family="Arial" font-size="12.00" fill="#35566f">Deferred target dependency</text>
+</g>
+
+<g id="node5" class="node">
+<title>AUTH</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M221.82,-215.44C221.82,-215.44 38.44,-215.44 38.44,-215.44 32.44,-215.44 26.44,-209.44 26.44,-203.44 26.44,-203.44 26.44,-189.76 26.44,-189.76 26.44,-183.76 32.44,-177.76 38.44,-177.76 38.44,-177.76 221.82,-177.76 221.82,-177.76 227.82,-177.76 233.82,-183.76 233.82,-189.76 233.82,-189.76 233.82,-203.44 233.82,-203.44 233.82,-209.44 227.82,-215.44 221.82,-215.44"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-191.5" font-family="Arial" font-size="17.00" fill="#18344b">Authentication accepted</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>ACS&#45;&gt;AUTH</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.13,-256.11C130.13,-246.91 130.13,-235.55 130.13,-225.3"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.75,-225.37 130.13,-217.87 127.5,-225.38 132.75,-225.37"/>
+</g>
+
+<g id="node6" class="node">
+<title>TUNNEL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M228.43,-136.76C228.43,-136.76 31.83,-136.76 31.83,-136.76 25.83,-136.76 19.83,-130.76 19.83,-124.76 19.83,-124.76 19.83,-90.68 19.83,-90.68 19.83,-84.68 25.83,-78.68 31.83,-78.68 31.83,-78.68 228.43,-78.68 228.43,-78.68 234.43,-78.68 240.43,-84.68 240.43,-90.68 240.43,-90.68 240.43,-124.76 240.43,-124.76 240.43,-130.76 234.43,-136.76 228.43,-136.76"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-112.82" font-family="Arial" font-size="17.00" fill="#18344b">Tunnel establishment and</text>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-92.42" font-family="Arial" font-size="17.00" fill="#18344b">routes</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>AUTH&#45;&gt;TUNNEL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.13,-177.17C130.13,-168.24 130.13,-157.16 130.13,-146.53"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.75,-146.85 130.13,-139.35 127.5,-146.85 132.75,-146.85"/>
+</g>
+
+<g id="node7" class="node">
+<title>APP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M230.79,-37.68C230.79,-37.68 29.47,-37.68 29.47,-37.68 23.47,-37.68 17.47,-31.68 17.47,-25.68 17.47,-25.68 17.47,-12 17.47,-12 17.47,-6 23.47,0 29.47,0 29.47,0 230.79,0 230.79,0 236.79,0 242.79,-6 242.79,-12 242.79,-12 242.79,-25.68 242.79,-25.68 242.79,-31.68 236.79,-37.68 230.79,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="130.13" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Authorized application test</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>TUNNEL&#45;&gt;APP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M130.13,-78.27C130.13,-68.4 130.13,-57.35 130.13,-47.54"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="132.75,-47.7 130.13,-40.2 127.5,-47.7 132.75,-47.7"/>
+</g>
+</g>
+</svg>

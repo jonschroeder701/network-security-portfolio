@@ -1,0 +1,7 @@
+flowchart TD
+REQ["Traffic requirement"] --> FLOW["Path and device-group selection"]
+FLOW --> POLICY["Objects / App-ID / profiles"]
+POLICY --> REVIEW["Peer review and preview"]
+REVIEW --> PUSH["Scoped commit / push"]
+PUSH --> TEST["Session / log / application checks"]
+TEST -. "Explain findings" .-> LEARN["Knowledge transfer"]

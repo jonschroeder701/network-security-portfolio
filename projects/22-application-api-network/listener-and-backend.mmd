@@ -1,0 +1,8 @@
+flowchart TD
+CLIENT["Approved webhook or API client"] --> DNS["Public service name"]
+DNS --> VIP["F5 client-facing HTTPS listener"]
+VIP --> WAF["Request and URI evaluation"]
+WAF --> KONG["Kong backend listener"]
+KONG --> BC["Business-system API"]
+KONG --> CLOUD["SaaS workflow endpoint"]
+REQ["Application URI-match requirement"] -. "Required before routing change" .-> WAF

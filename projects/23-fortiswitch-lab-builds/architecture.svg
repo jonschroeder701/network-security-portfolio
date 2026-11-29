@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+
+<svg width="477pt" height="406pt"
+ viewBox="0.00 0.00 477.00 406.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 385.96)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-20.16,20.16 -20.16,-385.96 456.39,-385.96 456.39,20.16 -20.16,20.16"/>
+
+<g id="node1" class="node">
+<title>FM</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M424.23,-365.8C424.23,-365.8 276.81,-365.8 276.81,-365.8 270.81,-365.8 264.81,-359.8 264.81,-353.8 264.81,-353.8 264.81,-340.12 264.81,-340.12 264.81,-334.12 270.81,-328.12 276.81,-328.12 276.81,-328.12 424.23,-328.12 424.23,-328.12 430.23,-328.12 436.23,-334.12 436.23,-340.12 436.23,-340.12 436.23,-353.8 436.23,-353.8 436.23,-359.8 430.23,-365.8 424.23,-365.8"/>
+<text xml:space="preserve" text-anchor="middle" x="350.52" y="-341.86" font-family="Arial" font-size="17.00" fill="#18344b">FortiGate controller</text>
+</g>
+
+<g id="node2" class="node">
+<title>FL</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M327.07,-287.12C327.07,-287.12 259.97,-287.12 259.97,-287.12 253.97,-287.12 247.97,-281.12 247.97,-275.12 247.97,-275.12 247.97,-261.44 247.97,-261.44 247.97,-255.44 253.97,-249.44 259.97,-249.44 259.97,-249.44 327.07,-249.44 327.07,-249.44 333.07,-249.44 339.07,-255.44 339.07,-261.44 339.07,-261.44 339.07,-275.12 339.07,-275.12 339.07,-281.12 333.07,-287.12 327.07,-287.12"/>
+<text xml:space="preserve" text-anchor="middle" x="293.52" y="-263.18" font-family="Arial" font-size="17.00" fill="#18344b">FortiLink</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>FM&#45;&gt;FL</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M337.01,-327.79C329.75,-318.02 320.68,-305.82 312.7,-295.09"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="314.88,-293.62 308.3,-289.17 310.67,-296.75 314.88,-293.62"/>
+</g>
+
+<g id="node6" class="node">
+<title>UP</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M358.28,-37.68C358.28,-37.68 126.76,-37.68 126.76,-37.68 120.76,-37.68 114.76,-31.68 114.76,-25.68 114.76,-25.68 114.76,-12 114.76,-12 114.76,-6 120.76,0 126.76,0 126.76,0 358.28,0 358.28,0 364.28,0 370.28,-6 370.28,-12 370.28,-12 370.28,-25.68 370.28,-25.68 370.28,-31.68 364.28,-37.68 358.28,-37.68"/>
+<text xml:space="preserve" text-anchor="middle" x="242.52" y="-13.74" font-family="Arial" font-size="17.00" fill="#18344b">Upstream / cloud security path</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>FM&#45;&gt;UP</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M361.18,-327.79C374.49,-305.11 395.52,-269.28 395.52,-269.28 395.52,-269.28 395.52,-269.28 395.52,-109.92 395.52,-109.92 365.52,-92.08 365.52,-92.08 365.52,-92.08 317.81,-64.06 281.81,-42.92"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="283.37,-40.79 275.57,-39.25 280.71,-45.31 283.37,-40.79"/>
+</g>
+
+<g id="node3" class="node">
+<title>SW</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M339.32,-208.44C339.32,-208.44 177.72,-208.44 177.72,-208.44 171.72,-208.44 165.72,-202.44 165.72,-196.44 165.72,-196.44 165.72,-182.76 165.72,-182.76 165.72,-176.76 171.72,-170.76 177.72,-170.76 177.72,-170.76 339.32,-170.76 339.32,-170.76 345.32,-170.76 351.32,-176.76 351.32,-182.76 351.32,-182.76 351.32,-196.44 351.32,-196.44 351.32,-202.44 345.32,-208.44 339.32,-208.44"/>
+<text xml:space="preserve" text-anchor="middle" x="258.52" y="-184.5" font-family="Arial" font-size="17.00" fill="#18344b">Managed FortiSwitch</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>FL&#45;&gt;SW</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M285.22,-249.11C280.9,-239.63 275.52,-227.85 270.73,-217.35"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="273.19,-216.43 267.69,-210.7 268.42,-218.61 273.19,-216.43"/>
+</g>
+
+<g id="node4" class="node">
+<title>A</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M167.04,-129.76C167.04,-129.76 12,-129.76 12,-129.76 6,-129.76 0,-123.76 0,-117.76 0,-117.76 0,-104.08 0,-104.08 0,-98.08 6,-92.08 12,-92.08 12,-92.08 167.04,-92.08 167.04,-92.08 173.04,-92.08 179.04,-98.08 179.04,-104.08 179.04,-104.08 179.04,-117.76 179.04,-117.76 179.04,-123.76 173.04,-129.76 167.04,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="89.52" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">Application endpoint</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>SW&#45;&gt;A</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M218.04,-170.23C194.18,-159.41 163.81,-145.63 138.59,-134.19"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="139.96,-131.92 132.05,-131.22 137.79,-136.71 139.96,-131.92"/>
+</g>
+
+<g id="node5" class="node">
+<title>B</title>
+<path fill="#edf5fb" stroke="#47749a" stroke-width="1.3" d="M339.07,-129.76C339.07,-129.76 219.97,-129.76 219.97,-129.76 213.97,-129.76 207.97,-123.76 207.97,-117.76 207.97,-117.76 207.97,-104.08 207.97,-104.08 207.97,-98.08 213.97,-92.08 219.97,-92.08 219.97,-92.08 339.07,-92.08 339.07,-92.08 345.07,-92.08 351.07,-98.08 351.07,-104.08 351.07,-104.08 351.07,-117.76 351.07,-117.76 351.07,-123.76 345.07,-129.76 339.07,-129.76"/>
+<text xml:space="preserve" text-anchor="middle" x="279.52" y="-105.82" font-family="Arial" font-size="17.00" fill="#18344b">Test equipment</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>SW&#45;&gt;B</title>
+<path fill="none" stroke="#47749a" stroke-width="1.3" d="M263.49,-170.43C266.04,-161.14 269.19,-149.64 272.02,-139.3"/>
+<polygon fill="#47749a" stroke="#47749a" stroke-width="1.3" points="274.54,-140.05 273.98,-132.13 269.47,-138.67 274.54,-140.05"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>A&#45;&gt;UP</title>
+<path fill="none" stroke="#a66b16" stroke-width="1.3" stroke-dasharray="5,2" d="M120.85,-91.47C144.67,-77.45 177.6,-58.06 203.2,-42.99"/>
+<polygon fill="#a66b16" stroke="#a66b16" stroke-width="1.3" points="204.4,-45.33 209.53,-39.26 201.74,-40.8 204.4,-45.33"/>
+<text xml:space="preserve" text-anchor="middle" x="218.87" y="-61.28" font-family="Arial" font-size="12.00" fill="#35566f">Application tests</text>
+</g>
+</g>
+</svg>

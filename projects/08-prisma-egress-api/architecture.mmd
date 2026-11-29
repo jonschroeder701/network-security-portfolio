@@ -1,0 +1,6 @@
+flowchart TD
+Q["Authenticated API request"] --> J["Service-category JSON"]
+J --> SEL["Select active Explicit Proxy egress"]
+SEL --> A["Destination allowlist proposal"]
+B["Browser source observation"] --> SEL
+A --> T["Destination-side retest"]

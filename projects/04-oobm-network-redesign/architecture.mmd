@@ -1,0 +1,8 @@
+flowchart TD
+I["Redundant Internet handoff"] --> F["FortiGate HA pair"]
+D["Internal DCI routing"] --> F
+F --> C["Nexus vPC core pair"]
+C --> A["Dual-homed access pair"]
+A --> T1["Management tier A"]
+A --> T2["Management tier B"]
+F -. "FortiManager / FortiAnalyzer" .-> M["Management services"]

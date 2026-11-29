@@ -1,0 +1,7 @@
+flowchart TD
+SRC["Approved metric source - verify"] --> COL["Five-minute collection"]
+COL --> DATA["Timestamped samples"]
+DATA --> QA["Gap / units / reset checks"]
+QA --> GRAPH["Time-series view"]
+GRAPH --> SIZE["Capacity decisions"]
+COL -. "Errors tracked separately" .-> ERR["Collection health"]

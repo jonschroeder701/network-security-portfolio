@@ -1,0 +1,10 @@
+flowchart TD
+USER["Prisma remote user"] --> VPN["Included tunnel destination"]
+VPN --> DC["Data-center core and security routing"]
+DC --> SITE["Regional core routing"]
+SITE --> PRM["Regional perimeter firewall"]
+PRM --> TARGET["Target firewall private tunnel"]
+TARGET --> GUI["HTTPS administration on TCP 8443"]
+TARGET -->|"Correct internal source and TCP 541"| FMG["FortiManager"]
+RETURN["Reply-route and session-log checks"] -. "Verify each reverse hop" .-> DC
+RETURN -. "Verify local-in and next hop" .-> PRM

@@ -1,0 +1,7 @@
+flowchart TD
+A["HA host serving traffic"] -. "Preserve service" .-> APP["Applications"]
+B["Maintenance host"] --> U["Host upgrade"]
+U --> FAIL["Access / tenant / link faults"]
+FAIL --> REC["Vendor rollback and role correction"]
+REC --> RETRY["Successful retry and optics replacement"]
+RETRY --> TEST["Tenant / link / HA checks"]

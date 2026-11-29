@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.4",ranksep="0.55",splines=polyline];
+node [shape=box,style="rounded,filled",fillcolor="#edf5fb",color="#47749a",fontcolor="#18344b",fontname="Arial",fontsize=17,penwidth=1.3,margin="0.18,0.12"];
+edge [color="#47749a",fontcolor="#35566f",fontname="Arial",fontsize=12,arrowsize=0.75,penwidth=1.3];
+"OLD" [label="Old FortiManager"];
+"BACK" [label="Backup and ownership inventory"];
+"REMOVE" [label="Controlled old-manager removal"];
+"NEW" [label="New-manager registration"];
+"MAP" [label="Policy / template mapping"];
+"CHECK" [label="Install preview and per-site\nchecks"];
+"OLD" -> "BACK" [label="",style=solid,color="#47749a"];
+"BACK" -> "REMOVE" [label="",style=solid,color="#47749a"];
+"REMOVE" -> "NEW" [label="",style=solid,color="#47749a"];
+"NEW" -> "MAP" [label="",style=solid,color="#47749a"];
+"MAP" -> "CHECK" [label="",style=solid,color="#47749a"];
+}
