@@ -1,6 +1,6 @@
 # IGT Application Delivery — Two Distinct Successful Initiatives
 
-[Portfolio](../../README.md) · [Broader application/API workstream (P22)](../22-application-api-network/README.md) · [Technical F5/WAF troubleshooting narrative](../application-delivery-waf/README.md)
+[Portfolio](../../README.md) · [Broader application/API workstream (P22)](../22-application-api-network/README.md) · [Technical F5/WAF troubleshooting narrative](../45-application-delivery-waf/README.md)
 
 The engineer confirmed that **Agentic AP** and **BeOnPay validation** were **two separate projects at IGT** and that both succeeded. They are described separately here to prevent duplicate project counts, incorrect technical attribution, and invented acceptance results.
 
@@ -27,6 +27,6 @@ Do not copy Agentic AP's WAF incidents, two-data-center topology or implementati
 
 ## Shared engineering discipline, without conflating projects
 
-For application-network troubleshooting, use ordered checkpoints—name resolution, route/NAT, firewall session, VIP/WAF rejection, backend health, HTTP response, authentication and confirmed business transaction. The existing [general F5 troubleshooting narrative](../application-delivery-waf/README.md) illustrates this method; it should not be interpreted as proof that a specific incident occurred in **both** Agentic AP and BeOnPay.
+For application-network troubleshooting, use ordered checkpoints—name resolution, route/NAT, firewall session, VIP/WAF rejection, backend health, HTTP response, authentication and confirmed business transaction. The existing [general F5 troubleshooting narrative](../45-application-delivery-waf/README.md) illustrates this method; it should not be interpreted as proof that a specific incident occurred in **both** Agentic AP and BeOnPay.
 
 The [P22 workstream](../22-application-api-network/README.md) contains additional QA/UAT/production API and WAF evidence with historical follow-up status. Do not automatically assign every P22 statistic or later change to one of the named applications without an explicit evidence crosswalk.

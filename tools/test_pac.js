@@ -13,7 +13,7 @@ const ctx={
   isInNet:(host,network,mask)=>((ipv4(host)&ipv4(mask))>>>0)===((ipv4(network)&ipv4(mask))>>>0)
 };
 vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(__dirname,'../examples/proxy/lab-proxy.pac'),'utf8'),ctx);
+vm.runInContext(fs.readFileSync(path.join(__dirname,'../resources/examples/proxy/lab-proxy.pac'),'utf8'),ctx);
 const tests=[
   ['localhost','DIRECT'], ['127.0.0.1','DIRECT'], ['::1','DIRECT'],
   ['APP.CORP.EXAMPLE.NET.','PROXY proxy.example.net:8080'],

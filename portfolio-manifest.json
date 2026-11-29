@@ -7,254 +7,296 @@
     {
       "id": "P01",
       "title": "Two-data-center Internet and VPN firewall refresh",
-      "path": "projects/01-firewall-hardware-refresh",
-      "status": "Completed; follow-up failover confirmed"
+      "path": "projects/03-firewall-hardware-refresh",
+      "status": "Completed with zero downtime; separate PA-3440 refresh project",
+      "display_folder_number": 3
     },
     {
       "id": "P02",
       "title": "Local configuration reconciliation into Panorama",
       "path": "projects/02-panorama-configuration-reconciliation",
-      "status": "Completed; zero downtime reported"
+      "status": "Completed; zero downtime reported",
+      "display_folder_number": 2
     },
     {
       "id": "P03",
       "title": "Management readdressing and F5 HA recovery",
-      "path": "projects/03-management-plane-migration",
-      "status": "Completed phase; manager re-IP remains separate"
+      "path": "projects/08-management-plane-migration",
+      "status": "Completed phase; manager re-IP remains separate",
+      "display_folder_number": 8
     },
     {
       "id": "P04",
       "title": "Two-site out-of-band management redesign",
       "path": "projects/04-oobm-network-redesign",
-      "status": "Design / procurement; not deployed"
+      "status": "Design / procurement; not deployed",
+      "display_folder_number": 4
     },
     {
       "id": "P05",
       "title": "Prisma Browser and Explicit Proxy delivery",
       "path": "projects/05-prisma-browser-explicit-proxy",
-      "status": "Core delivery completed; hardening follow-up"
+      "status": "Core delivery completed; hardening follow-up",
+      "display_folder_number": 5
     },
     {
       "id": "P06",
       "title": "Browser-mediated contractor RDP",
       "path": "projects/06-browser-rdp-access",
-      "status": "Implemented and tested"
+      "status": "Implemented and tested",
+      "display_folder_number": 6
     },
     {
       "id": "P07",
       "title": "F5 WAF request rejection and logging",
       "path": "projects/07-f5-waf-http-diagnostics",
-      "status": "Resolved application-format incident"
+      "status": "Resolved application-format incident",
+      "display_folder_number": 7
     },
     {
       "id": "P08",
       "title": "Prisma Explicit Proxy egress discovery",
-      "path": "projects/08-prisma-egress-api",
-      "status": "API execution and sample verification completed"
+      "path": "projects/43-prisma-egress-api",
+      "status": "API execution and sample verification completed",
+      "display_folder_number": 43
     },
     {
       "id": "P09",
       "title": "Administrative RADIUS transition and fallback",
       "path": "projects/09-radius-authentication-transition",
-      "status": "Configured and tested"
+      "status": "Configured and tested",
+      "display_folder_number": 9
     },
     {
       "id": "P10",
       "title": "Reusable FortiManager policy and Central NAT compatibility",
       "path": "projects/10-fortimanager-policy-governance",
-      "status": "Compatibility issue resolved"
+      "status": "Compatibility issue resolved",
+      "display_folder_number": 10
     },
     {
       "id": "P11",
       "title": "Prisma GENEVE change assessment and transition",
       "path": "projects/11-prisma-geneve-transition",
-      "status": "Transition later reported completed"
+      "status": "Transition later reported completed",
+      "display_folder_number": 11
     },
     {
       "id": "P12",
       "title": "F5OS upgrade, authentication and optic recovery",
       "path": "projects/12-f5os-upgrade-recovery",
-      "status": "Rollback, retry and link recovery completed"
+      "status": "Rollback, retry and link recovery completed",
+      "display_folder_number": 12
     },
     {
       "id": "P13",
       "title": "Temporary intercompany VPN and route propagation",
       "path": "projects/13-intercompany-vpn-integration",
-      "status": "Connectivity delivered; later phases bounded"
+      "status": "Connectivity delivered; later phases bounded",
+      "display_folder_number": 13
     },
     {
       "id": "P14",
       "title": "Panorama cleanup and ordered Expedition merge scripting",
       "path": "projects/14-panorama-cleanup-scripting",
-      "status": "Completed cleanup; recurring governance continues"
+      "status": "Completed cleanup; recurring governance continues",
+      "display_folder_number": 14
     },
     {
       "id": "P15",
       "title": "VPN identity-tenant migration and fallback",
       "path": "projects/15-vpn-identity-tenant-migration",
-      "status": "Specific fixes completed; target migration deferred"
+      "status": "Completed after IGT Entra synchronized groups with Everi Active Directory",
+      "display_folder_number": 15
     },
     {
       "id": "P16",
       "title": "Regional Barracuda-to-FortiGate migration",
       "path": "projects/16-barracuda-fortigate-migration",
-      "status": "Performed migration and hardening; acceptance limits"
+      "status": "Performed migration and hardening; acceptance limits",
+      "display_folder_number": 16
     },
     {
       "id": "P17",
       "title": "Application networking lab and field-service training",
       "path": "projects/17-application-training-lab",
-      "status": "Lab built; training delivered"
+      "status": "Lab built; training delivered",
+      "display_folder_number": 17
     },
     {
       "id": "P18",
       "title": "Two-site SonicWall-to-FortiGate migration",
       "path": "projects/18-sonicwall-fortigate-migration",
-      "status": "Completed personal migration"
+      "status": "Completed personal migration",
+      "display_folder_number": 18
     },
     {
       "id": "P19",
       "title": "Six-site network hardware refresh delivery",
       "path": "projects/19-six-site-hardware-refresh",
-      "status": "Personal delivery confirmed across six sites"
+      "status": "Personal delivery confirmed across six sites",
+      "display_folder_number": 19
     },
     {
       "id": "P20",
       "title": "Regional container-platform network rollout",
       "path": "projects/20-container-platform-network-rollout",
-      "status": "Network design delivered; five-region rollout reported"
+      "status": "Network design delivered; five-region rollout reported",
+      "display_folder_number": 20
     },
     {
       "id": "P21",
       "title": "Storage, database and management network segmentation",
       "path": "projects/21-storage-application-network",
-      "status": "Architecture and network deployment confirmed"
+      "status": "Architecture and network deployment confirmed",
+      "display_folder_number": 21
     },
     {
       "id": "P22",
       "title": "Application and API networking across QA, UAT and production",
       "path": "projects/22-application-api-network",
-      "status": "Go-live and environment testing confirmed; later additions open"
+      "status": "Go-live and environment testing confirmed; later additions open",
+      "display_folder_number": 22
     },
     {
       "id": "P23",
       "title": "FortiGate-managed FortiSwitch lab builds",
       "path": "projects/23-fortiswitch-lab-builds",
-      "status": "Two lab contexts completed"
+      "status": "Two lab contexts completed",
+      "display_folder_number": 23
     },
     {
       "id": "P24",
       "title": "Panorama capacity, cloud-log recovery and forwarding diagnostics",
       "path": "projects/24-panorama-logging-recovery",
-      "status": "Expansion/recovery completed; TCP loss investigation open"
+      "status": "Expansion/recovery completed; TCP loss investigation open",
+      "display_folder_number": 24
     },
     {
       "id": "P25",
       "title": "Prisma DLP/CASB and access-agent onboarding",
       "path": "projects/25-dlp-casb-onboarding",
-      "status": "Participation / pilot planning; rollout unverified"
+      "status": "Participation / pilot planning; rollout unverified",
+      "display_folder_number": 25
     },
     {
       "id": "P26",
       "title": "Advanced Routing Engine migration assessment",
       "path": "projects/26-advanced-routing-engine-assessment",
-      "status": "Assessment / plan; no production conversion proven"
+      "status": "Assessment / plan; no production conversion proven",
+      "display_folder_number": 26
     },
     {
       "id": "P27",
       "title": "Palo Alto rule-creation curriculum and training",
       "path": "projects/27-network-policy-training",
-      "status": "Personally developed and delivered"
+      "status": "Personally developed and delivered",
+      "display_folder_number": 27
     },
     {
       "id": "P28",
       "title": "Collaborative Panorama log-rate measurement",
       "path": "projects/28-log-rate-measurement",
-      "status": "Author-confirmed measurement work; final production collector artifact not recovered"
+      "status": "Author-confirmed measurement work; final production collector artifact not recovered",
+      "display_folder_number": 28
     },
     {
       "id": "P29",
       "title": "Nexus-to-ESXi ARP/MAC path investigation",
       "path": "projects/29-layer2-path-tracing",
-      "status": "Investigation documented; closure missing"
+      "status": "Investigation documented; closure missing",
+      "display_folder_number": 29
     },
     {
       "id": "P30",
       "title": "Remote-access architecture with constrained addressing",
       "path": "projects/30-remote-access-architecture",
-      "status": "Requirements / investigation; acceptance missing"
+      "status": "Requirements / investigation; acceptance missing",
+      "display_folder_number": 30
     },
     {
       "id": "P31",
       "title": "Five-site emergency FortiOS maintenance",
       "path": "projects/31-emergency-fortios-maintenance",
-      "status": "Completion reported; final version evidence incomplete"
+      "status": "Completion reported; final version evidence incomplete",
+      "display_folder_number": 31
     },
     {
       "id": "P32",
       "title": "Two-site strategic spare inventory and order planning",
       "path": "projects/32-strategic-spares",
-      "status": "Data-center inventories complete; separate order open"
+      "status": "Data-center inventories complete; separate order open",
+      "display_folder_number": 32
     },
     {
       "id": "P33",
       "title": "Hybrid-cloud and application-network integrations",
       "path": "projects/33-hybrid-cloud-integrations",
-      "status": "Recurring workstream; record-specific outcomes"
+      "status": "Recurring workstream; record-specific outcomes",
+      "display_folder_number": 33
     },
     {
       "id": "P34",
       "title": "Cross-platform connectivity troubleshooting",
       "path": "projects/34-connectivity-troubleshooting",
-      "status": "Mixed resolved, partial and open cases"
+      "status": "Mixed resolved, partial and open cases",
+      "display_folder_number": 34
     },
     {
       "id": "P35",
       "title": "Monitoring and log-transport network integration",
       "path": "projects/35-monitoring-log-transport",
-      "status": "Mixed implementation and requested work"
+      "status": "Mixed implementation and requested work",
+      "display_folder_number": 35
     },
     {
       "id": "P36",
       "title": "Identity, certificate and administrative-access dependencies",
       "path": "projects/36-identity-certificates-dns",
-      "status": "Recurring workstream; scoped outcomes"
+      "status": "Recurring workstream; scoped outcomes",
+      "display_folder_number": 36
     },
     {
       "id": "P37",
       "title": "Security-control and authorized assessment enablement",
       "path": "projects/37-security-control-integration",
-      "status": "Mixed implemented controls and request scope"
+      "status": "Mixed implemented controls and request scope",
+      "display_folder_number": 37
     },
     {
       "id": "P38",
       "title": "Five-site FortiManager migration plan",
       "path": "projects/38-fortimanager-migration-plan",
-      "status": "Created and personally assigned; completion unverified"
+      "status": "Created and personally assigned; completion unverified",
+      "display_folder_number": 38
     },
     {
       "id": "P39",
       "title": "Network software and content lifecycle",
       "path": "projects/39-network-software-lifecycle",
-      "status": "Recurring maintenance; record-specific completion"
+      "status": "Recurring maintenance; record-specific completion",
+      "display_folder_number": 39
     },
     {
       "id": "P40",
       "title": "Dependency-aware decommissioning and restoration",
       "path": "projects/40-decommissioning-restoration",
-      "status": "Recurring operations; reversals preserved"
+      "status": "Recurring operations; reversals preserved",
+      "display_folder_number": 40
     },
     {
       "id": "P41",
       "title": "Hosted-firewall physical and cross-Panorama migration",
       "path": "projects/41-hosted-firewall-manager-migration",
-      "status": "Migration supported; overlapping cleanup work"
+      "status": "Migration supported; overlapping cleanup work",
+      "display_folder_number": 41
     },
     {
       "id": "P42",
       "title": "Cisco Nexus NX-OS upgrade and ISSU qualification",
       "path": "projects/42-nexus-issu-program",
-      "status": "Started October 20, 2026; qualification and planning; no upgrade completion recorded"
+      "status": "Started October 20, 2026; qualification and planning; no upgrade completion recorded",
+      "display_folder_number": 42
     }
   ],
   "diagram_count": 41,
@@ -263,5 +305,7 @@
   "ownership_confirmation_date": "2026-10-21",
   "version_date_audit": "2026-10-21",
   "source_entries_indexed": 566,
-  "curated_version_date_observations": 30
+  "curated_version_date_observations": 30,
+  "display_directory_count": 50,
+  "source_id_note": "P01–P42 are historical source IDs and do not necessarily match numbered folders; 01 Azure lab is not a historical source ID."
 }

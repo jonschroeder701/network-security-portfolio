@@ -32,4 +32,4 @@ Stop on unexpected scope, loss of recovery access or unexplained behavior. Prese
 
 The specific outstanding *published artifacts* are: exact final approved trust configuration, independently recorded per-VPN acceptance, completion date and measured user/outage totals. The project **is completed**, per engineer confirmation; the interim rollback remains important to the chronology.
 
-Use the [change template](../../templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../templates/INCIDENT_REVIEW.md) where diagnosis is still open.
+Use the [change template](../../resources/templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../resources/templates/INCIDENT_REVIEW.md) where diagnosis is still open.

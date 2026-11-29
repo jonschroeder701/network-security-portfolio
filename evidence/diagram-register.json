@@ -1,6 +1,6 @@
 [
   {
-    "path": "projects/01-firewall-hardware-refresh/architecture.mmd",
+    "path": "projects/03-firewall-hardware-refresh/architecture.mmd",
     "nodes": 5,
     "edges": 5,
     "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
@@ -12,7 +12,7 @@
     "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
   },
   {
-    "path": "projects/03-management-plane-migration/architecture.mmd",
+    "path": "projects/08-management-plane-migration/architecture.mmd",
     "nodes": 6,
     "edges": 6,
     "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
@@ -48,7 +48,7 @@
     "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
   },
   {
-    "path": "projects/08-prisma-egress-api/architecture.mmd",
+    "path": "projects/43-prisma-egress-api/architecture.mmd",
     "nodes": 6,
     "edges": 5,
     "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."

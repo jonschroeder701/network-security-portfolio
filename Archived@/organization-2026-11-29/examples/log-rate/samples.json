@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "cadence_seconds": 300,
+  "metric": "cumulative_forwarding_counters",
+  "samples": [
+    {
+      "timestamp": "2026-01-01T00:00:00Z",
+      "sent": 100000,
+      "dropped": 1000
+    },
+    {
+      "timestamp": "2026-01-01T00:05:00Z",
+      "sent": 250000,
+      "dropped": 1600
+    },
+    {
+      "timestamp": "2026-01-01T00:15:00Z",
+      "sent": 550000,
+      "dropped": 2200
+    },
+    {
+      "timestamp": "2026-01-01T00:20:00Z",
+      "sent": 200,
+      "dropped": 0
+    },
+    {
+      "timestamp": "2026-01-01T00:25:00Z",
+      "sent": 150200,
+      "dropped": 300
+    }
+  ]
+}

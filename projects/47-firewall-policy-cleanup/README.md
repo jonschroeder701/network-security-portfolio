@@ -29,4 +29,4 @@ flowchart LR
   REM --> OUT["Hundreds of rules remediated"]
 ```
 
-Editable Mermaid source: [firewall-policy-review.mmd](../../diagrams/firewall-policy-review.mmd)
+Editable Mermaid source: [firewall-policy-review.mmd](../../resources/diagrams/firewall-policy-review.mmd)

@@ -1,0 +1,8 @@
+# Reconstructed examples only; not captured traffic.
+# INVALID request target: spaces are unencoded.
+GET /api/invoices/exists?company=Example Payment Services HTTP/1.1
+Host: billing-qa.example.net
+
+# VALID request-line shape for the illustrated query value.
+GET /api/invoices/exists?company=Example%20Payment%20Services HTTP/1.1
+Host: billing-qa.example.net

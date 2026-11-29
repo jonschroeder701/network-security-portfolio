@@ -32,4 +32,4 @@ Stop on unexpected scope, loss of recovery access or unexplained behavior. Prese
 
 The specific outstanding evidence is: Need final retests for the two inbound additions, unmatched Kong route and later webhook requests. Exact final listener/URI matches and application transactions remain useful additions.
 
-Use the [change template](../../templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../templates/INCIDENT_REVIEW.md) where diagnosis is still open.
+Use the [change template](../../resources/templates/CHANGE_RUNBOOK.md) to record the actual approved window, scope, responsible roles, baseline, stop conditions, restoration procedure and acceptance. Use the [incident template](../../resources/templates/INCIDENT_REVIEW.md) where diagnosis is still open.

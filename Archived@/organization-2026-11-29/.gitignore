@@ -1,0 +1,24 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Terraform state and local files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+*.tfplan
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+

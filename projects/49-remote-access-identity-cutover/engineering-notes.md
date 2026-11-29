@@ -6,7 +6,7 @@ Four VPN services were in scope. Infrastructure owned the new tenant and supplie
 
 ![Bindings that must agree during a tenant cutover — illustrative low-level view](detail.svg)
 
-[Editable diagram](detail.dot) · [profile-bindings.yaml](<profile-bindings.yaml>)
+[Editable diagram](detail.dot) · [profile-bindings.yaml](profile-bindings.yaml)
 
 ## How to read the example
 

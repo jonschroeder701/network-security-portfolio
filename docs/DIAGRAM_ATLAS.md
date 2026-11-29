@@ -12,9 +12,9 @@ Every diagram is a sanitized reconstruction from supplied evidence. Dashed relat
 
 ### Architecture
 
-![P01 architecture](../projects/01-firewall-hardware-refresh/architecture.svg)
+![P01 architecture](../projects/03-firewall-hardware-refresh/architecture.svg)
 
-[Explanation](../projects/01-firewall-hardware-refresh/architecture.md) · [Mermaid](../projects/01-firewall-hardware-refresh/architecture.mmd) · [Graphviz](../projects/01-firewall-hardware-refresh/architecture.dot)
+[Explanation](../projects/03-firewall-hardware-refresh/architecture.md) · [Mermaid](../projects/03-firewall-hardware-refresh/architecture.mmd) · [Graphviz](../projects/03-firewall-hardware-refresh/architecture.dot)
 
 ## P02 — Local configuration reconciliation into Panorama
 
@@ -32,9 +32,9 @@ Every diagram is a sanitized reconstruction from supplied evidence. Dashed relat
 
 ### Architecture
 
-![P03 architecture](../projects/03-management-plane-migration/architecture.svg)
+![P03 architecture](../projects/08-management-plane-migration/architecture.svg)
 
-[Explanation](../projects/03-management-plane-migration/architecture.md) · [Mermaid](../projects/03-management-plane-migration/architecture.mmd) · [Graphviz](../projects/03-management-plane-migration/architecture.dot)
+[Explanation](../projects/08-management-plane-migration/architecture.md) · [Mermaid](../projects/08-management-plane-migration/architecture.mmd) · [Graphviz](../projects/08-management-plane-migration/architecture.dot)
 
 ## P04 — Two-site out-of-band management redesign
 
@@ -88,9 +88,9 @@ Every diagram is a sanitized reconstruction from supplied evidence. Dashed relat
 
 ### Architecture
 
-![P08 architecture](../projects/08-prisma-egress-api/architecture.svg)
+![P08 architecture](../projects/43-prisma-egress-api/architecture.svg)
 
-[Explanation](../projects/08-prisma-egress-api/architecture.md) · [Mermaid](../projects/08-prisma-egress-api/architecture.mmd) · [Graphviz](../projects/08-prisma-egress-api/architecture.dot)
+[Explanation](../projects/43-prisma-egress-api/architecture.md) · [Mermaid](../projects/43-prisma-egress-api/architecture.mmd) · [Graphviz](../projects/43-prisma-egress-api/architecture.dot)
 
 ## P09 — Administrative RADIUS transition and fallback
 

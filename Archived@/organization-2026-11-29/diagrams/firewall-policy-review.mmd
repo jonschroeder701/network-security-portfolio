@@ -1,0 +1,7 @@
+flowchart LR
+  INV["≈10,000-rule inventory"] --> REV["Review rule usage, traffic logs and scope"]
+  REV --> OBJ["Identify duplicate objects and naming issues"]
+  REV --> POL["Review broad rules, App-ID and security-profile coverage"]
+  OBJ --> REM["Apply scoped remediation"]
+  POL --> REM
+  REM --> OUT["Hundreds of rules remediated"]

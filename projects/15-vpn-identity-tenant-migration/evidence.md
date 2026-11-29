@@ -4,7 +4,7 @@
 
 ## Current project-level conclusion
 
-**Overall migration completed (engineer-confirmed November 2026).** Earlier service-change records established an interim three-VPN rollback to the original tenant while IGT Entra group synchronization with Everi Active Directory was incomplete. Infrastructure subsequently resolved the group synchronization dependency; the network migration then completed. The related four-VPN [cutover narrative](../remote-access-identity-cutover/README.md) is a phase of the same project, not four additional VPNs to be added to the rollback population.
+**Overall migration completed (engineer-confirmed November 2026).** Earlier service-change records established an interim three-VPN rollback to the original tenant while IGT Entra group synchronization with Everi Active Directory was incomplete. Infrastructure subsequently resolved the group synchronization dependency; the network migration then completed. The related four-VPN [cutover narrative](../49-remote-access-identity-cutover/README.md) is a phase of the same project, not four additional VPNs to be added to the rollback population.
 
 ## Source basis
 

@@ -23,3 +23,8 @@ Original file paths are retained as nested archive paths; no content was summari
 ## Post-sanitization recovery note
 
 The original Azure images and exports, plus the previous Git history bundle, are preserved in the [encrypted archive](azure-originals-encrypted/README.md) requiring the owner's separately held private key. The public `main` history now has a new clean root commit. Older GitHub pull-request refs can still reference previous versions; see the [security status](../docs/SECURITY_REVIEW.md). The original plaintext source collection was **not** reintroduced into this public archive.
+
+
+## November 2026 folder organization
+
+[Original files and SHA-256 manifest](organization-2026-11-29/ARCHIVE_MANIFEST.md) preserve every tracked file modified, moved or removed during the numbered-folder link repair and shared-resources consolidation. These copies were already public documentation and synthetic examples; no unredacted Azure exports were added.

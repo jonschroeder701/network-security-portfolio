@@ -63,4 +63,4 @@ The [October 21 source register](../../docs/VERSION_DATE_REGISTER.md) preserves 
 
 ## Named-project attribution
 
-[Agentic AP / BeOnPay overview](../application-delivery/README.md). Both projects were successful, but the historical service-change ledger retains workstream-based tags rather than an independent, complete application-to-change crosswalk. Successful project outcomes and unfinished incremental requests are compatible; keep separate result units and dates.
+[Agentic AP / BeOnPay overview](../44-application-delivery/README.md). Both projects were successful, but the historical service-change ledger retains workstream-based tags rather than an independent, complete application-to-change crosswalk. Successful project outcomes and unfinished incremental requests are compatible; keep separate result units and dates.

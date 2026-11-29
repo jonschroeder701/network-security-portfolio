@@ -1,0 +1,314 @@
+[
+  {
+    "path": "projects/01-firewall-hardware-refresh/architecture.mmd",
+    "nodes": 5,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/02-panorama-configuration-reconciliation/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/03-management-plane-migration/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/04-oobm-network-redesign/architecture.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/04-oobm-network-redesign/routing-ownership.mmd",
+    "nodes": 7,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/05-prisma-browser-explicit-proxy/architecture.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/06-browser-rdp-access/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/07-f5-waf-http-diagnostics/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/08-prisma-egress-api/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/09-radius-authentication-transition/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/10-fortimanager-policy-governance/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/11-prisma-geneve-transition/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/12-f5os-upgrade-recovery/architecture.mmd",
+    "nodes": 8,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/13-intercompany-vpn-integration/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/14-panorama-cleanup-scripting/architecture.mmd",
+    "nodes": 7,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/14-panorama-cleanup-scripting/reference-reconciliation.mmd",
+    "nodes": 8,
+    "edges": 8,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/15-vpn-identity-tenant-migration/architecture.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/15-vpn-identity-tenant-migration/authentication-checkpoints.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/16-barracuda-fortigate-migration/architecture.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/16-barracuda-fortigate-migration/migration-dependencies.mmd",
+    "nodes": 9,
+    "edges": 9,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/17-application-training-lab/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/17-application-training-lab/lab-service-roles.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/18-sonicwall-fortigate-migration/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/19-six-site-hardware-refresh/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/20-container-platform-network-rollout/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/21-storage-application-network/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/22-application-api-network/architecture.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/22-application-api-network/listener-and-backend.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/23-fortiswitch-lab-builds/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/24-panorama-logging-recovery/architecture.mmd",
+    "nodes": 8,
+    "edges": 9,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/24-panorama-logging-recovery/recovery-versus-forwarding.mmd",
+    "nodes": 9,
+    "edges": 8,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/25-dlp-casb-onboarding/architecture.mmd",
+    "nodes": 6,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/26-advanced-routing-engine-assessment/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/27-network-policy-training/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/28-log-rate-measurement/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/28-log-rate-measurement/measurement-quality.mmd",
+    "nodes": 8,
+    "edges": 7,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/29-layer2-path-tracing/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/30-remote-access-architecture/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/31-emergency-fortios-maintenance/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/32-strategic-spares/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/33-hybrid-cloud-integrations/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/34-connectivity-troubleshooting/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/34-connectivity-troubleshooting/regional-management-recovery.mmd",
+    "nodes": 9,
+    "edges": 9,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/35-monitoring-log-transport/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/36-identity-certificates-dns/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/37-security-control-integration/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/38-fortimanager-migration-plan/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/39-network-software-lifecycle/architecture.mmd",
+    "nodes": 6,
+    "edges": 5,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/40-decommissioning-restoration/architecture.mmd",
+    "nodes": 6,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/41-hosted-firewall-manager-migration/architecture.mmd",
+    "nodes": 7,
+    "edges": 6,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/41-hosted-firewall-manager-migration/ownership-and-cutover.mmd",
+    "nodes": 9,
+    "edges": 8,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  },
+  {
+    "path": "projects/42-nexus-issu-program/architecture.mmd",
+    "nodes": 8,
+    "edges": 8,
+    "origin": "Reconstructed from supplied project evidence; rendered from matching Mermaid relationships."
+  }
+]

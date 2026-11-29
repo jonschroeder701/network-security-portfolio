@@ -6,7 +6,7 @@ At 30 properties my recurring ClearPass work was MAC authorization and device pr
 
 ![Separating endpoint admission from radio coverage — illustrative low-level view](detail.svg)
 
-[Editable diagram](detail.dot) · [endpoint-review.yaml](<endpoint-review.yaml>)
+[Editable diagram](detail.dot) · [endpoint-review.yaml](endpoint-review.yaml)
 
 ## How to read the example
 
