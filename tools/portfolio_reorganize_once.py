@@ -271,6 +271,18 @@ def main():
             changed_links += 1
             p.write_text(new,encoding="utf-8")
 
+    # Resolve three pre-existing Azure documentation links that were broken
+    # before the folder-numbering operation; keep original snapshots archived.
+    guide=ROOT/"projects/01-AZURE_LAB/Azure_Network_Security_Lab_Public_Guide.md"
+    g=guide.read_text(encoding="utf-8-sig")
+    g=g.replace("../architecture/hub-spoke.svg", "ARCHITECTURE/hub-spoke.svg")
+    g=g.replace("../iac/network.bicep", "EVIDENCE/LAB%2012%20-%20BICEP%20IaC/network.bicep")
+    guide.write_text(g,encoding="utf-8")
+    blob_doc=ROOT/"projects/01-AZURE_LAB/DOCS/LAB 07 - private-storage.md"
+    txt=blob_doc.read_text(encoding="utf-8-sig")
+    txt=txt.replace("../scripts/readblob-managed-identity.sh", "../SCRIPTS/readblob-managed-identity.sh")
+    blob_doc.write_text(txt,encoding="utf-8")
+
     # Preserve strong Git ignore coverage from the older auxiliary file.
     ignore=ROOT/".gitignore"
     s=ignore.read_text()
