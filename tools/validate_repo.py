@@ -40,7 +40,10 @@ def text_findings(text):
     if any(re.search(pattern, text) for pattern in SECRET_PATTERNS):
         errors.append('potential secret or private record identifier')
     for host in re.findall(r'https?://([A-Za-z0-9][A-Za-z0-9.-]*)', text):
-        if host != 'example.net' and not host.endswith('.example.net'):
+        # Permit only explicit public upstream documentation for publication
+        # and sensitive-data cleanup. Reject other non-example endpoints.
+        approved_public_docs = {'docs.github.com', 'support.github.com'}
+        if host not in approved_public_docs and host != 'example.net' and not host.endswith('.example.net'):
             errors.append('unapproved literal URL')
     return sorted(set(errors))
 
