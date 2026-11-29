@@ -37,3 +37,7 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
 
 [Additional engineering view](authentication-checkpoints.md)
+
+## Engineering deep dive
+
+[Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)

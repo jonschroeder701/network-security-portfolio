@@ -1,0 +1,13 @@
+flowchart TD
+UP["Upstream routing and switching"] --> LEG["Legacy HA pair: serving current traffic"]
+LEG --> SVC["Internet or VPN service path"]
+PAN["Panorama: existing policy and templates"] --> LEG
+PAN --> NEW["Staged replacement HA pair"]
+OOB["Independent management and console access"] --> NEW
+NEW --> PRE["Precheck: port mapping, link monitor, configuration parity"]
+PRE --> GATE["Confirm known working service path"]
+GATE --> MOVE["Move approved connections with one serving path preserved"]
+MOVE --> TEST["HA, LACP, routes, ARP, VPN and application checks"]
+TEST --> ACCEPT["Accept pair before next pair or site"]
+TEST -. "Critical failure: isolate replacement" .-> ROLL["Restore original path and retest"]
+ROLL --> LEG

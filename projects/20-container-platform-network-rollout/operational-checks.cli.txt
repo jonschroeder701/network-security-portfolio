@@ -1,0 +1,12 @@
+# Cisco NX-OS operational checks on an authorized lab switch.
+show vlan brief
+show interface trunk
+show ip interface brief
+show port-channel summary
+show ip route
+# FortiGate read-only checks for routing and policy review.
+get router info routing-table all
+# Test fictional origin while preserving TLS hostname and HTTP Host:
+curl --resolve app.example.net:443:192.0.2.20 https://app.example.net/
+# Repeat with each approved lab origin; do not suppress TLS verification.
+# Example addresses are documentation-only and will not serve a real application.

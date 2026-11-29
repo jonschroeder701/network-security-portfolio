@@ -1,0 +1,10 @@
+# Endpoint diagnostics (PowerShell); replace fictional names only in authorized lab.
+Resolve-DnsName vpn.example.net
+Test-NetConnection vpn.example.net -Port 443
+# Check client logs through the supported GlobalProtect diagnostic bundle.
+# Firewall operational context:
+show system info
+show panorama-status
+show session info
+# Use firewall authentication and GlobalProtect logs for portal/gateway outcomes.
+# Do not copy SAML assertions, metadata containing real tenants or private keys into evidence.

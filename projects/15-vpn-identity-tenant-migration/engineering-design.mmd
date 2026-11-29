@@ -1,0 +1,15 @@
+flowchart TD
+END["GlobalProtect endpoint"] --> TLS["Portal HTTPS and certificate trust"]
+TLS --> PRE["Portal pre-login"]
+PRE --> SAML["SAML redirect to intended Entra tenant"]
+AD["Source directory group membership"] --> SYNC["Infrastructure-owned group synchronization"]
+SYNC --> ENTRA["Target Entra application and group visibility"]
+ENTRA --> SAML
+SAML --> ACS["Assertion return and ACS validation"]
+ACS --> PORTAL["Portal authentication and client configuration"]
+PORTAL --> GW["Gateway authentication and tunnel assignment"]
+GW --> ROUTE["Tunnel routes, DNS and policy"]
+ROUTE --> APP["Authorized business application"]
+PRE -. "Transport failure is not assertion rejection" .-> CHECK["Isolate last successful checkpoint"]
+ACS -. "Trust or group failure" .-> CHECK
+CHECK --> FALL["Approved original-tenant fallback during migration"]

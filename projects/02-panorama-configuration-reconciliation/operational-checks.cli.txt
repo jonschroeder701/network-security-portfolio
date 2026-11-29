@@ -1,0 +1,12 @@
+# PAN-OS operational-mode inspection; run on the intended firewall only.
+# Panorama and managed firewall CLIs differ. Confirm commands against installed release.
+show system info
+show high-availability state
+show panorama-status
+show jobs all
+show routing route
+show vpn ike-sa
+show vpn ipsec-sa
+# Inspect specific commit/push job IDs in GUI or supported show jobs syntax.
+# Compare effective rules and objects via approved configuration exports.
+# No set/delete/commit commands: candidate ownership must be reviewed first.

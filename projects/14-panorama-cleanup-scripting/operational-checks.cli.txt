@@ -1,0 +1,8 @@
+# Read-only firewall/Panorama operational checks; context and syntax are release dependent.
+show system info
+show jobs all
+# Use approved effective-policy and object exports for reference analysis.
+# Do not replay original merge/replace transcriptions without their matching lab candidate.
+# Offline, from the repository root:
+python projects/14-panorama-cleanup-scripting/offline-rule-audit.py projects/14-panorama-cleanup-scripting/synthetic-rule-inventory.json
+# The offline tool returns flags only; no write/delete/disable action.

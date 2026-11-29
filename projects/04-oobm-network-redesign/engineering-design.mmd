@@ -1,0 +1,19 @@
+flowchart TD
+INET["Existing provider and Internet router roles"] --> ISW["Redundant Internet handoff switches"]
+ISW --> FA["FortiGate HA member A"]
+ISW --> FB["FortiGate HA member B"]
+FA <-->|"Two HA heartbeat paths required"| FB
+FA -->|"Inside LACP intent"| NA["New Nexus vPC peer A"]
+FA --> NB["New Nexus vPC peer B"]
+FB --> NA
+FB --> NB
+NA <-->|"Peer link and keepalive are separate roles"| NB
+NA --> ACCESS["Existing dual-homed management access"]
+NB --> ACCESS
+ACCESS --> T1["Management tier A"]
+ACCESS --> T2["Management tier B"]
+NA -->|"Layer 2 routing transit"| DCI["DCI SVI and OSPF boundary"]
+NB --> DCI
+DCI --> CORP["Internal enterprise and inter-site path"]
+FA -. "Central policy and log services" .-> FM["FortiManager and FortiAnalyzer"]
+FB -. "Central policy and log services" .-> FM

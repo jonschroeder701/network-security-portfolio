@@ -1,0 +1,15 @@
+flowchart TD
+USER["Approved clients"] --> STEER["DNS and origin steering"]
+STEER --> FW["Regional firewall and NAT boundary"]
+FW --> VIP["Cluster VIP network role"]
+VIP --> INGRESS["Application ingress"]
+INGRESS --> WN["Workload node network"]
+WN --> WS["Workload data and services role"]
+ADMIN["Authorized administration"] --> ALB["ALB management role"]
+ADMIN --> MN["Management node role"]
+MN --> MS["Management data and services role"]
+MN --> DHCP["Approved DHCP relay targets"]
+WN --> DHCP
+MN --> DEP["Approved registry, identity and monitoring paths"]
+WN --> DEP
+FW --> DEPGATE["Policy and return-path verification"]

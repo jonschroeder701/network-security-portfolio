@@ -1,0 +1,10 @@
+# PAN-OS read-only operational checks; verify against target platform and release.
+show system info
+show high-availability state
+show panorama-status
+show interface all
+show routing route
+show session info
+show jobs all
+# Compare actual service paths appropriate to approved scope.
+# Do not assume P01's specific VPN/ARP findings occurred in this separate refresh.

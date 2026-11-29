@@ -38,3 +38,7 @@ The public `Archived@` directory is not a private GitHub folder. Previously sens
 ## Contributing and maintenance
 
 [Contributor guidelines](CONTRIBUTING.md) · [Publishing procedure](docs/PUBLISHING.md) · [Repository structure and path conventions](docs/REPOSITORY_STRUCTURE.md)
+
+## Detailed technical case studies
+
+[Flagship engineering design and validation collection](docs/FLAGSHIP_ENGINEERING.md) — reconstructed architecture diagrams, LLD decisions, implementation gates and a reproducible offline policy-review example.

@@ -30,3 +30,7 @@ Do not copy Agentic AP's WAF incidents, two-data-center topology or implementati
 For application-network troubleshooting, use ordered checkpoints—name resolution, route/NAT, firewall session, VIP/WAF rejection, backend health, HTTP response, authentication and confirmed business transaction. The existing [general F5 troubleshooting narrative](../45-application-delivery-waf/README.md) illustrates this method; it should not be interpreted as proof that a specific incident occurred in **both** Agentic AP and BeOnPay.
 
 The [P22 workstream](../22-application-api-network/README.md) contains additional QA/UAT/production API and WAF evidence with historical follow-up status. Do not automatically assign every P22 statistic or later change to one of the named applications without an explicit evidence crosswalk.
+
+## Engineering deep dive
+
+[Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)
