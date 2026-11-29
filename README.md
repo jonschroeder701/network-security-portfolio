@@ -38,3 +38,7 @@ The structured professional-work snapshot primarily reflects records reconciled 
 The repository also includes [synthetic examples](examples/README.md), [validation tools](tools/README.md), and [documentation templates](templates/README.md). These are supporting assets, not substitutes for project-specific engineering evidence.
 
 **Navigation note:** Four overlapping cases were integrated into numbered projects; previously published originals remain in [Archived@](Archived@/README.md). Additional engineer-confirmed project relationships are documented in the [consolidation register](docs/CONSOLIDATION_PLAN.md). The public archive is not a private backup; see [private archive handoff](docs/PRIVATE_ARCHIVE_HANDOFF.md).
+
+## Azure evidence publication and original-source preservation
+
+[View four curated Azure validation screenshots](projects/AZURE_LAB/PUBLIC_EVIDENCE/README.md), alongside the [full written Azure lab](projects/AZURE_LAB/README.md). The original unredacted image/export collection is preserved in an [encrypted, authenticated Archived@ backup](Archived@/azure-originals-encrypted/README.md) that requires a separately held private key to restore. Documentation and sanitized architectural diagrams remain available to reviewers; original raw cloud identifiers were removed from the current public evidence tree. Historical GitHub references require a separate history audit.

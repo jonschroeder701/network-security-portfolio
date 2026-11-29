@@ -83,4 +83,10 @@ The [evidence directory](EVIDENCE/README.md) currently contains hundreds of orig
 
 The final **recorded** state after Day 13 was: expected UDRs and subnet associations restored, DNS and NSG restored, application and managed-identity blob reads successful, temporary costly services removed, and three VMs deallocated. **Core lab teardown is deferred** until after the final demonstration/interview; the documentation includes guarded cleanup steps. Do not infer that all remaining resource charges have stopped.
 
+## Published evidence and original source preservation
 
+The publicly highlighted evidence consists of **four selected, re-encoded and visually reviewed screenshots**. They cover managed-identity access to Blob storage, application reachability, VPN/BGP control-plane observations, and load-balancer/backend verification:
+
+**[Browse sanitized Azure screenshot evidence](PUBLIC_EVIDENCE/README.md)**
+
+The complete original collection—**304 screenshots**, historical exported data, documentation, and a pre-cleanup Git history bundle—is recoverable from the [encrypted Archived@ source backup](../../Archived@/azure-originals-encrypted/README.md) using the owner's separately held private key. The original binary files are not needed for reviewing the current published project and are removed from its active evidence folder. Historical copies in old commits, pull requests, forks, and caches require separate remediation.

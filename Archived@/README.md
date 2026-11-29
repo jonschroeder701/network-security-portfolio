@@ -4,7 +4,7 @@
 
 This folder preserves the **original Git blob bytes** of every existing file changed, replaced, or removed during the portfolio consolidation, including the first draft navigation changes. Paths underneath `pre-consolidation/` match the originals before restructuring. The archive is a historical reference, **not** the active portfolio entry point.
 
-**Security warning:** This directory is part of a **public repository** and is equally public. It contains only existing public documentation and supplemental synthetic examples handled in this pass. Unredacted Azure screenshots, sensitive exports and old Git-history material were **not** moved here. Do not archive credential-bearing content in this folder; preserve it privately and remediate public history separately.
+**Security warning:** This directory is part of a **public repository** and is equally public. It contains only existing public documentation and supplemental synthetic examples handled in this pass. Unredacted Azure screenshots, exports and a Git history backup were added **only in authenticated, strongly encrypted form** under [azure-originals-encrypted](azure-originals-encrypted/README.md). Their decryption key is held outside GitHub. Do not add readable credential-bearing content to this public folder; historical GitHub references still require cleanup.
 
 The archive is intentionally a byte-for-byte snapshot. Some relative links within old documentation may point to original locations; use the [active project index](../projects/README.md) for current navigation.
 

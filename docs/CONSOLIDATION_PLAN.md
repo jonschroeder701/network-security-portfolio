@@ -69,3 +69,7 @@ This pass does **not** rewrite Git history or move sensitive Azure exports into 
 - **Applications:** Agentic AP and BeOnPay validation are distinct successful projects. Detailed BeOnPay configuration and test measurements are not independently documented in the present public package.
 
 These clarifications are new author statements, not retrospective evidence that previously missing console logs or acceptance artifacts were captured.
+
+## Azure evidence publication update — November 29, 2026
+
+The Azure lab now provides a short curated screenshot index and keeps the original screenshots/exports in a separately decryptable, authenticated encrypted `Archived@/azure-originals-encrypted/` bundle. The encrypted contents include the original Azure documentation and a Git bundle covering pre-cleanup history. This encryption-based preservation should **not** be confused with private GitHub directory permissions. Historical public Git refs, pull request refs, caches and forks require a separate cleanup/verification workflow. The [security review](SECURITY_REVIEW.md) describes the remaining limitations.

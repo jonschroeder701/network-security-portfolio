@@ -1,26 +1,24 @@
-# Private Archived@ backup — setup and handoff
+# Recovering the encrypted Azure source archive
 
-[Portfolio](../README.md) · [Security review](SECURITY_REVIEW.md) · [Existing PUBLIC archive](../Archived@/README.md)
+[Portfolio](../README.md) · [Archive overview](../Archived@/README.md) · [Archive metadata](../Archived@/azure-originals-encrypted/manifest.json)
 
-**Decision (November 2026):** Publish only a curated, sanitized set of Azure lab screenshots and supporting evidence. Preserve the original 304-image collection and other raw source files in an independent **private backup**. The owner also authorized moving the former public `Archived@` snapshots into that private location.
+## Encryption-based preservation
 
-## Current blocker
+The original Azure evidence was preserved in an **encrypted** archive under `Archived@/azure-originals-encrypted/`, rather than placing raw source screenshots into an ordinary public archive. The encrypted bundle includes **349 original Azure lab files**, among them **304 PNG screenshots**, plus an original Git history bundle. All original Azure files are included with SHA-256 checksums in the protected ZIP.
 
-GitHub does not offer private subdirectories within a public repository. The current `Archived@/` folder is therefore still public. The currently connected GitHub integration has read/write access to the public portfolio but does **not** expose a new-repository creation action or an existing accessible private backup repository. A private backup cannot be claimed complete.
+**Important:** GitHub does not offer private subfolders. This `Archived@` path is public, but the original data inside the `.aesgcm` file is encrypted with AES-256-GCM; the random content key is wrapped using the owner's RSA-3072 public key. The RSA **private key was delivered separately via ChatGPT** and must be downloaded and stored securely, outside GitHub. Losing it may make recovery impossible.
 
-## Minimal owner setup
+## Restore privately
 
-1. In GitHub, create a new repository under your account, e.g. `network-security-portfolio-private-archive`, with visibility **Private**. Do not initialize it with a public fork.
-2. Make sure the ChatGPT GitHub integration has access to the new private repository (grant only this repository where possible). Private repository access via the integration may require separate authorization.
-3. Preserve the full existing repository, its `Archived@/` tree, every original Azure screenshot and raw exported document, and a record of the pre-cleanup Git history **in the private destination** before changing the public originals.
-4. Verify the private copy by file count, important SHA/hash spot checks, and opening representative images/Office/PDF materials. If the integration cannot transfer binaries, use GitHub Desktop/Windows Explorer to copy files between local clones.
-5. Only then replace public screenshots with selectively redacted versions, remove unnecessary raw exports from the current public tree, and assess a reviewed history rewrite for previously exposed information.
+Install Python and `cryptography`, download the encrypted archive and separately retained private key, then run:
 
-## Rules
+```bash
+python tools/decrypt_azure_archive.py \
+  --key /secure/location/azure_archive_private_key.pem \
+  --archive Archived@/azure-originals-encrypted/azure-originals-and-history.zip.aesgcm \
+  --output /secure/private/location/azure-originals.zip
+```
 
-- **Never** copy raw sensitive material into a public `Archived@` folder.
-- A private GitHub repository or encrypted offline backup protects future access; it does not erase historical public forks, clones, caches or commit references.
-- A GitHub Actions pass checks documentation/program behavior, not the 304 screenshot pixels or historical credential exposure.
-- Keep publication-ready figures narrow: a topology, selected configuration, an actual end-to-end test, a documented failure and recovery, and resource cleanup evidence per relevant module.
+Extract the restored ZIP into **private storage only**, verify the checksum list, and do not push its contents back into the public portfolio.
 
-**Status:** Permission obtained; private destination creation and transfer **not yet completed**.
+This archive deliberately retains the original pre-cleanup Git objects and file bytes for recovery. It does **not** remove copies already acquired by third parties or historical GitHub PR/cached references. Those require a history cleanup and possibly GitHub Support. This is encrypted preservation in a public repository; a truly private GitHub repository or offline encrypted backup remains an additional recommended storage option.
