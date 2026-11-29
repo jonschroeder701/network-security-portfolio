@@ -170,7 +170,12 @@ def main():
     for doc in ROOT.rglob("*.md"):
         if "Archived@" in doc.parts or ".git" in doc.parts:
             continue
-        content = doc.read_text(encoding="utf-8-sig")
+        try:
+            content = doc.read_text(encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            # Some imported historical .md artifacts are UTF-16 (with a BOM).
+            # Leave these untouched instead of mistaking their bytes for UTF-8.
+            continue
         destination = os.path.relpath(PUBLIC / "README.md",doc.parent).replace(os.sep,"/")
         def fix(match):
             nonlocal fixed
