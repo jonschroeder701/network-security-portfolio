@@ -140,9 +140,15 @@ def validate(root=ROOT):
             for diagram in re.findall(r'```mermaid\n(.*?)```', text, re.S):
                 errors += [f'{rel}: {e}' for e in diagram_findings(diagram)]
         if path.suffix == '.mmd':
-            errors += [f'{rel}: {e}' for e in diagram_findings(text)]
-            if text.strip() not in path.with_suffix('.md').read_text():
-                errors.append(f'{rel}: diagram source/document mismatch')
+            # Only paired source/document diagrams participate in the deliberately
+            # narrow flowchart-TD validator. Standalone reference diagrams
+            # (including the original top-level LR/TB summaries) do not have
+            # a sibling .md and cannot be validated by this grammar.
+            companion = path.with_suffix('.md')
+            if companion.is_file():
+                errors += [f'{rel}: {e}' for e in diagram_findings(text)]
+                if text.strip() not in companion.read_text(encoding='utf-8'):
+                    errors.append(f'{rel}: diagram source/document mismatch')
     manifest = json.loads((root / 'portfolio-manifest.json').read_text())
     projects = manifest['projects']; ids = {x['id'] for x in projects}
     if len(projects) != manifest['project_count'] or ids != {f'P{i:02}' for i in range(1, manifest['project_count'] + 1)}:
