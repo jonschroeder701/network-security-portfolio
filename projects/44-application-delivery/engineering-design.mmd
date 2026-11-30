@@ -1,0 +1,14 @@
+flowchart TD
+CLIENT["Authorized application client"] --> DNS["DNS record and virtual service selection"]
+DNS --> EDGE["Approved firewall and routing path"]
+EDGE --> VIP["F5 virtual listener"]
+VIP --> TLS["TLS and application security policy"]
+TLS --> WAF["Advanced WAF request inspection"]
+WAF --> LTM["LTM pool and health monitoring"]
+LTM --> A["Application service path at site A"]
+LTM --> B["Redundant application service path at site B"]
+A --> DEP["Approved backend dependencies"]
+B --> DEP
+WAF -. "Request correlation" .-> OBS["Network and application owner validation"]
+LTM -. "Pool health and response correlation" .-> OBS
+DEP --> OBS

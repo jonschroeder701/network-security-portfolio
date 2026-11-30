@@ -1,0 +1,11 @@
+flowchart TD
+C["Fictional HTTPS client"] --> D["DNS resolution"]
+D --> V["Virtual service: HTTPS listener"]
+V --> P["Request policy and path selection"]
+P --> A["Default pool"]
+P --> B["Separate API pool"]
+A --> R["Backend response"]
+B --> R
+R --> T["Application contract validation"]
+P -. "Policy denial" .-> L["Sanitized diagnostic result"]
+T --> L

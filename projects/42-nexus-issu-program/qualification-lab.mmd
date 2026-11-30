@@ -1,0 +1,11 @@
+flowchart TD
+INV["Platform and image eligibility review"] --> CON["Independent console and recovery image"]
+CON --> PEER["Peer-link and keepalive checks"]
+PEER --> BASE["Baseline channels, STP and routes"]
+BASE --> IMP["Installer impact and feature compatibility"]
+IMP --> GATE["Human change approval"]
+GATE --> ONE["First-peer maintenance"]
+ONE --> SERVICE["Recheck intended service paths"]
+SERVICE --> TWO["Second-peer decision"]
+SERVICE -. "New regression: stop" .-> HOLD["Restore approved healthy path"]
+TWO --> POST["Final pair and owner acceptance"]

@@ -1,0 +1,12 @@
+flowchart TD
+INV["Effective policy inventory and traffic observations"] --> GROUP["Group by device group, policy type and ownership"]
+GROUP --> DEF["Canonical object definitions"]
+DEF --> OBJ["Resolve address and service group membership"]
+OBJ --> PROFILE["Reconcile profile and tag references"]
+PROFILE --> POL["Security, NAT, PBF and decryption references"]
+POL --> PREVIEW["Ordered merge or replace plan with scope preview"]
+PREVIEW --> VALID["Candidate validation and reference check"]
+VALID --> PUSH["Approved scoped commit and push"]
+PUSH --> MON["Monitor traffic, logs and business reachability"]
+MON --> RETIRE["No-hit review, owner approval, disable, later deletion review"]
+RETIRE -. "Uncertain counters or dependency: retain and review" .-> GROUP

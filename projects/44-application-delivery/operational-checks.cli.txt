@@ -1,0 +1,11 @@
+# Fictional lab example: DNS and TLS/HTTP checks.
+# On an authorized environment, replace names and addresses with approved values.
+nslookup app.example.net
+curl -v --resolve app.example.net:443:192.0.2.10 https://app.example.net/
+# BIG-IP tmsh read-only inventory; use approved administrative context.
+tmsh list ltm virtual
+tmsh list ltm pool
+tmsh show ltm pool
+tmsh show ltm virtual
+# Review WAF events in approved management interface; do not copy raw payloads.
+# Never use curl -k as proof of valid production certificate trust.

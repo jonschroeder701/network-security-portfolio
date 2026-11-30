@@ -1,0 +1,13 @@
+flowchart TD
+LOCAL["Firewall local rules and objects"] --> INV["Effective configuration inventory"]
+DG["Existing device-group hierarchy"] --> INV
+TPL["Existing template stack"] --> INV
+INV --> CLASS["Classify local, Shared, device-group and template ownership"]
+CLASS --> OBJ["Rename collisions and reconcile object definitions"]
+OBJ --> REF["Resolve references and relocate rules"]
+REF --> MERGE["Merge template settings and Expedition deduplication"]
+MERGE --> COMMIT["Candidate validation and Panorama commit"]
+COMMIT --> PUSH["Scoped device-group and template push"]
+PUSH --> HA["Managed firewall HA pair"]
+HA --> CHECK["Traffic, VPN and synchronization acceptance"]
+CHECK -. "Unexpected delta: stop and restore approved baseline" .-> INV

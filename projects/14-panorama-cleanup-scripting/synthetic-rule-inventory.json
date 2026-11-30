@@ -1,0 +1,93 @@
+{
+  "description": "Synthetic demonstration only; no production data",
+  "rules": [
+    {
+      "id": "demo-broad",
+      "enabled": true,
+      "source": [
+        "any"
+      ],
+      "destination": [
+        "any"
+      ],
+      "applications": [
+        "any"
+      ],
+      "services": [
+        "any"
+      ],
+      "profiles": [],
+      "hits": 0,
+      "observation_days": 120,
+      "counter_reset_known": false,
+      "owner": null
+    },
+    {
+      "id": "demo-scoped",
+      "enabled": true,
+      "source": [
+        "client-group"
+      ],
+      "destination": [
+        "app-group"
+      ],
+      "applications": [
+        "web-browsing"
+      ],
+      "services": [
+        "application-default"
+      ],
+      "profiles": [
+        "baseline"
+      ],
+      "hits": 52,
+      "observation_days": 120,
+      "counter_reset_known": true,
+      "owner": "application-team"
+    },
+    {
+      "id": "demo-unused",
+      "enabled": true,
+      "source": [
+        "client-group"
+      ],
+      "destination": [
+        "retired-app"
+      ],
+      "applications": [
+        "ssl"
+      ],
+      "services": [
+        "application-default"
+      ],
+      "profiles": [
+        "baseline"
+      ],
+      "hits": 0,
+      "observation_days": 120,
+      "counter_reset_known": true,
+      "owner": "application-team"
+    },
+    {
+      "id": "demo-disabled",
+      "enabled": false,
+      "source": [
+        "any"
+      ],
+      "destination": [
+        "any"
+      ],
+      "applications": [
+        "any"
+      ],
+      "services": [
+        "any"
+      ],
+      "profiles": [],
+      "hits": 0,
+      "observation_days": 120,
+      "counter_reset_known": true,
+      "owner": "application-team"
+    }
+  ]
+}

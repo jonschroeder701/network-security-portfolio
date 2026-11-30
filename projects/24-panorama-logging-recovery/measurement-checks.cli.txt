@@ -1,0 +1,11 @@
+# Authorized read-only diagnostics; exact CLI varies by software release and role.
+# Panorama: inspect collector status and logging counters through supported operational UI/CLI.
+show system info
+show jobs all
+# BIG-IP: examine forwarding listener and pool counters, not payloads.
+tmsh show ltm virtual
+tmsh show ltm pool
+# Linux receiver: authorized lab only, inspect socket and process health.
+ss -tn
+# Capture matching UTC bounds, counter reset history and receiver record counts separately.
+# No live device changes, credential collection or real log contents.

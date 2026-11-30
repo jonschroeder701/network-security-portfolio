@@ -1,0 +1,12 @@
+flowchart TD
+SCOPE["Two data centers: four HA pairs total"] --> OLD["Legacy PA-3200-family devices"]
+PAN["Central Panorama policy and template ownership"] --> OLD
+PAN --> NEW["PA-5400-family replacement pairs"]
+LOCAL["Local interface, routing and device dependencies"] --> STAGE["Reconcile replacement candidate"]
+NEW --> STAGE
+OOB["Management, HA and console access"] --> STAGE
+STAGE --> READY["Verify configuration parity and HA readiness"]
+READY --> MOVE["Coordinate approved remote-hands cable moves"]
+MOVE --> TEST["Service path, sync and redundancy verification"]
+TEST --> DONE["Zero downtime outcome confirmed"]
+TEST -. "Unexpected behavior" .-> RESTORE["Restore approved previous path"]

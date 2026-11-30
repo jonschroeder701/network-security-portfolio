@@ -1,0 +1,9 @@
+flowchart TD
+J["Lab jump host"] --> R["Transit router"]
+R --> A["Original gateway"]
+R --> B["Replacement gateway"]
+A --> LAN["Isolated management VLAN"]
+B --> LAN
+LAN --> E["Test endpoint"]
+C["Independent console"] -. "Recovery access" .-> A
+C --> B

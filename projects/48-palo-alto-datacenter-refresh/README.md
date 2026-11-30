@@ -29,3 +29,7 @@ flowchart TB
 ```
 
 Editable Mermaid source: [datacenter-refresh-scope.mmd](../../resources/diagrams/datacenter-refresh-scope.mmd)
+
+## Engineering deep dive
+
+[Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)

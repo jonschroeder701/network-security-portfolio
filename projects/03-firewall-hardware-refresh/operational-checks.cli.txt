@@ -1,0 +1,23 @@
+# Read-only PAN-OS checks; verify availability and context on target release.
+show system info
+show high-availability state
+show high-availability all
+show interface all
+show lacp aggregate-ethernet all
+show routing route
+show routing protocol bgp summary
+show routing protocol ospf neighbor
+show vpn ike-sa
+show vpn ipsec-sa
+show arp all
+show session info
+show panorama-status
+# Upstream Cisco NX-OS checks (separate device).
+show interface status
+show port-channel summary
+show lacp neighbor
+show ip arp
+show ip route
+# BGP/OSPF checks only if those features are present.
+show bgp ipv4 unicast summary
+show ip ospf neighbors

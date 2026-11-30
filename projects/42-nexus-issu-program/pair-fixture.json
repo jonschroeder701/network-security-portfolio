@@ -1,0 +1,23 @@
+{
+  "description": "Synthetic pair readiness and baseline channel comparison",
+  "checks": {
+    "platform_path_reviewed": true,
+    "image_hash_verified": true,
+    "console_recovery_ready": true,
+    "peer_link_healthy": true,
+    "keepalive_healthy": false,
+    "consistency_reviewed": true,
+    "installer_impact_reviewed": true,
+    "service_baseline_captured": true
+  },
+  "baseline_channels": {
+    "pc101": "up",
+    "pc102": "down",
+    "pc103": "up"
+  },
+  "candidate_channels": {
+    "pc101": "up",
+    "pc102": "down",
+    "pc103": "down"
+  }
+}

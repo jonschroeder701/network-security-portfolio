@@ -1,0 +1,17 @@
+# FortiGate read-only checks in the correct VDOM/global context.
+get system ha status
+get system interface physical
+get router info routing-table all
+get router info ospf neighbor
+get router info ospf interface
+# Cisco Nexus read-only baseline.
+show vpc brief
+show vpc consistency-parameters global
+show port-channel summary
+show lacp neighbor
+show interface trunk
+show vlan brief
+show ip route
+# DCI routing device only, if OSPF is configured.
+show ip ospf neighbors
+# No live gateway transfer, route injection, or HA manipulation in this example.

@@ -1,0 +1,4 @@
+# Offline review only. From the repository root:
+python projects/14-panorama-cleanup-scripting/offline-rule-audit.py projects/14-panorama-cleanup-scripting/synthetic-rule-inventory.json
+# Review candidates manually against approved policy scope, logs, counter history and owner.
+# This tool does not create firewall commands or perform changes.

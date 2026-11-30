@@ -1,0 +1,12 @@
+# BIG-IP tmsh illustrative object creation; isolated lab only.
+# Assumes /Common and a lab VLAN/routing setup. HTTPS termination,
+# certificates, WAF, SNAT, TLS profiles and path selection are intentionally
+# not configured by this fragment. Review prerequisites before any execution.
+create ltm pool /Common/demo_web_pool members add { 192.0.2.45:8080 192.0.2.46:8080 } monitor /Common/tcp
+create ltm pool /Common/demo_api_pool members add { 192.0.2.47:8443 } monitor /Common/tcp
+# Example read-only checks, separate from the creation commands:
+# tmsh list ltm pool /Common/demo_web_pool
+# tmsh show ltm pool /Common/demo_web_pool
+# TCP monitor is reachability only, not an HTTP or business-health test.
+# No production listener is created; design a lab listener and approved
+# TLS/HTTP policy before connecting any client.

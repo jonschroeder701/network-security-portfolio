@@ -1,0 +1,12 @@
+flowchart TD
+SCOPE["Broad rule inventory"] --> BASE["Owner, effective scope, traffic and observation baseline"]
+BASE --> CAT["Classify duplicate, broad, stale or inspection gap"]
+CAT --> OBJECT["Object normalization and dependency review"]
+CAT --> POLICY["Application, service, source and destination refinement"]
+OBJECT --> REVIEW["Peer and business-owner review"]
+POLICY --> REVIEW
+REVIEW --> CHANGE["Approved scoped remediation"]
+CHANGE --> VERIFY["Effective policy and traffic validation"]
+VERIFY --> GOVERN["Recurring governance and documented exceptions"]
+GOVERN --> DISABLE["Staged retirement only after owner review"]
+DISABLE -. "Unexpected traffic or evidence gap" .-> BASE

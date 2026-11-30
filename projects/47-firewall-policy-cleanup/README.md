@@ -30,3 +30,7 @@ flowchart LR
 ```
 
 Editable Mermaid source: [firewall-policy-review.mmd](../../resources/diagrams/firewall-policy-review.mmd)
+
+## Engineering deep dive
+
+[Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)
