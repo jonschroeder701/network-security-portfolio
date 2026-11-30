@@ -28,3 +28,7 @@ An implementation plan exists. No device-specific qualification, installed targe
 ## Documentation and diagram package
 
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
+
+## Independent engineering exercise
+
+[Independent maintenance qualification lab](qualification-lab.md) · [Read-only NX-OS checks](qualification-checks.cli.txt) — tested offline readiness and regression comparison.

@@ -38,3 +38,7 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 [Source ownership](../../docs/OWNERSHIP.md) · [Project documentation map](documentation.md) · [Viewable architecture](architecture.svg) · [Editable Mermaid](architecture.mmd)
 
 [Additional engineering view](recovery-versus-forwarding.md)
+
+## Independent engineering exercise
+
+[Independent logging measurement lab](measurement-lab.md) · [Read-only diagnostic reference](measurement-checks.cli.txt) — executable synthetic counter analysis and validation.

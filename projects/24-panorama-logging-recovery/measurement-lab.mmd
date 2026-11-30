@@ -1,0 +1,12 @@
+flowchart TD
+GEN["Synthetic event generator"] --> IN["Collector intake counter"]
+IN --> Q["Bounded forwarding queue"]
+Q --> OUT["Sender accepted-by-transport counter"]
+Q --> DROP["Sender drop counter"]
+OUT --> RX["Receiver application record counter"]
+RX --> STORE["Indexed event IDs"]
+IN -. "Aligned interval snapshots" .-> CHECK["Counter and time-window analysis"]
+OUT --> CHECK
+DROP --> CHECK
+RX --> CHECK
+STORE --> CHECK

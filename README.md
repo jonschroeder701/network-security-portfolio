@@ -42,3 +42,5 @@ The public `Archived@` directory is not a private GitHub folder. Previously sens
 ## Detailed technical case studies
 
 [Flagship engineering design and validation collection](docs/FLAGSHIP_ENGINEERING.md) — reconstructed architecture diagrams, LLD decisions, implementation gates and a reproducible offline policy-review example.
+
+Explore the [independent engineering exercises](docs/FLAGSHIP_ENGINEERING.md) for synthetic gateway migration, policy narrowing, identity acceptance, application delivery, logging counter analysis and redundant switch readiness. The executable demonstrations use local fictional fixtures only.

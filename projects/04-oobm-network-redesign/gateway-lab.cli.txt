@@ -1,0 +1,20 @@
+! Independent IOS-style lab excerpt; check interface support and names.
+! Replacement router/switch, isolated lab, initial staging only.
+ip routing
+vlan 640
+ name TEST-MGMT
+interface Vlan640
+ shutdown
+ ip address 10.62.40.1 255.255.255.0
+interface GigabitEthernet1/0/48
+ no switchport
+ ip address 10.62.42.2 255.255.255.0
+ no shutdown
+ip route 0.0.0.0 0.0.0.0 10.62.42.1
+! Intended upstream route AFTER transfer: ip route 10.62.40.0 255.255.255.0 10.62.42.2
+! Read-only observations:
+! show ip interface brief
+! show interfaces trunk
+! show ip route
+! show ip arp
+! Old gateway and rollback must be verified in isolated lab before any activation.

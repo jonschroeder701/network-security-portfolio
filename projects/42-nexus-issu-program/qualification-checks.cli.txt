@@ -1,0 +1,16 @@
+# Cisco Nexus NX-OS read-only examples; availability is platform/release dependent.
+show version
+show inventory
+show module
+show boot
+show vpc brief
+show vpc peer-keepalive
+show vpc role
+show port-channel summary
+show interface status
+show spanning-tree
+show spanning-tree issu-impact
+show ip route vrf all
+# Inspect bootflash and approved image hashes separately.
+# Confirm independent console, full configuration backup and supported recovery.
+# No install, reload, interface shutdown or vPC mutation commands.

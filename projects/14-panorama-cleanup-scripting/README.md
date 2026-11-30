@@ -48,3 +48,7 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 [Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)
 
 [Offline rule-review demonstration](offline-rule-audit.md) with synthetic fixtures and unit tests.
+
+## Independent engineering exercise
+
+[Independent policy-order and negative-test exercise](policy-migration-lab.md).

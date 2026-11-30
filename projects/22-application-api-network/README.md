@@ -43,3 +43,7 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 The engineer confirmed in November 2026 that **Agentic AP** and **BeOnPay validation** were **two separate, successfully completed IGT application-delivery initiatives**. They are not alternate names for one application or one deployment. This P22 workstream records broader cross-environment networking, F5 WAF/LTM, API connectivity, and incremental change evidence; do **not** automatically assign every recorded test count, URI/Webhook request, or WAF setting to either named application without project-specific attribution.
 
 The [application-delivery project guide](../44-application-delivery/README.md) distinguishes the two efforts and their currently documented levels of detail. The successful foundational project outcomes do not certify closure of every independently tracked later request.
+
+## Independent engineering exercise
+
+[Independent application delivery contract lab](service-contract-lab.md) — fictional pool objects, routing and functional validation.

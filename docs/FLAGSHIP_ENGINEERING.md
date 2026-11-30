@@ -23,3 +23,18 @@ These supplements turn existing publicly described experience into engineering r
 ## Further depth requiring owner-approved source material
 
 Actual per-port maps, approved production configurations, final validation captures, device-level upgrade evidence, and BeOnPay-specific architecture cannot be reconstructed faithfully without authorized source detail. Request approved sanitized derivatives only; retain unknowns rather than inventing values.
+
+## Independent technical exercises
+
+These examples were authored separately in the personal portfolio using fictional data and general engineering methods. They are not copies of work-account files, original production configurations, or claims of completed hardware tests.
+
+| Exercise | Demonstrates |
+| --- | --- |
+| [Gateway ownership / return paths](../projects/04-oobm-network-redesign/gateway-lab.md) | Design rationale, expected acceptance and failure handling |
+| [Policy narrowing](../projects/14-panorama-cleanup-scripting/policy-migration-lab.md) | Design rationale, expected acceptance and failure handling |
+| [Identity and application acceptance](../projects/15-vpn-identity-tenant-migration/identity-validation-lab.md) | Design rationale, expected acceptance and failure handling |
+| [Application delivery contracts](../projects/22-application-api-network/service-contract-lab.md) | Design rationale, expected acceptance and failure handling |
+| [Logging counters and delivery analysis](../projects/24-panorama-logging-recovery/measurement-lab.md) | Executable interval analysis, reset checks, queue accounting |
+| [Redundant switch maintenance](../projects/42-nexus-issu-program/qualification-lab.md) | Executable readiness gate and baseline comparison |
+
+The logging and switch exercises include JSON fixtures, standalone Python tools and unit tests. CLI excerpts require compatible isolated lab platforms; they were not tested on live devices. The public historical status of the logging and switch projects remains bounded by previously published evidence; independent exercises do not establish additional production outcomes.

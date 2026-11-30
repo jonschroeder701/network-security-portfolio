@@ -41,3 +41,7 @@ The narrative is based on the supplied reconciled inventory and change ledger. T
 ## Engineering deep dive
 
 [Detailed architecture and LLD decisions](engineering-design.md) · [Implementation and acceptance runbook](engineering-runbook.md) · [Read-only CLI reference](operational-checks.cli.txt)
+
+## Independent engineering exercise
+
+[Independent identity and application acceptance test matrix](identity-validation-lab.md).

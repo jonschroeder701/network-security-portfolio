@@ -1,0 +1,33 @@
+{
+  "description": "Fictional aligned logging counters. Simplified single-stream accounting.",
+  "sender": {
+    "start": {
+      "time_s": 0,
+      "epoch": "sample-a",
+      "intake": 10000,
+      "sent": 8000,
+      "dropped": 1000,
+      "queue": 20
+    },
+    "end": {
+      "time_s": 20,
+      "epoch": "sample-a",
+      "intake": 11200,
+      "sent": 9000,
+      "dropped": 1150,
+      "queue": 70
+    }
+  },
+  "receiver": {
+    "start": {
+      "time_s": 0,
+      "epoch": "sample-b",
+      "received": 7500
+    },
+    "end": {
+      "time_s": 20,
+      "epoch": "sample-b",
+      "received": 8460
+    }
+  }
+}
